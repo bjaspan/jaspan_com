@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xml:base="http://jaspan.org"  xmlns:dc="http://purl.org/dc/elements/1.1/">
+<channel>
+ <title>Barry Jaspan - web 2.0</title>
+ <link>http://jaspan.org/taxonomy/term/30/0</link>
+ <description></description>
+ <language>en</language>
+<item>
+ <title>Acquia Web 2.0 Expo Launch Pad video</title>
+ <link>http://jaspan.org/acquia-web-2-0-expo-launch-pad-video</link>
+ <description>&lt;p&gt;On April 24, Jeff Whatcott and I gave a 5-minute Drupal demonstration and Acquia pitch at the &lt;a href=&quot;http://jaspan.com/web-20-expo-launch-pad&quot;&gt;Web 2.0 Expo Launch Pad&lt;/a&gt; event.  Here&#039;s the video (&lt;a rel=&quot;external&quot; href=&quot;http://blip.tv/file/856641/&quot;&gt;larger version here&lt;/a&gt;).&lt;/p&gt;
+
+&lt;object type=&quot;application/x-shockwave-flash&quot; data=&quot;http://blip.tv/scripts/flash/showplayer.swf?enablejs=true&amp;feedurl=http%3A%2F%2Fweb2expo%2Eblip%2Etv%2Frss&amp;file=http%3A%2F%2Fblip%2Etv%2Frss%2Fflash%2F863094%3Freferrer%3Dblip%2Etv%26source%3D1&amp;showplayerpath=http%3A%2F%2Fblip%2Etv%2Fscripts%2Fflash%2Fshowplayer%2Eswf&quot; width=&quot;400&quot; height=&quot;255&quot; allowfullscreen=&quot;true&quot; id=&quot;showplayer&quot;&gt;&lt;param name=&quot;movie&quot; value=&quot;http://blip.tv/scripts/flash/showplayer.swf?enablejs=true&amp;feedurl=http%3A%2F%2Fweb2expo%2Eblip%2Etv%2Frss&amp;file=http%3A%2F%2Fblip%2Etv%2Frss%2Fflash%2F863094%3Freferrer%3Dblip%2Etv%26source%3D1&amp;showplayerpath=http%3A%2F%2Fblip%2Etv%2Fscripts%2Fflash%2Fshowplayer%2Eswf&quot; /&gt;&lt;param name=&quot;quality&quot; value=&quot;best&quot; /&gt;&lt;embed src=&quot;http://blip.tv/scripts/flash/showplayer.swf?enablejs=true&amp;feedurl=http%3A%2F%2Fweb2expo%2Eblip%2Etv%2Frss&amp;file=http%3A%2F%2Fblip%2Etv%2Frss%2Fflash%2F863094%3Freferrer%3Dblip%2Etv%26source%3D1&amp;showplayerpath=http%3A%2F%2Fblip%2Etv%2Fscripts%2Fflash%2Fshowplayer%2Eswf&quot; quality=&quot;best&quot; width=&quot;400&quot; height=&quot;255&quot; name=&quot;showplayer&quot; type=&quot;application/x-shockwave-flash&quot;&gt;&lt;/embed&gt;&lt;/object&gt;
+&lt;p&gt;&lt;a href=&quot;http://jaspan.org/acquia-web-2-0-expo-launch-pad-video&quot; target=&quot;_blank&quot;&gt;read more&lt;/a&gt;&lt;/p&gt;</description>
+ <category domain="http://jaspan.org/topic/acquia">acquia</category>
+ <category domain="http://jaspan.org/topic/drupal">drupal</category>
+ <category domain="http://jaspan.org/topic/launch-pad">launch pad</category>
+ <category domain="http://jaspan.org/topic/speaking">speaking</category>
+ <category domain="http://jaspan.org/topic/web-2-0">web 2.0</category>
+ <pubDate>Thu, 01 May 2008 17:37:43 +0000</pubDate>
+ <dc:creator>bjaspan</dc:creator>
+ <guid isPermaLink="false">47 at http://jaspan.org</guid>
+</item>
+</channel>
+</rss>

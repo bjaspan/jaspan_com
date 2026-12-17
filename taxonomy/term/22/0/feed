@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xml:base="http://jaspan.org"  xmlns:dc="http://purl.org/dc/elements/1.1/">
+<channel>
+ <title>Barry Jaspan - video</title>
+ <link>http://jaspan.org/taxonomy/term/22/0</link>
+ <description></description>
+ <language>en</language>
+<item>
+ <title>Surfing Wave-o-Saurus</title>
+ <link>http://jaspan.org/surfing-wave-o-saurus</link>
+ <description>&lt;p&gt;In beautiful western MA, along the banks of the &lt;a rel=&quot;external&quot; href=&quot;http://www.ctriver.org/about_river/index.html&quot;&gt;Connecticut river&lt;/a&gt;, flat sheets of sandstone slope down into the water.  190 million years ago, dinosaurs roamed this land and their footprints are preserved in the ancient rock.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;http://jaspan.org/surfing-wave-o-saurus&quot; target=&quot;_blank&quot;&gt;read more&lt;/a&gt;&lt;/p&gt;</description>
+ <category domain="http://jaspan.org/topic/paddling">paddling</category>
+ <category domain="http://jaspan.org/topic/video">video</category>
+ <pubDate>Mon, 21 Apr 2008 18:39:25 +0000</pubDate>
+ <dc:creator>bjaspan</dc:creator>
+ <guid isPermaLink="false">43 at http://jaspan.org</guid>
+</item>
+</channel>
+</rss>

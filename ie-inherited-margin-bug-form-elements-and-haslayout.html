@@ -1,0 +1,194 @@
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+
+  <head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <title>IE inherited margin bug: form elements and hasLayout | Barry Jaspan</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<meta name="description" content="This article describes an IE/Win bug in which certain form elements contained within a box having hasLayout inherit the margins of the containing box. No floats are involved." />
+<meta name="keywords" content="internet explorer, margin, form, input, element, hasLayout, layout" />
+    <link type="text/css" rel="stylesheet" media="all" href="sites/all/modules/codefilter/codefilter.css%3F7.css" />
+<link type="text/css" rel="stylesheet" media="all" href="css/css_5d5a4f83348cb904a2e6b914d8a01ea5.css" />
+<link type="text/css" rel="stylesheet" media="screen" href="css/css_acbfc1d4a6a3c9ed58217d8ebf8ea88c.css" />
+    <!--[if IE 7]>
+      <link rel="stylesheet" href="/themes/acquia/acquia_marina/ie7-fixes.css" type="text/css">
+    <![endif]-->
+    <!--[if lte IE 6]>
+      <link rel="stylesheet" href="/themes/acquia/acquia_marina/ie6-fixes.css" type="text/css">
+    <![endif]-->
+    <script type="text/javascript" src="js/js_3cf30eb1212e2978d1f7ea8a80e57c43.js"></script>
+<script type="text/javascript">
+<!--//--><![CDATA[//><!--
+jQuery.extend(Drupal.settings, { "basePath": "/", "googleanalytics": { "trackOutgoing": 1, "trackMailto": 1, "trackDownload": 1, "trackDownloadExtensions": "7z|aac|avi|csv|doc|exe|flv|gif|gz|jpe?g|js|mp(3|4|e?g)|mov|pdf|phps|png|ppt|rar|sit|tar|torrent|txt|wma|wmv|xls|xml|zip", "LegacyVersion": 0 } });
+//--><!]]>
+</script>
+  </head>
+
+  <body class="not-logged-in not-front full-node node-type-story layout-main">
+    <div id="page" class="clearfix">
+
+      <div id="header">
+        <div id="header-wrapper" class="clearfix">
+          
+                    <div id="search-box">
+            <form action="ie-inherited-margin-bug-form-elements-and-haslayout.html"  accept-charset="UTF-8" method="post" id="search-theme-form">
+<div><div id="search" class="container-inline">
+  <div class="form-item" id="edit-search-theme-form-1-wrapper">
+ <label for="edit-search-theme-form-1">Search this site: </label>
+ <input type="text" maxlength="128" name="search_theme_form" id="edit-search-theme-form-1" size="15" value="" title="Enter the terms you wish to search for." class="form-text" />
+</div>
+<input type="submit" name="op" id="edit-submit" value="Search"  class="form-submit" />
+<input type="hidden" name="form_build_id" id="form-k19IlOZgHhW_VA1WAZYpkEDVeYJK8e3jv3g0VIyKhEk" value="form-k19IlOZgHhW_VA1WAZYpkEDVeYJK8e3jv3g0VIyKhEk"  />
+<input type="hidden" name="form_id" id="edit-search-theme-form" value="search_theme_form"  />
+</div>
+
+</div></form>
+          </div><!-- /search-box -->
+                
+          <div id="header-first">
+                                    <h1><a href="index.html" title="Home">Barry Jaspan</a></h1>
+                                  </div><!-- /header-first -->
+  
+          <div id="header-middle">
+                      </div><!-- /header-middle -->
+      
+          <div id="header-last">
+                      </div><!-- /header-last -->
+      
+        </div><!-- /header-wrapper -->
+    
+        <div id="header-bottom" class="clearfix">
+                <div id="primary-menu">
+          <ul class="menu"><li class="leaf first"><a href="index.html">Home</a></li>
+<li class="leaf"><a href="topic/clients.html">Clients</a></li>
+<li class="leaf"><a href="about.html">About</a></li>
+<li class="leaf last"><a href="contact.html">Contact</a></li>
+</ul>        </div><!-- /primary_menu -->
+                </div><!-- /header-bottom -->
+      </div><!-- /header -->
+
+      <div id="preface">
+              </div><!-- /preface -->
+
+      <div id="main">
+        <div id="main-wrapper" class="clearfix">
+          
+                  
+          
+          <div id="content-wrapper">
+                        
+                        
+            <div id="content">
+                          
+              
+              <div id="content-inner">
+                                <h1 class="title">IE inherited margin bug: form elements and hasLayout</h1>
+                                
+<!-- start node.tpl.php -->
+<div id="node-8" class="node odd full-node node-type-story">
+  
+  
+  <div class="meta">
+        <span class="submitted">Posted Mon, 2006-12-04 17:13 by bjaspan</span>
+      </div>
+
+  <div class="content">
+    <p>Internet Explorer on Windows has a wide variety of rendering bugs.  Many of these bugs can be worked around by giving affected elements the IE-specific "hasLayout" property and an <a rel="external" href="http://www.satzansatz.de/cssd/onhavinglayout.html">extensive analysis of how and when this works</a> is available.  This article describes the opposite situation: an IE rendering bug that is triggered by elements having layout for which the workaround is to remove the hasLayout property.</p>
+
+<p>The bug is that certain form input elements whose containing box has layout inherit the sum of the margins of all of their containing boxes.  Unlike the the well known <a rel="external" href="http://positioniseverything.net/explorer/doubled-margin.html">IE doubled float-margin bug</a>, this one does not involve floats.  There is a workaround but, so far, no magic-bullet CSS-only solution.</p>
+
+<h2>The Problem</h2>
+
+<p>Consider this sample code:</p>
+
+<div class="codeblock"><code>&lt;form action=&quot;ignore&quot;&gt;<br />&lt;div style=&quot;width: 50%; margin-left: 5em; background-color: tan;&quot;&gt;<br />&nbsp; INPUT tag, type=text:&lt;br /&gt;<br />&nbsp; &lt;input type=&quot;text&quot; /&gt;&lt;br /&gt;<br />&nbsp; INPUT tag, type=checkbox:&lt;br /&gt;<br />&nbsp; &lt;input type=&quot;checkbox&quot; /&gt;<br />&lt;/div&gt;<br />&lt;/form&gt;</code></div>
+
+<p>What should be displayed is a tan box, 50% of its parent's width wide,  whose left edge is offset 5em from the left edge of its parent.  Inside the box should be four lines of content, two text and two form elements, all flush against the left edge of the box.</p>
+
+<p>Here is how it actually displays:</p>
+
+<div style="width: 50%; margin-left: 5em; background-color: tan;">
+  INPUT tag, type=text:<br />
+  <input type="text" /><br />
+  INPUT tag, type=checkbox:<br />
+  <input type="checkbox" />
+</div>
+
+<p>If you are using IE/Win 6 or 7 (I have not yet tested it on other versions), notice that the left edge of the text input field (the second line) is pushed to the left.  It inherited the left margin of its parent box because the parent has a width property, giving it hasLayout.  Another example:</p>
+
+<div class="codeblock"><code>&lt;form action=&quot;ignore&quot;&gt;<br />&lt;div style=&quot;margin: 2em;&quot;&gt;<br />&lt;div style=&quot;width: 50%; margin-left: 5em; background-color: tan;&quot;&gt;<br />&nbsp; INPUT tag, type=text:&lt;br /&gt;<br />&nbsp; &lt;input type=&quot;text&quot; /&gt;&lt;br /&gt;<br />&nbsp; INPUT tag, type=checkbox:&lt;br /&gt;<br />&nbsp; &lt;input type=&quot;checkbox&quot; /&gt;<br />&lt;/div&gt;<br />&lt;/div&gt;<br />&lt;/form&gt;</code></div>
+
+<form action="http://216.92.84.113/ignore">
+<div style="margin: 2em;">
+<div style="width: 50%; margin-left: 5em; background-color: tan;">
+  INPUT tag, type=text:<br />
+  <input type="text" /><br />
+  INPUT tag, type=checkbox:<br />
+  <input type="checkbox" />
+</div>
+</div>
+</form>
+
+<p>Here we see that the affected input element actually inherits the the <em>sum</em> of the left margins of all of its ancestors.  Interestingly, it does not inherit the top or bottom margins.</p>
+
+<p>The bug seems to occur for all INPUT types except checkbox, radio, and image as well as TEXTAREA elements but not for SELECT elements.</p>
+
+<h2>Workarounds</h2>
+
+<p>The problem only seems to occur when the direct parent of the INPUT element has hasLayout and any ancestor has margins.  This leads to several possible workarounds:</p>
+
+<ul>
+<li>Set a negative margin on the INPUT element equal to the sum of all of its parents' margins.  This is fine for static sites but if you are using a CMS it is probably not possible without scripting.  Keep in mind that only some INPUT element types are affected; assigning negative margins to checkbox, radio, or image inputs will break your layout.</li>
+<li>Remove the margins from all ancestor elements.  This is not particularly realistic.</li>
+<li>Remove the hasLayout-granting style from the containing DIV.  Since you presumably put that style there for a reason, this is also not particularly realistic.</li>
+<li>Put inline text, a LABEL, or possibly any inline element at all immediately before the INPUT element.  The fact that this solves the problem is probably why more people have not noticed it.  Example:
+<div class="codeblock"><code>&lt;div style=&quot;width: 50%; margin-left: 5em; background-color: tan;&quot;&gt;<br />&nbsp; INPUT tag, type=text, preceeded by inline text:&lt;br /&gt;<br />&nbsp; Text: &lt;input type=&quot;text&quot; /&gt;<br />&lt;/div&gt;</code></div>
+
+<div style="width: 50%; margin-left: 5em; background-color: tan;">
+  INPUT tag, type=text, preceeded by inline text:<br />
+  Text: <input type="text" />
+</div></li>
+<li>Wrap the INPUT element in an unstyled SPAN, LABEL, or, in fact, any container element without a hasLayout-granting style.  Example:
+<div class="codeblock"><code>&lt;div style=&quot;width: 50%; margin-left: 5em; background-color: tan;&quot;&gt;<br />&nbsp; INPUT tag, type=text, wrapped in an unstyled SPAN:&lt;br /&gt;<br />&nbsp; &lt;span&gt;&lt;input type=&quot;text&quot; /&gt;&lt;/span&gt;<br />&lt;/div&gt;</code></div>
+
+<div style="width: 50%; margin-left: 5em; background-color: tan;">
+  INPUT tag, type=text, wrapped in an unstyled SPAN:<br />
+  <span><input type="text" /></span>
+</div></li>
+</ul>
+
+<p>If anyone knows a more general magic bullet for this, or other situations under which the bug occurs, please let me know.</p>  </div>
+
+    <div class="terms">
+    <ul class="taxonomy"><li class="vocab Topic"><span class="vocab-name">Topic:</span> <ul class="vocab-list"><li class="vocab-term"><a href="topic/web.html" rel="tag" title="">web</a></li>, <li class="vocab-term"><a href="topic/css.html" rel="tag" title="">css</a></li>, <li class="vocab-term"><a href="topic/ie.html" rel="tag" title="">ie</a></li></ul></li></ul>  </div>
+    
+  
+  </div>
+<!-- /#node-8 -->
+              </div><!-- /content-inner -->
+            </div><!-- /content -->
+
+                      </div><!-- /content-wrapper -->
+          
+          
+          
+                    <div id="footer" class="clearfix">
+                                                <p>&copy; Copyright 2007 Jaspan Consulting.  <a href="ie-inherited-margin-bug-form-elements-and-haslayout.html">Valid XHTML</a>.                      </div><!-- /footer -->
+                    
+        </div><!-- /main-wrapper -->
+      </div><!-- /main -->
+    </div><!-- /page -->
+    <script type="text/javascript" src="js/js_fb260e964767403785a0585dcf595153.js"></script>
+<script type="text/javascript">
+<!--//--><![CDATA[//><!--
+var gaJsHost = (("https:" == document.location.protocol) ? "https://ssl." : "http://www.");document.write(unescape("%3Cscript src='" + gaJsHost + "google-analytics.com/ga.js' type='text/javascript'%3E%3C/script%3E"));
+//--><!]]>
+</script>
+<script type="text/javascript">
+<!--//--><![CDATA[//><!--
+var pageTracker = _gat._getTracker("UA-1323571-1");pageTracker._initData();pageTracker._trackPageview();
+//--><!]]>
+</script>
+<div id="legal-notice">Theme provided by <a href="http://www.acquia.com">Acquia, Inc.</a> under GPL license from TopNotchThemes <a href="http://www.topnotchthemes.com">Drupal themes</a></div>  </body>
+</html>

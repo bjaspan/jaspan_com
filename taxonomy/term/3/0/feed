@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xml:base="http://jaspan.org"  xmlns:dc="http://purl.org/dc/elements/1.1/">
+<channel>
+ <title>Barry Jaspan - jquery</title>
+ <link>http://jaspan.org/taxonomy/term/3/0</link>
+ <description></description>
+ <language>en</language>
+<item>
+ <title>Image Pager module: Dynamically switch among images with prev/next links</title>
+ <link>http://jaspan.org/dynamic-image-pager-module</link>
+ <description>&lt;p&gt;&lt;a rel=&quot;external&quot; href=&quot;http://drupal.org/project/image_pager&quot;&gt;Image Pager&lt;/a&gt;, a new Drupal module I just contributed, provides a block that displays a selected subset of a page&#039;s images.  The images are shown one at a time; the user can dynamically switch among them using previous/next links.  Each image&#039;s alt and title text is shown as a caption.   This article&#039;s &lt;a href=&quot;http://jaspan.com/dynamic-image-pager-module&quot;&gt;original location&lt;/a&gt; demonstrates Image Pager with photos from my 2006 summer vacation.&lt;/p&gt;
+&lt;p&gt;Image Pager is designed to work with existing node types and themes without requiring changes to either.  When the Image Pager block is displayed, it uses jQuery to scan the web page, identify the images to be shown in the Pager, hide them so they are not shown in their original location on the page, and redisplay them within the Pager.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;http://jaspan.org/dynamic-image-pager-module&quot; target=&quot;_blank&quot;&gt;read more&lt;/a&gt;&lt;/p&gt;</description>
+ <category domain="http://jaspan.org/topic/drupal">drupal</category>
+ <category domain="http://jaspan.org/topic/jquery">jquery</category>
+ <pubDate>Sat, 23 Dec 2006 22:11:09 +0000</pubDate>
+ <dc:creator>bjaspan</dc:creator>
+ <guid isPermaLink="false">13 at http://jaspan.org</guid>
+</item>
+<item>
+ <title>External links in new windows without using &#039;target&#039;</title>
+ <link>http://jaspan.org/external-links-in-new-window-without-target</link>
+ <description>&lt;p&gt;The default Drupal 5.0 theme (and previous default Drupal themes) uses XHTML Strict.  There are &lt;a rel=&quot;external&quot; href=&quot;http://hixie.ch/advocacy/xhtml&quot;&gt;reasons this is probably a bad idea&lt;/a&gt; but, in the spirit of eating my own dogfood, I&#039;m going with it for now.  &lt;/p&gt;
+&lt;p&gt;One gotcha I discovered right away is that the &amp;lt;a&amp;gt; tag does not allow the &quot;target&quot; attribute in XHTML Strict (nor does it in HTML Strict).  However, the behavior of &amp;lt;a target=&quot;_blank&quot;&#039;&amp;gt; can be replicated in XHTML Strict with semantic markup and scripting.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;http://jaspan.org/external-links-in-new-window-without-target&quot; target=&quot;_blank&quot;&gt;read more&lt;/a&gt;&lt;/p&gt;</description>
+ <category domain="http://jaspan.org/topic/drupal">drupal</category>
+ <category domain="http://jaspan.org/topic/jquery">jquery</category>
+ <category domain="http://jaspan.org/topic/web">web</category>
+ <category domain="http://jaspan.org/topic/xhtml">xhtml</category>
+ <pubDate>Fri, 10 Nov 2006 19:55:00 +0000</pubDate>
+ <dc:creator>bjaspan</dc:creator>
+ <guid isPermaLink="false">6 at http://jaspan.org</guid>
+</item>
+<item>
+ <title>The Seven C&#039;s Border Technique</title>
+ <link>http://jaspan.org/seven_cs_border_technique</link>
+ <description>&lt;h3&gt;Continuously Changing Curved Clear Corners Containing Content&lt;/h3&gt;
+
+&lt;p&gt;&lt;img style=&quot;float: right; margin: 0 0 5px 5px; border: 1px solid gray;&quot; src=&quot;/sites/default/files/pod-example/client-design.gif&quot; alt=&quot;Screenshot of client design&quot; /&gt;A client presented me with an existing visual design for their new web site.  They had the layered image in Photoshop from their graphic artists and wanted me to convert it to working HTML/CSS.  Among other elements, the design featured boxed regions with transparent large-radius curved corners on a gradient background.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;http://jaspan.org/seven_cs_border_technique&quot; target=&quot;_blank&quot;&gt;read more&lt;/a&gt;&lt;/p&gt;</description>
+ <category domain="http://jaspan.org/topic/css">css</category>
+ <category domain="http://jaspan.org/topic/jquery">jquery</category>
+ <category domain="http://jaspan.org/topic/web">web</category>
+ <pubDate>Sat, 04 Nov 2006 15:45:12 +0000</pubDate>
+ <dc:creator>bjaspan</dc:creator>
+ <guid isPermaLink="false">4 at http://jaspan.org</guid>
+</item>
+</channel>
+</rss>

@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xml:base="http://jaspan.org"  xmlns:dc="http://purl.org/dc/elements/1.1/">
+<channel>
+ <title>Barry Jaspan - speaking</title>
+ <link>http://jaspan.org/taxonomy/term/11/0</link>
+ <description></description>
+ <language>en</language>
+<item>
+ <title>Acquia Web 2.0 Expo Launch Pad video</title>
+ <link>http://jaspan.org/acquia-web-2-0-expo-launch-pad-video</link>
+ <description>&lt;p&gt;On April 24, Jeff Whatcott and I gave a 5-minute Drupal demonstration and Acquia pitch at the &lt;a href=&quot;http://jaspan.com/web-20-expo-launch-pad&quot;&gt;Web 2.0 Expo Launch Pad&lt;/a&gt; event.  Here&#039;s the video (&lt;a rel=&quot;external&quot; href=&quot;http://blip.tv/file/856641/&quot;&gt;larger version here&lt;/a&gt;).&lt;/p&gt;
+
+&lt;object type=&quot;application/x-shockwave-flash&quot; data=&quot;http://blip.tv/scripts/flash/showplayer.swf?enablejs=true&amp;feedurl=http%3A%2F%2Fweb2expo%2Eblip%2Etv%2Frss&amp;file=http%3A%2F%2Fblip%2Etv%2Frss%2Fflash%2F863094%3Freferrer%3Dblip%2Etv%26source%3D1&amp;showplayerpath=http%3A%2F%2Fblip%2Etv%2Fscripts%2Fflash%2Fshowplayer%2Eswf&quot; width=&quot;400&quot; height=&quot;255&quot; allowfullscreen=&quot;true&quot; id=&quot;showplayer&quot;&gt;&lt;param name=&quot;movie&quot; value=&quot;http://blip.tv/scripts/flash/showplayer.swf?enablejs=true&amp;feedurl=http%3A%2F%2Fweb2expo%2Eblip%2Etv%2Frss&amp;file=http%3A%2F%2Fblip%2Etv%2Frss%2Fflash%2F863094%3Freferrer%3Dblip%2Etv%26source%3D1&amp;showplayerpath=http%3A%2F%2Fblip%2Etv%2Fscripts%2Fflash%2Fshowplayer%2Eswf&quot; /&gt;&lt;param name=&quot;quality&quot; value=&quot;best&quot; /&gt;&lt;embed src=&quot;http://blip.tv/scripts/flash/showplayer.swf?enablejs=true&amp;feedurl=http%3A%2F%2Fweb2expo%2Eblip%2Etv%2Frss&amp;file=http%3A%2F%2Fblip%2Etv%2Frss%2Fflash%2F863094%3Freferrer%3Dblip%2Etv%26source%3D1&amp;showplayerpath=http%3A%2F%2Fblip%2Etv%2Fscripts%2Fflash%2Fshowplayer%2Eswf&quot; quality=&quot;best&quot; width=&quot;400&quot; height=&quot;255&quot; name=&quot;showplayer&quot; type=&quot;application/x-shockwave-flash&quot;&gt;&lt;/embed&gt;&lt;/object&gt;
+&lt;p&gt;&lt;a href=&quot;http://jaspan.org/acquia-web-2-0-expo-launch-pad-video&quot; target=&quot;_blank&quot;&gt;read more&lt;/a&gt;&lt;/p&gt;</description>
+ <category domain="http://jaspan.org/topic/acquia">acquia</category>
+ <category domain="http://jaspan.org/topic/drupal">drupal</category>
+ <category domain="http://jaspan.org/topic/launch-pad">launch pad</category>
+ <category domain="http://jaspan.org/topic/speaking">speaking</category>
+ <category domain="http://jaspan.org/topic/web-2-0">web 2.0</category>
+ <pubDate>Thu, 01 May 2008 17:37:43 +0000</pubDate>
+ <dc:creator>bjaspan</dc:creator>
+ <guid isPermaLink="false">47 at http://jaspan.org</guid>
+</item>
+<item>
+ <title>Speaking at Web 2.0 Expo San Francisco: Launch Pad</title>
+ <link>http://jaspan.org/speaking-web-2-0-expo-san-francisco-launch-pad</link>
+ <description>&lt;p&gt;On Thursday, April 24 I&#039;ll have the privilege of demonstrating Drupal at the &lt;a href=&quot;http://en.oreilly.com/webexsf2008/public/content/launchpad&quot; rel=&quot;external&quot;&gt;Web 2.0 Expo Launch Pad event&lt;/a&gt; in San Francisco.  Acquia and five other companies will have five minutes each to demo their product or service in front of a large audience and a panel of VC&#039;s.  It&#039;s a huge honor for Acquia to be chosen among the 150 companies that submitted applications and a wonderful opportunity to show off Drupal in front of thousands of its potentially likely users.&lt;/p&gt;
+&lt;p&gt;In February, I gave a two-hour talk about Drupal at the Boston PHP User&#039;s Group.  In the past I&#039;ve spent as long as five full days teaching Drupal developer seminars.  In San Francisco, I&#039;ll have &lt;em&gt;three minutes&lt;/em&gt;&amp;mdash;Acquia&#039;s VP of Marketing Jeff Whatcott seems to insist on spending at least some of our time talking about our company :-).  How would &lt;em&gt;you&lt;/em&gt; demonstrate Drupal&#039;s depth and flexibility in three minutes?  What would you show?&lt;/p&gt;
+&lt;p&gt;I hope you are able to join us in San Francisco to find out our answer to this challenge.  Launch Pad starts at 1:30pm PDT and we are first up, so do not be late!  Note that you can attend the session &lt;em&gt;for free&lt;/em&gt; using an Expo Only pass&amp;mdash;use the discount code websf08opw when you register.&lt;/p&gt;
+&lt;p&gt;For those who can&#039;t make it, we&#039;ll post video online as soon as we can afterwards.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;http://jaspan.org/speaking-web-2-0-expo-san-francisco-launch-pad&quot; target=&quot;_blank&quot;&gt;read more&lt;/a&gt;&lt;/p&gt;</description>
+ <category domain="http://jaspan.org/topic/drupal">drupal</category>
+ <category domain="http://jaspan.org/topic/san-francisco">san francisco</category>
+ <category domain="http://jaspan.org/topic/speaking">speaking</category>
+ <pubDate>Mon, 21 Apr 2008 19:16:16 +0000</pubDate>
+ <dc:creator>bjaspan</dc:creator>
+ <guid isPermaLink="false">44 at http://jaspan.org</guid>
+</item>
+<item>
+ <title>Speaking at Drupalcon Boston 2008: The Future of Fields</title>
+ <link>http://jaspan.org/speaking-drupalcon-boston-2008-future-fields</link>
+ <description>&lt;p&gt;&lt;a rel=&quot;external&quot; href=&quot;http://boston2008.drupalcon.org&quot;&gt;Drupalcon Boston 2008&lt;/a&gt; takes place from March 3, 2008 to March 7, 2008 at the Boston Convention and Expo Center.  With a (predicted) sold-out crowd of 800 attendees, three top-notch keynote speakers, 60 sessions, industry networking events, a job fair, code sprint, and more, it is going to be quite a party!&lt;/p&gt;
+
+&lt;p&gt;Along with three colleagues, I&amp;#8217;ll be speaking on Tuesday morning about &lt;a rel=&quot;external&quot; href=&quot;http://boston2008.drupalcon.org/session/future-fields&quot;&gt;The Future of Fields&lt;/a&gt;:&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;http://jaspan.org/speaking-drupalcon-boston-2008-future-fields&quot; target=&quot;_blank&quot;&gt;read more&lt;/a&gt;&lt;/p&gt;</description>
+ <category domain="http://jaspan.org/topic/boston">boston</category>
+ <category domain="http://jaspan.org/topic/drupal">drupal</category>
+ <category domain="http://jaspan.org/topic/drupalcon">drupalcon</category>
+ <category domain="http://jaspan.org/topic/speaking">speaking</category>
+ <pubDate>Mon, 25 Feb 2008 17:15:07 +0000</pubDate>
+ <dc:creator>bjaspan</dc:creator>
+ <guid isPermaLink="false">42 at http://jaspan.org</guid>
+</item>
+<item>
+ <title>Speaking at BostonPHP on 02/28/2008: An in depth view of Drupal</title>
+ <link>http://jaspan.org/speaking-bostonphp-02-28-2008-depth-view-drupal</link>
+ <description>&lt;p&gt;I&amp;#8217;ll be speaking at the &lt;a href=&quot;http://www.bostonphp.org&quot;&gt;BostonPHP User&amp;#8217;s Group&lt;/a&gt; on Thursday, February 28, 2008 at 6:30pm:&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;http://jaspan.org/speaking-bostonphp-02-28-2008-depth-view-drupal&quot; target=&quot;_blank&quot;&gt;read more&lt;/a&gt;&lt;/p&gt;</description>
+ <category domain="http://jaspan.org/topic/bostonphp">bostonphp</category>
+ <category domain="http://jaspan.org/topic/drupal">drupal</category>
+ <category domain="http://jaspan.org/topic/php">php</category>
+ <category domain="http://jaspan.org/topic/speaking">speaking</category>
+ <pubDate>Mon, 25 Feb 2008 16:59:40 +0000</pubDate>
+ <dc:creator>bjaspan</dc:creator>
+ <guid isPermaLink="false">41 at http://jaspan.org</guid>
+</item>
+<item>
+ <title>Alive, Kicking, and Speaking in Barcelona</title>
+ <link>http://jaspan.org/alive-kicking-and-speaking-barcelona</link>
+ <description>&lt;p&gt;Some of you may have noticed (who am I kidding?  there is no &quot;you&quot; reading this site regularly...) that I&#039;ve been gone awhile; my previous post here was in May.  Well, I just &lt;a href=&quot;http://heatherandbarry.org/wedding&quot; rel=&quot;external&quot;&gt;got married&lt;/a&gt; and so have been, ah, rather busy. :-)  I am finally back from the land of endless planning and greatly looking forward to DrupalCon 2007 in Barcelona.  Besides all the Drupal excitement, this will also be my first trip with &lt;em&gt;my wife&lt;/em&gt; (I keep emphasizing that word assuming it will eventually seem real) since our wedding; the official honeymoon isn&#039;t until later this year.&lt;/p&gt;
+&lt;p&gt;More relevantly, I&#039;ll be giving a variety of presentations at &lt;a href=&quot;http://barcelona2007.drupalcon.org&quot; rel=&quot;external&quot;&gt;DrupalCon 2007&lt;/a&gt;:&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;http://jaspan.org/alive-kicking-and-speaking-barcelona&quot; target=&quot;_blank&quot;&gt;read more&lt;/a&gt;&lt;/p&gt;</description>
+ <category domain="http://jaspan.org/topic/barcelona">barcelona</category>
+ <category domain="http://jaspan.org/topic/drupal">drupal</category>
+ <category domain="http://jaspan.org/topic/drupalcon">drupalcon</category>
+ <category domain="http://jaspan.org/topic/observer">observer</category>
+ <category domain="http://jaspan.org/topic/schema">schema</category>
+ <category domain="http://jaspan.org/topic/speaking">speaking</category>
+ <pubDate>Fri, 14 Sep 2007 03:12:33 +0000</pubDate>
+ <dc:creator>bjaspan</dc:creator>
+ <guid isPermaLink="false">33 at http://jaspan.org</guid>
+</item>
+<item>
+ <title>Web seminar: Using Images with Drupal</title>
+ <link>http://jaspan.org/web-seminar-using-images-drupal</link>
+ <description>&lt;p&gt;On June 21, 2007 at 1pm US/Eastern, I’ll be giving an online seminar titled &lt;em&gt;Using Images with Drupal&lt;/em&gt;.  Drupal has a wide variety of methods and modules for uploading, storing, and displaying images.  This seminar will help you decide which approaches best meet the needs of your site.  It covers:&lt;/p&gt;
+
+&lt;ul&gt;
+&lt;li&gt;Creating image nodes with the Image module.
+
+&lt;ul&gt;
+&lt;li&gt;Associating Image nodes to posts with Image Attach.&lt;/li&gt;
+&lt;li&gt;Embedding images in content with Image Assist.&lt;/li&gt;
+&lt;/ul&gt;&lt;/li&gt;
+&lt;li&gt;Adding image fields to custom node types.
+
+&lt;ul&gt;
+&lt;li&gt;Using multiple images and/or multiple image fields.&lt;/li&gt;
+&lt;li&gt;Automatically formatting image fields with the imagecache module.&lt;/li&gt;
+&lt;li&gt;Controlling image field display.&lt;/li&gt;
+&lt;/ul&gt;&lt;/li&gt;
+&lt;li&gt;Showing multiple images on a page with dynamic &amp;#8220;previous/next&amp;#8221; links.&lt;/li&gt;
+&lt;li&gt;Using Views to display images in node lists.&lt;/li&gt;
+&lt;li&gt;Associating images with categories with Taxonomy Image.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;This event will be live with interactive audio, screen casting, and Q&amp;amp;A. Space is limited. Register now at &lt;a href=&quot;http://druplinars.com/using-images-drupal&quot; title=&quot;http://druplinars.com/using-images-drupal&quot;&gt;http://druplinars.com/using-images-drupal&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;http://jaspan.org/web-seminar-using-images-drupal&quot; target=&quot;_blank&quot;&gt;read more&lt;/a&gt;&lt;/p&gt;</description>
+ <category domain="http://jaspan.org/topic/drupal">drupal</category>
+ <category domain="http://jaspan.org/topic/images">images</category>
+ <category domain="http://jaspan.org/topic/speaking">speaking</category>
+ <pubDate>Wed, 13 Jun 2007 14:41:41 +0000</pubDate>
+ <dc:creator>bjaspan</dc:creator>
+ <guid isPermaLink="false">32 at http://jaspan.org</guid>
+</item>
+<item>
+ <title>Free web seminar: Intro to Drupal: Installation and Basics</title>
+ <link>http://jaspan.org/free-web-seminar-intro-drupal-installation-and-basics</link>
+ <description>&lt;p&gt;On June 15, 2007 at 1pm US/Eastern, I&amp;#8217;ll be giving a free online seminar titled &lt;em&gt;Introduction to Drupal: Installation and Basics&lt;/em&gt;.  This seminar is an introduction to Drupal for first-timers. It covers:&lt;/p&gt;
+
+&lt;ul&gt;
+&lt;li&gt;Installation&lt;/li&gt;
+&lt;li&gt;Creating and managing content pages&lt;/li&gt;
+&lt;li&gt;Basic site-building features: modules, comments, menus, sidebar blocks, categories, and more&lt;/li&gt;
+&lt;li&gt;User accounts and access control&lt;/li&gt;
+&lt;li&gt;Defining custom object types with the Content Construction Kit (CCK)&lt;/li&gt;
+&lt;li&gt;Displaying lists and summaries of content with Views&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;This seminar will help you decide if Drupal is the right website solution for you and provides the foundation for all other seminars offered at Druplinars.com.&lt;/p&gt;
+
+&lt;p&gt;This event will be live with interactive audio, screen casting, and Q&amp;amp;A.  Space is limited.  &lt;a href=&quot;http://druplinars.com/introduction-to-drupal&quot; rel=&quot;external&quot;&gt;Register now&lt;/a&gt; at &lt;a href=&quot;http://druplinars.com/introduction-to-drupal&quot; title=&quot;http://druplinars.com/introduction-to-drupal&quot;&gt;http://druplinars.com/introduction-to-drupal&lt;/a&gt;.&lt;/p&gt;
+
+&lt;p&gt;Instructors wanted! See &lt;a href=&quot;http://druplinars.com/teach&quot; title=&quot;http://druplinars.com/teach&quot;&gt;http://druplinars.com/teach&lt;/a&gt; for details.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;http://jaspan.org/free-web-seminar-intro-drupal-installation-and-basics&quot; target=&quot;_blank&quot;&gt;read more&lt;/a&gt;&lt;/p&gt;</description>
+ <category domain="http://jaspan.org/topic/drupal">drupal</category>
+ <category domain="http://jaspan.org/topic/speaking">speaking</category>
+ <pubDate>Mon, 11 Jun 2007 15:05:13 +0000</pubDate>
+ <dc:creator>bjaspan</dc:creator>
+ <guid isPermaLink="false">31 at http://jaspan.org</guid>
+</item>
+<item>
+ <title>Free web seminar: Site building in Drupal</title>
+ <link>http://jaspan.org/free-web-seminar-site-building-drupal</link>
+ <description>&lt;p&gt;I just launched &lt;a href=&quot;http://druplinars.com&quot; title=&quot;http://druplinars.com&quot;&gt;http://druplinars.com&lt;/a&gt;, a new site that offers online training seminars for the Drupal community.&lt;/p&gt;
+&lt;p&gt;On May 10, 2007 at 1pm US/Eastern, I&#039;ll be giving a free seminar titled &quot;Site building with Drupal: CCK, Views, E-Commerce, and more.&quot;  It will a behind-the-scenes tour of how to build a site like Druplinars.com using the powerful features of core and contributed Drupal modules (CCK, Views, E-Commerce, imagecache, Persistent Login, securepages, and more) and also showing when custom coding is necessary. This event will be live with interactive audio, screen casting, and Q&amp;amp;A.&lt;br /&gt;
+Space is limited.&lt;/p&gt;
+&lt;p&gt;Instructors wanted!  See &lt;a href=&quot;http://druplinars.com/teach&quot; title=&quot;http://druplinars.com/teach&quot;&gt;http://druplinars.com/teach&lt;/a&gt; for details.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;http://jaspan.org/free-web-seminar-site-building-drupal&quot; target=&quot;_blank&quot;&gt;read more&lt;/a&gt;&lt;/p&gt;</description>
+ <category domain="http://jaspan.org/topic/drupal">drupal</category>
+ <category domain="http://jaspan.org/topic/speaking">speaking</category>
+ <pubDate>Tue, 08 May 2007 04:03:56 +0000</pubDate>
+ <dc:creator>bjaspan</dc:creator>
+ <guid isPermaLink="false">28 at http://jaspan.org</guid>
+</item>
+</channel>
+</rss>

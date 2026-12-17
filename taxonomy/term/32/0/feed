@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xml:base="http://jaspan.org"  xmlns:dc="http://purl.org/dc/elements/1.1/">
+<channel>
+ <title>Barry Jaspan - dx</title>
+ <link>http://jaspan.org/taxonomy/term/32/0</link>
+ <description></description>
+ <language>en</language>
+<item>
+ <title>The DX Files: A voice from the field</title>
+ <link>http://jaspan.org/dx-files-voice-field</link>
+ <description>&lt;p&gt;This is part five of my series, &lt;a href=&quot;http://jaspan.com/dx-files-improving-drupal-developer-experience&quot;&gt;The DX Files: Improving Drupal Developer Experience&lt;/a&gt;.  Today I am simply posting, verbatim, a message that a potential new Drupal developer sent me.  The point here is just to understand how Drupal&#039;s DX influences the way it is perceived and the kind of people that want to work with it.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;http://jaspan.org/dx-files-voice-field&quot; target=&quot;_blank&quot;&gt;read more&lt;/a&gt;&lt;/p&gt;</description>
+ <category domain="http://jaspan.org/topic/acquia">acquia</category>
+ <category domain="http://jaspan.org/topic/drupal">drupal</category>
+ <category domain="http://jaspan.org/topic/dx">dx</category>
+ <category domain="http://jaspan.org/topic/dx-files">dx files</category>
+ <pubDate>Sat, 25 Apr 2009 19:12:08 +0000</pubDate>
+ <dc:creator>bjaspan</dc:creator>
+ <guid isPermaLink="false">58 at http://jaspan.org</guid>
+</item>
+<item>
+ <title>The DX Files: Static caching in Drupal</title>
+ <link>http://jaspan.org/dx-files-static-caching-drupal</link>
+ <description>&lt;p&gt;This is part four of my series, &lt;a href=&quot;http://jaspan.com/dx-files-improving-drupal-developer-experience&quot;&gt;The DX Files: Improving Drupal Developer Experience&lt;/a&gt;.  I started this series with fairly simplistic suggestions.  They proved not very popular and some of them I agree were of questionable benefit due to PHP&amp;#8217;s nature.  I was pleased to discover, however, that they nevertheless had quite an impact on raising the visibility of &amp;#8220;Developer Experience&amp;#8221; within the Drupal community.  I am therefore ready to move on to some of the more complex DX issues in Drupal.&lt;/p&gt;
+
+&lt;p&gt;The most important DX change Drupal needs to make is switching from a form-driven model to an API-driven model.  There are many parts to such a change.  Today&amp;#8217;s topic: static caching.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;http://jaspan.org/dx-files-static-caching-drupal&quot; target=&quot;_blank&quot;&gt;read more&lt;/a&gt;&lt;/p&gt;</description>
+ <category domain="http://jaspan.org/topic/acquia">acquia</category>
+ <category domain="http://jaspan.org/topic/developer-experience">developer experience</category>
+ <category domain="http://jaspan.org/topic/drupal">drupal</category>
+ <category domain="http://jaspan.org/topic/dx">dx</category>
+ <category domain="http://jaspan.org/topic/static-caching">static caching</category>
+ <pubDate>Wed, 05 Nov 2008 18:56:09 +0000</pubDate>
+ <dc:creator>bjaspan</dc:creator>
+ <guid isPermaLink="false">55 at http://jaspan.org</guid>
+</item>
+<item>
+ <title>The DX Files: Abandon Anonymous Arrays of Attributes</title>
+ <link>http://jaspan.org/dx-files-abandon-anonymous-arrays-attributes</link>
+ <description>&lt;p&gt;This is part three of my series, &lt;a href=&quot;dx-files-improving-drupal-developer-experience&quot;&gt;The DX Files: Improving Drupal Developer Experience&lt;/a&gt;.  This time, I&amp;#8217;m suggesting changing some of Drupal&amp;#8217;s most basic data structures and APIs by replacing anonymous arrays with well-defined data structures.  I fully expect lots of disagreement.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;http://jaspan.org/dx-files-abandon-anonymous-arrays-attributes&quot; target=&quot;_blank&quot;&gt;read more&lt;/a&gt;&lt;/p&gt;</description>
+ <category domain="http://jaspan.org/topic/acquia">acquia</category>
+ <category domain="http://jaspan.org/topic/developer-experience">developer experience</category>
+ <category domain="http://jaspan.org/topic/drupal">drupal</category>
+ <category domain="http://jaspan.org/topic/dx">dx</category>
+ <pubDate>Tue, 12 Aug 2008 16:07:46 +0000</pubDate>
+ <dc:creator>bjaspan</dc:creator>
+ <guid isPermaLink="false">53 at http://jaspan.org</guid>
+</item>
+<item>
+ <title>The DX Files: Defined constants as API arguments</title>
+ <link>http://jaspan.org/dx-files-defined-constants-vs-booleans-function-parameters</link>
+ <description>&lt;p&gt;This is part two of my series, &lt;a href=&quot;dx-files-improving-drupal-developer-experience&quot;&gt;The DX Files: Improving Drupal Developer Experience&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Many Drupal APIs accept a boolean argument (TRUE or FALSE) to determine some behavior.   I believe that practice should be banned in all but exceptional cases, instead using a defined constant with a descriptive name.&lt;/p&gt;
+&lt;p&gt;Here is a perfect example from Drupal core:&lt;/p&gt;
+&lt;div class=&quot;codeblock&quot;&gt;&lt;code&gt;&lt;span style=&quot;color: #000000&quot;&gt;&lt;span style=&quot;color: #0000BB&quot;&gt;&amp;lt;?php&lt;br /&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp; $output &lt;/span&gt;&lt;span style=&quot;color: #007700&quot;&gt;= &lt;/span&gt;&lt;span style=&quot;color: #0000BB&quot;&gt;node_view&lt;/span&gt;&lt;span style=&quot;color: #007700&quot;&gt;(&lt;/span&gt;&lt;span style=&quot;color: #0000BB&quot;&gt;$node&lt;/span&gt;&lt;span style=&quot;color: #007700&quot;&gt;, &lt;/span&gt;&lt;span style=&quot;color: #0000BB&quot;&gt;FALSE&lt;/span&gt;&lt;span style=&quot;color: #007700&quot;&gt;, &lt;/span&gt;&lt;span style=&quot;color: #0000BB&quot;&gt;TRUE&lt;/span&gt;&lt;span style=&quot;color: #007700&quot;&gt;);&lt;br /&gt;&lt;/span&gt;&lt;span style=&quot;color: #0000BB&quot;&gt;?&amp;gt;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/div&gt;
+&lt;p&gt;Now, quick!  Who can tell me what passing FALSE as the second argument and TRUE as the third argument means?&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;http://jaspan.org/dx-files-defined-constants-vs-booleans-function-parameters&quot; target=&quot;_blank&quot;&gt;read more&lt;/a&gt;&lt;/p&gt;</description>
+ <category domain="http://jaspan.org/topic/acquia">acquia</category>
+ <category domain="http://jaspan.org/topic/developer-experience">developer experience</category>
+ <category domain="http://jaspan.org/topic/drupal">drupal</category>
+ <category domain="http://jaspan.org/topic/dx">dx</category>
+ <pubDate>Wed, 02 Jul 2008 17:50:01 +0000</pubDate>
+ <dc:creator>bjaspan</dc:creator>
+ <guid isPermaLink="false">50 at http://jaspan.org</guid>
+</item>
+<item>
+ <title>The DX Files: Improving Drupal Developer Experience</title>
+ <link>http://jaspan.org/dx-files-improving-drupal-developer-experience</link>
+ <description>&lt;p&gt;I am declaring a personal crusade to improve Drupal&amp;#8217;s &amp;#8220;Developer Experience,&amp;#8221; which I hereby abbreviate as &amp;#8220;DX.&amp;#8221;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;http://jaspan.org/dx-files-improving-drupal-developer-experience&quot; target=&quot;_blank&quot;&gt;read more&lt;/a&gt;&lt;/p&gt;</description>
+ <category domain="http://jaspan.org/topic/acquia">acquia</category>
+ <category domain="http://jaspan.org/topic/developer-experience">developer experience</category>
+ <category domain="http://jaspan.org/topic/drupal">drupal</category>
+ <category domain="http://jaspan.org/topic/dx">dx</category>
+ <pubDate>Fri, 16 May 2008 16:36:46 +0000</pubDate>
+ <dc:creator>bjaspan</dc:creator>
+ <guid isPermaLink="false">48 at http://jaspan.org</guid>
+</item>
+</channel>
+</rss>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xml:base="http://jaspan.org"  xmlns:dc="http://purl.org/dc/elements/1.1/">
+<channel>
+ <title>Barry Jaspan - barcelona</title>
+ <link>http://jaspan.org/taxonomy/term/14/0</link>
+ <description></description>
+ <language>en</language>
+<item>
+ <title>Alive, Kicking, and Speaking in Barcelona</title>
+ <link>http://jaspan.org/alive-kicking-and-speaking-barcelona</link>
+ <description>&lt;p&gt;Some of you may have noticed (who am I kidding?  there is no &quot;you&quot; reading this site regularly...) that I&#039;ve been gone awhile; my previous post here was in May.  Well, I just &lt;a href=&quot;http://heatherandbarry.org/wedding&quot; rel=&quot;external&quot;&gt;got married&lt;/a&gt; and so have been, ah, rather busy. :-)  I am finally back from the land of endless planning and greatly looking forward to DrupalCon 2007 in Barcelona.  Besides all the Drupal excitement, this will also be my first trip with &lt;em&gt;my wife&lt;/em&gt; (I keep emphasizing that word assuming it will eventually seem real) since our wedding; the official honeymoon isn&#039;t until later this year.&lt;/p&gt;
+&lt;p&gt;More relevantly, I&#039;ll be giving a variety of presentations at &lt;a href=&quot;http://barcelona2007.drupalcon.org&quot; rel=&quot;external&quot;&gt;DrupalCon 2007&lt;/a&gt;:&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;http://jaspan.org/alive-kicking-and-speaking-barcelona&quot; target=&quot;_blank&quot;&gt;read more&lt;/a&gt;&lt;/p&gt;</description>
+ <category domain="http://jaspan.org/topic/barcelona">barcelona</category>
+ <category domain="http://jaspan.org/topic/drupal">drupal</category>
+ <category domain="http://jaspan.org/topic/drupalcon">drupalcon</category>
+ <category domain="http://jaspan.org/topic/observer">observer</category>
+ <category domain="http://jaspan.org/topic/schema">schema</category>
+ <category domain="http://jaspan.org/topic/speaking">speaking</category>
+ <pubDate>Fri, 14 Sep 2007 03:12:33 +0000</pubDate>
+ <dc:creator>bjaspan</dc:creator>
+ <guid isPermaLink="false">33 at http://jaspan.org</guid>
+</item>
+</channel>
+</rss>

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xml:base="http://jaspan.org"  xmlns:dc="http://purl.org/dc/elements/1.1/">
+<channel>
+ <title>Barry Jaspan - businessweek</title>
+ <link>http://jaspan.org/taxonomy/term/25/0</link>
+ <description></description>
+ <language>en</language>
+<item>
+ <title>An Avalanche of Amazing Occurrences</title>
+ <link>http://jaspan.org/avalanche-amazing-occurrences</link>
+ <description>&lt;p&gt;This has been an almost absurdly busy news week for Drupal and Acquia.  It&amp;#8217;s like riding on a freight train, strapped to the front of the engine, traveling at 100 mph (*).  Just to sum up:&lt;/p&gt;
+
+&lt;ul&gt;
+&lt;li&gt;&lt;div style=&quot;float:left; margin-right:1.5em;&quot;&gt;&lt;script&gt;
+digg_url = &#039;http://digg.com/tech_news/Businessweek_com_picks_the_Best_Young_Entrepreneurs_in_Tech&#039;;
+&lt;/script&gt;&lt;script src=&quot;http://digg.com/api/diggthis.js&quot;&gt;&lt;/script&gt;
+&lt;/div&gt;&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;Acquia&amp;#8217;s CTO and my highly esteemed co-worker Dries Buytaert was named one of the &lt;a rel=&quot;external&quot; href=&quot;http://www.businessweek.com/technology/content/apr2008/tc20080417_388737.htm?chan=technology_special+report+--+best+young+entrepreneurs_best+young+entrepreneurs&quot;&gt;Top Tech Entrepreneurs Under 30 by BusinessWeek magazine&lt;/a&gt;.  Way to go, Dries!&lt;/p&gt;
+
+&lt;div style=&quot;clear:both&quot;&gt;&lt;/div&gt;
+
+&lt;ul&gt;
+&lt;li&gt;&lt;div style=&quot;float:left; margin-right:1.5em;&quot;&gt;&lt;script&gt;
+digg_url = &#039;http://digg.com/software/Drupal_wins_Webware_100_award_Publishing_and_Photography&#039;;
+&lt;/script&gt;&lt;script src=&quot;http://digg.com/api/diggthis.js&quot;&gt;&lt;/script&gt;&lt;/div&gt;
+
+&lt;p&gt;Drupal is a &lt;a rel=&quot;external&quot; href=&quot;http://www.webware.com/8301-13546_109-9913290-29.html&quot;&gt;Webware 100 Award Winner&lt;/a&gt;.  Way to go, Drupal community!  If you will be in San Francisco this week, join us at the Webware Party at Web 2.0 in San Francisco, Thu Apr 24 16:30 – 18:00 (PDT), Web 2.0 Expo official Booth Crawl.  The event is free; &lt;a rel=&quot;external&quot; href=&quot;https://en.oreilly.com/webexsf2008/public/register&quot;&gt;register online&lt;/a&gt; with the promo code: &amp;#8220;websf08wbw&amp;#8221;.&lt;/p&gt;&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;div style=&quot;clear:both&quot;&gt;&lt;/div&gt;
+
+&lt;ul&gt;
+&lt;li&gt;&lt;p&gt;Following the Drupal Paris Testing Sprint, &lt;a rel=&quot;external&quot; href=&quot;http://buytaert.net/a-test-framework-in-drupal-7&quot;&gt;Drupal now has a testing framework in core&lt;/a&gt;.  This is an incredibly important milestone for the Drupal community and one that I hope will have far-reaching positive implications for Drupal&amp;#8217;s future stability and capability.&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;I will be presenting Drupal at the &lt;a href=&quot;http://jaspan.com/web-20-expo-launch-pad&quot;&gt;Web 2.0 Expo San Francisco Launch Pad&lt;/a&gt; event on Thursday, April 24, 2008.  You can attend this event for free as well; follow the link for details.&lt;/p&gt;&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;Life here at Acquia is definitely picking up speed.&lt;/p&gt;
+
+&lt;p&gt;(*) If I lived in Europe, I would have said &lt;a rel=&quot;external&quot; href=&quot;http://en.wikipedia.org/wiki/TGV&quot;&gt;200 mph&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;http://jaspan.org/avalanche-amazing-occurrences&quot; target=&quot;_blank&quot;&gt;read more&lt;/a&gt;&lt;/p&gt;</description>
+ <category domain="http://jaspan.org/topic/businessweek">businessweek</category>
+ <category domain="http://jaspan.org/topic/dries">dries</category>
+ <category domain="http://jaspan.org/topic/drupal">drupal</category>
+ <category domain="http://jaspan.org/topic/testing">testing</category>
+ <category domain="http://jaspan.org/topic/web-2-0-expo">web 2.0 expo</category>
+ <category domain="http://jaspan.org/topic/webware-100">webware 100</category>
+ <pubDate>Mon, 21 Apr 2008 20:47:53 +0000</pubDate>
+ <dc:creator>bjaspan</dc:creator>
+ <guid isPermaLink="false">45 at http://jaspan.org</guid>
+</item>
+</channel>
+</rss>

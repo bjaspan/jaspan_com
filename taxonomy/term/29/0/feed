@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xml:base="http://jaspan.org"  xmlns:dc="http://purl.org/dc/elements/1.1/">
+<channel>
+ <title>Barry Jaspan - community</title>
+ <link>http://jaspan.org/taxonomy/term/29/0</link>
+ <description></description>
+ <language>en</language>
+<item>
+ <title>Building Community</title>
+ <link>http://jaspan.org/building-community</link>
+ <description>&lt;p&gt;At the Web 2.0 Expo in San Francisco last week I attended the session &amp;#8220;Community Building: Good, Bad, and Ugly.&amp;#8221;  More than anything else, it reminded me of the &amp;#8220;Building Community&amp;#8221; session hosted by Laura Scott of &lt;a rel=&quot;external&quot; href=&quot;http://pingv.com/&quot;&gt;pingVision&lt;/a&gt; that I attended a year ago at the OSCMS 2007 conference in Sunnyvale last April.  I went to Laura&amp;#8217;s session with no expectations (there was nothing else in that time slot I wanted to attend) and was really pleased to find the discussion relevant with tangible, actionable ideas I understood and could use.  I&amp;#8217;ve been meaning to post my notes from that session for a year and now I&amp;#8217;m finally motived.   So, here they are!&lt;/p&gt;
+
+&lt;p&gt;In addition to these notes, &lt;a rel=&quot;external&quot; href=&quot;http://video.google.com/videoplay?docid=5284441001425523277&amp;q=Building+Community&amp;ei=MWIWSNzCMIS4rgKI9rz2BA&quot;&gt;video of the OSCMS session&lt;/a&gt; is available.  I am the second person to Laura&amp;#8217;s right.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;http://jaspan.org/building-community&quot; target=&quot;_blank&quot;&gt;read more&lt;/a&gt;&lt;/p&gt;</description>
+ <category domain="http://jaspan.org/topic/community">community</category>
+ <category domain="http://jaspan.org/topic/drupal">drupal</category>
+ <pubDate>Mon, 28 Apr 2008 21:15:18 +0000</pubDate>
+ <dc:creator>bjaspan</dc:creator>
+ <guid isPermaLink="false">46 at http://jaspan.org</guid>
+</item>
+</channel>
+</rss>

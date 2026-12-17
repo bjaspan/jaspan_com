@@ -1,0 +1,184 @@
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+
+  <head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <title>Tainted Bugs (or, Automatically detecting XSS security holes) | Barry Jaspan</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<meta name="description" content="Data tainting can automatically detect certain kinds of cross-site scripting (XSS) and SQL injection security vulnerabilities in Drupal and other PHP applications." />
+<meta name="keywords" content="php, drupal, taint, xss, sql injection, security" />
+    <link type="text/css" rel="stylesheet" media="all" href="sites/all/modules/codefilter/codefilter.css%3F7.css" />
+<link type="text/css" rel="stylesheet" media="all" href="css/css_5d5a4f83348cb904a2e6b914d8a01ea5.css" />
+<link type="text/css" rel="stylesheet" media="screen" href="css/css_acbfc1d4a6a3c9ed58217d8ebf8ea88c.css" />
+    <!--[if IE 7]>
+      <link rel="stylesheet" href="/themes/acquia/acquia_marina/ie7-fixes.css" type="text/css">
+    <![endif]-->
+    <!--[if lte IE 6]>
+      <link rel="stylesheet" href="/themes/acquia/acquia_marina/ie6-fixes.css" type="text/css">
+    <![endif]-->
+    <script type="text/javascript" src="js/js_3cf30eb1212e2978d1f7ea8a80e57c43.js"></script>
+<script type="text/javascript">
+<!--//--><![CDATA[//><!--
+jQuery.extend(Drupal.settings, { "basePath": "/", "googleanalytics": { "trackOutgoing": 1, "trackMailto": 1, "trackDownload": 1, "trackDownloadExtensions": "7z|aac|avi|csv|doc|exe|flv|gif|gz|jpe?g|js|mp(3|4|e?g)|mov|pdf|phps|png|ppt|rar|sit|tar|torrent|txt|wma|wmv|xls|xml|zip", "LegacyVersion": 0 } });
+//--><!]]>
+</script>
+  </head>
+
+  <body class="not-logged-in not-front full-node node-type-story layout-main">
+    <div id="page" class="clearfix">
+
+      <div id="header">
+        <div id="header-wrapper" class="clearfix">
+          
+                    <div id="search-box">
+            <form action="tainted-love.html"  accept-charset="UTF-8" method="post" id="search-theme-form">
+<div><div id="search" class="container-inline">
+  <div class="form-item" id="edit-search-theme-form-1-wrapper">
+ <label for="edit-search-theme-form-1">Search this site: </label>
+ <input type="text" maxlength="128" name="search_theme_form" id="edit-search-theme-form-1" size="15" value="" title="Enter the terms you wish to search for." class="form-text" />
+</div>
+<input type="submit" name="op" id="edit-submit" value="Search"  class="form-submit" />
+<input type="hidden" name="form_build_id" id="form-wMrFcDyxWF1p9LdovxSC5Zc5A-g6hwPt4Xvv8wc-MFc" value="form-wMrFcDyxWF1p9LdovxSC5Zc5A-g6hwPt4Xvv8wc-MFc"  />
+<input type="hidden" name="form_id" id="edit-search-theme-form" value="search_theme_form"  />
+</div>
+
+</div></form>
+          </div><!-- /search-box -->
+                
+          <div id="header-first">
+                                    <h1><a href="index.html" title="Home">Barry Jaspan</a></h1>
+                                  </div><!-- /header-first -->
+  
+          <div id="header-middle">
+                      </div><!-- /header-middle -->
+      
+          <div id="header-last">
+                      </div><!-- /header-last -->
+      
+        </div><!-- /header-wrapper -->
+    
+        <div id="header-bottom" class="clearfix">
+                <div id="primary-menu">
+          <ul class="menu"><li class="leaf first"><a href="index.html">Home</a></li>
+<li class="leaf"><a href="topic/clients.html">Clients</a></li>
+<li class="leaf"><a href="about.html">About</a></li>
+<li class="leaf last"><a href="contact.html">Contact</a></li>
+</ul>        </div><!-- /primary_menu -->
+                </div><!-- /header-bottom -->
+      </div><!-- /header -->
+
+      <div id="preface">
+              </div><!-- /preface -->
+
+      <div id="main">
+        <div id="main-wrapper" class="clearfix">
+          
+                  
+          
+          <div id="content-wrapper">
+                        
+                        
+            <div id="content">
+                          
+              
+              <div id="content-inner">
+                                <h1 class="title">Tainted Bugs (or, Automatically detecting XSS security holes)</h1>
+                                
+<!-- start node.tpl.php -->
+<div id="node-52" class="node odd full-node node-type-story">
+  
+  
+  <div class="meta">
+        <span class="submitted">Posted Wed, 2008-07-16 12:45 by bjaspan</span>
+      </div>
+
+  <div class="content">
+    
+<div class="messages" style="float: right; margin-left: 1em">
+<p>With apologies to <a rel="external" href="http://www.youtube.com/watch?v=NSehtaY6k1U&feature=related">Gloria Jones</a> and a <a rel="external" href="http://en.wikipedia.org/wiki/Tainted_Love">variety of others</a>...</p>
+
+<blockquote>
+Sometimes I feel there has to be a way<br />
+To improve securi-tay<br />
+To automatically prevent attacks<br />
+The bugs we fix seem not to help one bit<br />
+To make the exploit-tays<br />
+Not come back.  They should stay away!<br />
+Oh!  Tainted bugs!
+</blockquote>
+</div>
+
+<p>As part of Acquia's security testing for Acquia Drupal, I've been experimenting with automated methods for detecting security vulnerabilities in Drupal and contributed modules.  The time has come to report on my progress.  If you want to learn more about this and are going to DrupalCon Hungary 2008, <a rel="external" href="http://szeged2008.drupalcon.org/program/sessions/automatic-security-testing-with-static-and-dynamic-analysis">vote for my session proposal</a>.</p>
+<p>Data tainting is a kind of dynamic program analysis (it operates while the program is running) that can automatically detect one of the most frequent sources of security vulnerabilities: insufficiently validated user input.  The idea behind data tainting is that when data is received from an untrusted source (such as GET request parameters or some parts of the database), it is marked as "tainted." Any data derived from tainted data (such as by string concatenation, passing function arguments, etc.) is also marked tainted. When tainted data is passed to a security-sensitive destination (such as the HTML response to a page request), a taint error is raised. Finally, when tainted data is validated in specific ways, the taint mark is removed so the data can be used freely.</p>
+<p>What I am calling "Taint Drupal" is based on <a rel="external" href="ftp://ftp.porcupine.org/pub/php/php-5.2.3-taint-20071103.README.html">Taint PHP</a> work by Wietse Venema along with some Drupal-specific customization particularly regarding the database.  For more details, keep reading. </p>
+<h2>Tainting memory</h2>
+<p>Here is a simple example:</p>
+<p><div class="codeblock"><code><span style="color: #000000"><span style="color: #0000BB">&lt;?php<br /></span><span style="color: #007700">function </span><span style="color: #0000BB">message</span><span style="color: #007700">(</span><span style="color: #0000BB">$arg</span><span style="color: #007700">) {<br />&nbsp; return </span><span style="color: #DD0000">'Your name is ' </span><span style="color: #007700">. </span><span style="color: #0000BB">$arg</span><span style="color: #007700">;<br />}<br /><br /></span><span style="color: #0000BB">$name </span><span style="color: #007700">= </span><span style="color: #0000BB">$_GET</span><span style="color: #007700">[</span><span style="color: #DD0000">'name'</span><span style="color: #007700">];<br />print </span><span style="color: #0000BB">message</span><span style="color: #007700">(</span><span style="color: #0000BB">$name</span><span style="color: #007700">);<br /></span><span style="color: #0000BB">?&gt;</span></span></code></div></p>
+<p>All request parameters in $_GET come directly from the user and can contain anything; therefore, they are "born tainted."  $_GET['name'] is assigned to $name so, along with the actual value, $_GET['name']'s "taintedness" is also assigned to $name.   When $name is passed to the function message(), the $arg argument also inherits the taint value.  In the return statement, the string literal 'Your name is ' is <em>not</em> tainted because it comes from a trusted source (the program source code itself); however, when the non-tainted string literal is concatenated with the tainted $arg, the resulting string is tainted by $arg's, so the function result is also tainted.  Finally, the print() statement receives this tainted value and, because it is programmed to, generates a taint error:</p>
+
+<div class="messages error">
+print(): Argument contains data that is not converted with htmlspecialchars() or htmlentities() in  yourscript.php on line 6
+</div>
+
+<p>As the error message indicates, the problem is that we did not validate $_GET['name'] with htmlspecialchars().  If we change one line of the script to</p>
+<p><div class="codeblock"><code><span style="color: #000000"><span style="color: #0000BB">&lt;?php<br />$name </span><span style="color: #007700">= </span><span style="color: #0000BB">htmlspecialchars</span><span style="color: #007700">(</span><span style="color: #0000BB">$_GET</span><span style="color: #007700">[</span><span style="color: #DD0000">'name'</span><span style="color: #007700">]);<br /></span><span style="color: #0000BB">?&gt;</span></span></code></div></p>
+<p>the taint flag is removed from $name and print() no longer generates a warning.</p>
+<h2>Tainting database reads</h2>
+<p>This works great for data in memory during a single page request, but what about the database?  Consider a simplified version of Drupal's node table, the basis of all locally stored content:</p>
+<p><div class="codeblock"><code>CREATE TABLE node (<br />&nbsp;&nbsp; id integer auto_increment,<br />&nbsp;&nbsp; uid integer,<br />&nbsp;&nbsp; title varchar(255),<br />&nbsp;&nbsp; body text<br />);</code></div></p>
+<p>When a user submits a node, Drupal stores the exact text provided for the title and body; it performs validation during output (there is a very good reason for this approach).  Therefore, all data read from the title and body fields should be "born tainted" just like $_GET because the user has complete control over it.  The the title or body are output before being run through htmlspecialchars() or some other similar validator, a taint error should result.  The uid field, however, is the internally-generated user number for the author of the node.  The user has no control over it.  If the user is output in HTML (perhaps as part of a CSS style to allow per-user styling), no taint error should occur.</p>
+<p>In Taint Drupal, I mark the title and body fields in the <a rel="external" href="http://drupal.org/node/146843">database schema</a> as tainted (see, I <a href="http://jaspan.com/schema-project-database-abstraction-reflection-and-migration">told you</a> it would come in handy! :-)).  Whenever a SELECT query reads in these columns, my custom database driver marks them as tainted, just as if they had come directly from a user (which, ultimately, they did).  Since the uid column is not marked tainted, the database driver leaves it alone.</p>
+<h2>Taint-checking database writes</h2>
+<p>Alert readers may have noticed I wrote "the user has no control over" the uid value.  Well, what if a bug gives the user control?  Taint Drupal prevents this by performing the reverse operation of SELECT-tainting: INSERT/UPDATE-taint-checking.  Whenever it writes data to a column that is not marked tainted, it verifies that data is not tainted and logs an error if it is.  </p>
+<h2>Demonstration</h2>
+<p>Here's a perfect example of Taint Drupal in action.  Drupal 6.0 contained this code:</p>
+<p><div class="codeblock"><code><span style="color: #000000"><span style="color: #0000BB">&lt;?php<br /></span><span style="color: #007700">function </span><span style="color: #0000BB">node_page_edit</span><span style="color: #007700">(</span><span style="color: #0000BB">$node</span><span style="color: #007700">) {<br />&nbsp; </span><span style="color: #0000BB">drupal_set_title</span><span style="color: #007700">(</span><span style="color: #0000BB">$node</span><span style="color: #007700">-&gt;</span><span style="color: #0000BB">title</span><span style="color: #007700">);<br />&nbsp; return </span><span style="color: #0000BB">drupal_get_form</span><span style="color: #007700">(</span><span style="color: #0000BB">$node</span><span style="color: #007700">-&gt;</span><span style="color: #0000BB">type </span><span style="color: #007700">. </span><span style="color: #DD0000">'_node_form'</span><span style="color: #007700">, </span><span style="color: #0000BB">$node</span><span style="color: #007700">);<br />}<br /></span><span style="color: #0000BB">?&gt;</span></span></code></div></p>
+<p>In Drupal 6, the drupal_set_title() function required that the caller validate the title value, typically with check_plain(), so this code represented a XSS vulnerability.  A user could set a node's title to something like "&lt;script&gt;alert('XSS!')&lt;/script&gt;" and, when some other user or administrator visited the node's Edit page, the script could execute.  (This bug was fixed in Drupal 6.1.)</p>
+<p>With Taint Drupal, visiting the Edit page for *any* node while this bug exists generates warnings:</p>
+
+<div class="messages error">
+<ul>
+<li>warning: print() [function.print]: Argument contains data that is not converted with htmlspecialchars() or htmlentities() in .../themes/garland/page.tpl.php on line 7.</li>
+<li>warning: print() [function.print]: Argument contains data that is not converted with htmlspecialchars() or htmlentities() in .../themes/garland/page.tpl.php on line 70.</li>
+</ul>
+</div>
+
+<p>page.tpl.php lines 7 and 70 are the two places where the node title is displayed in HTML.  So, instead of waiting for someone to discover the vulnerability, Taint Drupal would have pointed it out the moment it was created.</p>
+<h2>Current status</h2>
+<p>Taint Drupal is still very much experimental.  It depends on patches to Taint PHP, a custom-built version of the PHP interpreter, minimal Drupal core patches, and a custom module.  It is also far from complete.  The Taint PHP patches are excellent but incomplete; for example, I discovered that the internal PHP function str_replace() was not taint-enabled and as a result all $_POST data processed by the Form API was being de-tainted automatically!  (I fixed that.)  Not all of Drupal's core tables are yet taint-marked correctly.  I am handling SELECT and INSERT queries, but not UPDATE or DELETE queries.  There is a lot left to do.</p>
+<p>If you'd like more details about this work, <a rel="external" href="http://szeged2008.drupalcon.org/program/sessions/automatic-security-testing-with-static-and-dynamic-analysis">vote for my session proposal at DrupalCon 2008</a>.</p>
+  </div>
+
+    <div class="terms">
+    <ul class="taxonomy"><li class="vocab Topic"><span class="vocab-name">Topic:</span> <ul class="vocab-list"><li class="vocab-term"><a href="topic/security.html" rel="tag" title="">security</a></li>, <li class="vocab-term"><a href="topic/drupal.html" rel="tag" title="">drupal</a></li>, <li class="vocab-term"><a href="topic/acquia.html" rel="tag" title="">acquia</a></li>, <li class="vocab-term"><a href="topic/taint.html" rel="tag" title="">taint</a></li></ul></li></ul>  </div>
+    
+  
+  </div>
+<!-- /#node-52 -->
+              </div><!-- /content-inner -->
+            </div><!-- /content -->
+
+                      </div><!-- /content-wrapper -->
+          
+          
+          
+                    <div id="footer" class="clearfix">
+                                                <p>&copy; Copyright 2007 Jaspan Consulting.  <a href="tainted-love.html">Valid XHTML</a>.                      </div><!-- /footer -->
+                    
+        </div><!-- /main-wrapper -->
+      </div><!-- /main -->
+    </div><!-- /page -->
+    <script type="text/javascript" src="js/js_fb260e964767403785a0585dcf595153.js"></script>
+<script type="text/javascript">
+<!--//--><![CDATA[//><!--
+var gaJsHost = (("https:" == document.location.protocol) ? "https://ssl." : "http://www.");document.write(unescape("%3Cscript src='" + gaJsHost + "google-analytics.com/ga.js' type='text/javascript'%3E%3C/script%3E"));
+//--><!]]>
+</script>
+<script type="text/javascript">
+<!--//--><![CDATA[//><!--
+var pageTracker = _gat._getTracker("UA-1323571-1");pageTracker._initData();pageTracker._trackPageview();
+//--><!]]>
+</script>
+<div id="legal-notice">Theme provided by <a href="http://www.acquia.com">Acquia, Inc.</a> under GPL license from TopNotchThemes <a href="http://www.topnotchthemes.com">Drupal themes</a></div>  </body>
+</html>

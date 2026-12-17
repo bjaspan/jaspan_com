@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xml:base="http://jaspan.org"  xmlns:dc="http://purl.org/dc/elements/1.1/">
+<channel>
+ <title>Barry Jaspan - web</title>
+ <link>http://jaspan.org/taxonomy/term/1/0</link>
+ <description></description>
+ <language>en</language>
+<item>
+ <title>Should web pages open links to external sites in a new browser window?</title>
+ <link>http://jaspan.org/poll-external-sites-new-window</link>
+ <description>&lt;div class=&quot;poll&quot;&gt;
+  
+&lt;div class=&quot;text&quot;&gt;Yes.&lt;/div&gt;
+&lt;div class=&quot;bar&quot;&gt;
+  &lt;div style=&quot;width: 39%;&quot; class=&quot;foreground&quot;&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;percent&quot;&gt;
+  39% (24 votes)
+&lt;/div&gt;
+
+&lt;div class=&quot;text&quot;&gt;Yes, if the external link is indicated semantically and visually.&lt;/div&gt;
+&lt;div class=&quot;bar&quot;&gt;
+  &lt;div style=&quot;width: 33%;&quot; class=&quot;foreground&quot;&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;percent&quot;&gt;
+  33% (20 votes)
+&lt;/div&gt;
+
+&lt;div class=&quot;text&quot;&gt;No.&lt;/div&gt;
+&lt;div class=&quot;bar&quot;&gt;
+  &lt;div style=&quot;width: 25%;&quot; class=&quot;foreground&quot;&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;percent&quot;&gt;
+  25% (15 votes)
+&lt;/div&gt;
+
+&lt;div class=&quot;text&quot;&gt;I&amp;#039;m not sure.&lt;/div&gt;
+&lt;div class=&quot;bar&quot;&gt;
+  &lt;div style=&quot;width: 3%;&quot; class=&quot;foreground&quot;&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;percent&quot;&gt;
+  3% (2 votes)
+&lt;/div&gt;
+  &lt;div class=&quot;total&quot;&gt;
+    Total votes: 61  &lt;/div&gt;
+  &lt;/div&gt;
+</description>
+ <category domain="http://jaspan.org/topic/web">web</category>
+ <pubDate>Thu, 07 Dec 2006 23:14:10 +0000</pubDate>
+ <dc:creator>bjaspan</dc:creator>
+ <guid isPermaLink="false">9 at http://jaspan.org</guid>
+</item>
+<item>
+ <title>IE inherited margin bug: form elements and hasLayout</title>
+ <link>http://jaspan.org/ie-inherited-margin-bug-form-elements-and-haslayout</link>
+ <description>&lt;p&gt;Internet Explorer on Windows has a wide variety of rendering bugs.  Many of these bugs can be worked around by giving affected elements the IE-specific &quot;hasLayout&quot; property and an &lt;a rel=&quot;external&quot; href=&quot;http://www.satzansatz.de/cssd/onhavinglayout.html&quot;&gt;extensive analysis of how and when this works&lt;/a&gt; is available.  This article describes the opposite situation: an IE rendering bug that is triggered by elements having layout for which the workaround is to remove the hasLayout property.&lt;/p&gt;
+
+&lt;p&gt;The bug is that certain form input elements whose containing box has layout inherit the sum of the margins of all of their containing boxes.  Unlike the the well known &lt;a rel=&quot;external&quot; href=&quot;http://positioniseverything.net/explorer/doubled-margin.html&quot;&gt;IE doubled float-margin bug&lt;/a&gt;, this one does not involve floats.  There is a workaround but, so far, no magic-bullet CSS-only solution.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;http://jaspan.org/ie-inherited-margin-bug-form-elements-and-haslayout&quot; target=&quot;_blank&quot;&gt;read more&lt;/a&gt;&lt;/p&gt;</description>
+ <category domain="http://jaspan.org/topic/css">css</category>
+ <category domain="http://jaspan.org/topic/ie">ie</category>
+ <category domain="http://jaspan.org/topic/web">web</category>
+ <pubDate>Mon, 04 Dec 2006 17:13:15 +0000</pubDate>
+ <dc:creator>bjaspan</dc:creator>
+ <guid isPermaLink="false">8 at http://jaspan.org</guid>
+</item>
+<item>
+ <title>External links in new windows without using &#039;target&#039;</title>
+ <link>http://jaspan.org/external-links-in-new-window-without-target</link>
+ <description>&lt;p&gt;The default Drupal 5.0 theme (and previous default Drupal themes) uses XHTML Strict.  There are &lt;a rel=&quot;external&quot; href=&quot;http://hixie.ch/advocacy/xhtml&quot;&gt;reasons this is probably a bad idea&lt;/a&gt; but, in the spirit of eating my own dogfood, I&#039;m going with it for now.  &lt;/p&gt;
+&lt;p&gt;One gotcha I discovered right away is that the &amp;lt;a&amp;gt; tag does not allow the &quot;target&quot; attribute in XHTML Strict (nor does it in HTML Strict).  However, the behavior of &amp;lt;a target=&quot;_blank&quot;&#039;&amp;gt; can be replicated in XHTML Strict with semantic markup and scripting.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;http://jaspan.org/external-links-in-new-window-without-target&quot; target=&quot;_blank&quot;&gt;read more&lt;/a&gt;&lt;/p&gt;</description>
+ <category domain="http://jaspan.org/topic/drupal">drupal</category>
+ <category domain="http://jaspan.org/topic/jquery">jquery</category>
+ <category domain="http://jaspan.org/topic/web">web</category>
+ <category domain="http://jaspan.org/topic/xhtml">xhtml</category>
+ <pubDate>Fri, 10 Nov 2006 19:55:00 +0000</pubDate>
+ <dc:creator>bjaspan</dc:creator>
+ <guid isPermaLink="false">6 at http://jaspan.org</guid>
+</item>
+<item>
+ <title>The Seven C&#039;s Border Technique</title>
+ <link>http://jaspan.org/seven_cs_border_technique</link>
+ <description>&lt;h3&gt;Continuously Changing Curved Clear Corners Containing Content&lt;/h3&gt;
+
+&lt;p&gt;&lt;img style=&quot;float: right; margin: 0 0 5px 5px; border: 1px solid gray;&quot; src=&quot;/sites/default/files/pod-example/client-design.gif&quot; alt=&quot;Screenshot of client design&quot; /&gt;A client presented me with an existing visual design for their new web site.  They had the layered image in Photoshop from their graphic artists and wanted me to convert it to working HTML/CSS.  Among other elements, the design featured boxed regions with transparent large-radius curved corners on a gradient background.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;http://jaspan.org/seven_cs_border_technique&quot; target=&quot;_blank&quot;&gt;read more&lt;/a&gt;&lt;/p&gt;</description>
+ <category domain="http://jaspan.org/topic/css">css</category>
+ <category domain="http://jaspan.org/topic/jquery">jquery</category>
+ <category domain="http://jaspan.org/topic/web">web</category>
+ <pubDate>Sat, 04 Nov 2006 15:45:12 +0000</pubDate>
+ <dc:creator>bjaspan</dc:creator>
+ <guid isPermaLink="false">4 at http://jaspan.org</guid>
+</item>
+<item>
+ <title>Improved Persistent Login Cookie Best Practice</title>
+ <link>http://jaspan.org/improved_persistent_login_cookie_best_practice</link>
+ <description>&lt;p&gt;Charles Miller&#039;s article, &quot;Persistent Login Cookie Best Practice,&quot;[1] describes a relatively secure approach to implementing the familiar &quot;Remember Me&quot; option for web sites.  In this article, I propose an improvement that retains all the benefits of that approach but also makes it possible to detect when a persistent login cookie has been stolen and used by an attacker.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;http://jaspan.org/improved_persistent_login_cookie_best_practice&quot; target=&quot;_blank&quot;&gt;read more&lt;/a&gt;&lt;/p&gt;</description>
+ <category domain="http://jaspan.org/topic/security">security</category>
+ <category domain="http://jaspan.org/topic/web">web</category>
+ <pubDate>Wed, 01 Nov 2006 03:57:53 +0000</pubDate>
+ <dc:creator>bjaspan</dc:creator>
+ <guid isPermaLink="false">2 at http://jaspan.org</guid>
+</item>
+</channel>
+</rss>

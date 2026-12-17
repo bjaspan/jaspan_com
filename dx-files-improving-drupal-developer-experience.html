@@ -1,0 +1,163 @@
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+
+  <head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <title>The DX Files: Improving Drupal Developer Experience | Barry Jaspan</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<meta name="description" content="Developer Experience is overall experience, satisfaction, and efficiency a software developer has when using a software development platform." />
+<meta name="keywords" content="developer experience, user experience, dx, drupal" />
+    <link type="text/css" rel="stylesheet" media="all" href="sites/all/modules/codefilter/codefilter.css%3F7.css" />
+<link type="text/css" rel="stylesheet" media="all" href="css/css_5d5a4f83348cb904a2e6b914d8a01ea5.css" />
+<link type="text/css" rel="stylesheet" media="screen" href="css/css_acbfc1d4a6a3c9ed58217d8ebf8ea88c.css" />
+    <!--[if IE 7]>
+      <link rel="stylesheet" href="/themes/acquia/acquia_marina/ie7-fixes.css" type="text/css">
+    <![endif]-->
+    <!--[if lte IE 6]>
+      <link rel="stylesheet" href="/themes/acquia/acquia_marina/ie6-fixes.css" type="text/css">
+    <![endif]-->
+    <script type="text/javascript" src="js/js_3cf30eb1212e2978d1f7ea8a80e57c43.js"></script>
+<script type="text/javascript">
+<!--//--><![CDATA[//><!--
+jQuery.extend(Drupal.settings, { "basePath": "/", "googleanalytics": { "trackOutgoing": 1, "trackMailto": 1, "trackDownload": 1, "trackDownloadExtensions": "7z|aac|avi|csv|doc|exe|flv|gif|gz|jpe?g|js|mp(3|4|e?g)|mov|pdf|phps|png|ppt|rar|sit|tar|torrent|txt|wma|wmv|xls|xml|zip", "LegacyVersion": 0 } });
+//--><!]]>
+</script>
+  </head>
+
+  <body class="not-logged-in not-front full-node node-type-story layout-main">
+    <div id="page" class="clearfix">
+
+      <div id="header">
+        <div id="header-wrapper" class="clearfix">
+          
+                    <div id="search-box">
+            <form action="dx-files-improving-drupal-developer-experience.html"  accept-charset="UTF-8" method="post" id="search-theme-form">
+<div><div id="search" class="container-inline">
+  <div class="form-item" id="edit-search-theme-form-1-wrapper">
+ <label for="edit-search-theme-form-1">Search this site: </label>
+ <input type="text" maxlength="128" name="search_theme_form" id="edit-search-theme-form-1" size="15" value="" title="Enter the terms you wish to search for." class="form-text" />
+</div>
+<input type="submit" name="op" id="edit-submit" value="Search"  class="form-submit" />
+<input type="hidden" name="form_build_id" id="form-cCGIiK6vaeWR4ERdntJzb63L1xoUnf798emQ0zMPUgg" value="form-cCGIiK6vaeWR4ERdntJzb63L1xoUnf798emQ0zMPUgg"  />
+<input type="hidden" name="form_id" id="edit-search-theme-form" value="search_theme_form"  />
+</div>
+
+</div></form>
+          </div><!-- /search-box -->
+                
+          <div id="header-first">
+                                    <h1><a href="index.html" title="Home">Barry Jaspan</a></h1>
+                                  </div><!-- /header-first -->
+  
+          <div id="header-middle">
+                      </div><!-- /header-middle -->
+      
+          <div id="header-last">
+                      </div><!-- /header-last -->
+      
+        </div><!-- /header-wrapper -->
+    
+        <div id="header-bottom" class="clearfix">
+                <div id="primary-menu">
+          <ul class="menu"><li class="leaf first"><a href="index.html">Home</a></li>
+<li class="leaf"><a href="topic/clients.html">Clients</a></li>
+<li class="leaf"><a href="about.html">About</a></li>
+<li class="leaf last"><a href="contact.html">Contact</a></li>
+</ul>        </div><!-- /primary_menu -->
+                </div><!-- /header-bottom -->
+      </div><!-- /header -->
+
+      <div id="preface">
+              </div><!-- /preface -->
+
+      <div id="main">
+        <div id="main-wrapper" class="clearfix">
+          
+                  
+          
+          <div id="content-wrapper">
+                        
+                        
+            <div id="content">
+                          
+              
+              <div id="content-inner">
+                                <h1 class="title">The DX Files: Improving Drupal Developer Experience</h1>
+                                
+<!-- start node.tpl.php -->
+<div id="node-48" class="node odd full-node node-type-story">
+  
+  
+  <div class="meta">
+        <span class="submitted">Posted Fri, 2008-05-16 16:36 by bjaspan</span>
+      </div>
+
+  <div class="content">
+    <p>I am declaring a personal crusade to improve Drupal&#8217;s &#8220;Developer Experience,&#8221; which I hereby abbreviate as &#8220;DX.&#8221;</p>
+
+<p><a rel="external" href="http://en.wikipedia.org/wiki/User_experience">User experience</a> can be defined as &#8220;the overall experience and satisfaction a user has when using a product or system.&#8221;  A product&#8217;s UX affects a user&#8217;s interest, ability, and enjoyment when using a product.   If a product&#8217;s UX sucks, people will not use it if they have a choice or hate using it if they do not.</p>
+
+<p>Well, guess what?  Software engineers are people, too.  When creating a software product that is intended to be used by other developers, the UX includes the experience of those developers as they write code for the product.  But software engineers aren&#8217;t <em>exactly</em> like normal people and the kinds of issues developers face are very different from the issues the end users of the product face, so it seems logical to me to talk about DX distinctly from UX just to keep the target audience straight.</p>
+
+<p>My first attempt at a definition for DX is &#8220;the overall experience, satisfaction, and efficiency a software developer has when using a software development platform.&#8221;  I&#8217;m sure a better definition is possible.</p>
+
+<p>The Drupal community has not historically been great at UX design (mostly we&#8217;re just a bunch of hackers) but recently has focused its enormous talents in this direction and started to make great strides.  Somewhat surprisingly, we have also not historically been great at DX design.  Drupal is quite powerful and flexible but unless you climb a fairly steep learning curve it can be hard to develop for.  I have personally spoken with a number of web developers who have evaluated Drupal and found it too annoying, too unlike everything they have done before, and sometimes just too &#8220;backwards&#8221; for them to want to use it.</p>
+
+<p>There are many, many ways to improve Drupal&#8217;s Developer Experience.  Some are trivial, some are complex, and many are in between.  My plan is for &#8220;The DX Files&#8221; to be a series of articles describing what I consider to be poor Drupal DX and suggesting solutions.</p>
+
+<p>Since I&#8217;ve already rambled on a bit, I&#8217;ll start with a very simple DX issue for today: string literals vs. defined constants.  Consider this completely typical example from Drupal&#8217;s user.module:</p>
+
+<div class="codeblock"><code><span style="color: #000000"><span style="color: #0000BB">&lt;?php<br /></span><span style="color: #007700">function </span><span style="color: #0000BB">user_register_access</span><span style="color: #007700">() {<br />&nbsp; return </span><span style="color: #0000BB">user_is_anonymous</span><span style="color: #007700">() &amp;&amp; </span><span style="color: #0000BB">variable_get</span><span style="color: #007700">(</span><span style="color: #DD0000">'user_regsiter'</span><span style="color: #007700">, </span><span style="color: #0000BB">1</span><span style="color: #007700">);<br />}<br /></span><span style="color: #0000BB">?&gt;</span></span></code></div>
+
+<p>This function determines if a particular visitor has permission to register for an account.  It says the user must not yet be logged in and that the site-wide &#8220;new user accounts are allowed&#8221; (user&#95;register) setting is enabled.  The variable&#95;get() function takes a default value as its second argument which, in this case, is 1 for &#8220;enabled.&#8221;</p>
+
+<p>The example uses a string literal &#8216;user_register&#8217; instead of the much more accepted approach of defined constants.  Why would a defined constant be better?  All the standard reasons: more readable code, the ability to change the constant in one place instead of many, detection of typos at compile time, auto-completion in IDEs, etc.</p>
+
+<p>Case in point: did you notice that <strong>user&#95;regsiter</strong> is mis-typed?  (Note: I introduced the typo for this example; the real code is correct.)  The program still &#8220;works&#8221; but contains a security flaw: If the administrator sets the &#8220;user&#95;register&#8221; setting to disabled, this code will not see it because it is looking for &#8220;user&#95;regsiter&#8221; and as a result will use the default value of &#8220;enabled.&#8221;  Oops.</p>
+
+<p>If the user module used a defined constant, the bug could not occur:</p>
+
+<div class="codeblock"><code><span style="color: #000000"><span style="color: #0000BB">&lt;?php<br />define</span><span style="color: #007700">(</span><span style="color: #DD0000">'USER_REGISTER'</span><span style="color: #007700">, </span><span style="color: #DD0000">'user_register'</span><span style="color: #007700">);<br />function </span><span style="color: #0000BB">user_register_access</span><span style="color: #007700">() {<br />&nbsp; return </span><span style="color: #0000BB">user_is_anonymous</span><span style="color: #007700">() &amp;&amp; </span><span style="color: #0000BB">variable_get</span><span style="color: #007700">(</span><span style="color: #0000BB">USER_REGSITER</span><span style="color: #007700">, </span><span style="color: #0000BB">1</span><span style="color: #007700">);<br />}<br /></span><span style="color: #0000BB">?&gt;</span></span></code></div>
+
+<p>Now the code will simply fail to compile and the typo will be discovered immediately.</p>
+
+<p>I actually believe there are two other flaws in user&#95;register&#95;access(), one DX-related and one security-related.  Will you be the first to point them out?</p>
+
+<p><strong>UPDATE on May 19, 2008</strong>: I&#8217;ve submitted at patch to replace all Drupal &#8220;variable&#8221; names with defined constants; see <a href="http://drupal.org/node/260226" title="http://drupal.org/node/260226">http://drupal.org/node/260226</a>.</p>
+
+<p>To happier coding!</p>
+  </div>
+
+    <div class="terms">
+    <ul class="taxonomy"><li class="vocab Topic"><span class="vocab-name">Topic:</span> <ul class="vocab-list"><li class="vocab-term"><a href="topic/drupal.html" rel="tag" title="">drupal</a></li>, <li class="vocab-term"><a href="topic/acquia.html" rel="tag" title="">acquia</a></li>, <li class="vocab-term"><a href="topic/dx.html" rel="tag" title="">dx</a></li>, <li class="vocab-term"><a href="topic/developer-experience.html" rel="tag" title="">developer experience</a></li></ul></li></ul>  </div>
+    
+  
+  </div>
+<!-- /#node-48 -->
+              </div><!-- /content-inner -->
+            </div><!-- /content -->
+
+                      </div><!-- /content-wrapper -->
+          
+          
+          
+                    <div id="footer" class="clearfix">
+                                                <p>&copy; Copyright 2007 Jaspan Consulting.  <a href="dx-files-improving-drupal-developer-experience.html">Valid XHTML</a>.                      </div><!-- /footer -->
+                    
+        </div><!-- /main-wrapper -->
+      </div><!-- /main -->
+    </div><!-- /page -->
+    <script type="text/javascript" src="js/js_fb260e964767403785a0585dcf595153.js"></script>
+<script type="text/javascript">
+<!--//--><![CDATA[//><!--
+var gaJsHost = (("https:" == document.location.protocol) ? "https://ssl." : "http://www.");document.write(unescape("%3Cscript src='" + gaJsHost + "google-analytics.com/ga.js' type='text/javascript'%3E%3C/script%3E"));
+//--><!]]>
+</script>
+<script type="text/javascript">
+<!--//--><![CDATA[//><!--
+var pageTracker = _gat._getTracker("UA-1323571-1");pageTracker._initData();pageTracker._trackPageview();
+//--><!]]>
+</script>
+<div id="legal-notice">Theme provided by <a href="http://www.acquia.com">Acquia, Inc.</a> under GPL license from TopNotchThemes <a href="http://www.topnotchthemes.com">Drupal themes</a></div>  </body>
+</html>

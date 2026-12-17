@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xml:base="http://jaspan.org"  xmlns:dc="http://purl.org/dc/elements/1.1/">
+<channel>
+ <title>Barry Jaspan - images</title>
+ <link>http://jaspan.org/taxonomy/term/12/0</link>
+ <description></description>
+ <language>en</language>
+<item>
+ <title>Web seminar: Using Images with Drupal</title>
+ <link>http://jaspan.org/web-seminar-using-images-drupal</link>
+ <description>&lt;p&gt;On June 21, 2007 at 1pm US/Eastern, I’ll be giving an online seminar titled &lt;em&gt;Using Images with Drupal&lt;/em&gt;.  Drupal has a wide variety of methods and modules for uploading, storing, and displaying images.  This seminar will help you decide which approaches best meet the needs of your site.  It covers:&lt;/p&gt;
+
+&lt;ul&gt;
+&lt;li&gt;Creating image nodes with the Image module.
+
+&lt;ul&gt;
+&lt;li&gt;Associating Image nodes to posts with Image Attach.&lt;/li&gt;
+&lt;li&gt;Embedding images in content with Image Assist.&lt;/li&gt;
+&lt;/ul&gt;&lt;/li&gt;
+&lt;li&gt;Adding image fields to custom node types.
+
+&lt;ul&gt;
+&lt;li&gt;Using multiple images and/or multiple image fields.&lt;/li&gt;
+&lt;li&gt;Automatically formatting image fields with the imagecache module.&lt;/li&gt;
+&lt;li&gt;Controlling image field display.&lt;/li&gt;
+&lt;/ul&gt;&lt;/li&gt;
+&lt;li&gt;Showing multiple images on a page with dynamic &amp;#8220;previous/next&amp;#8221; links.&lt;/li&gt;
+&lt;li&gt;Using Views to display images in node lists.&lt;/li&gt;
+&lt;li&gt;Associating images with categories with Taxonomy Image.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;This event will be live with interactive audio, screen casting, and Q&amp;amp;A. Space is limited. Register now at &lt;a href=&quot;http://druplinars.com/using-images-drupal&quot; title=&quot;http://druplinars.com/using-images-drupal&quot;&gt;http://druplinars.com/using-images-drupal&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;http://jaspan.org/web-seminar-using-images-drupal&quot; target=&quot;_blank&quot;&gt;read more&lt;/a&gt;&lt;/p&gt;</description>
+ <category domain="http://jaspan.org/topic/drupal">drupal</category>
+ <category domain="http://jaspan.org/topic/images">images</category>
+ <category domain="http://jaspan.org/topic/speaking">speaking</category>
+ <pubDate>Wed, 13 Jun 2007 14:41:41 +0000</pubDate>
+ <dc:creator>bjaspan</dc:creator>
+ <guid isPermaLink="false">32 at http://jaspan.org</guid>
+</item>
+</channel>
+</rss>

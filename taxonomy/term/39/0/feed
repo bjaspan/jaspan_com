@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xml:base="http://jaspan.org"  xmlns:dc="http://purl.org/dc/elements/1.1/">
+<channel>
+ <title>Barry Jaspan - mit</title>
+ <link>http://jaspan.org/topic/mit/feed</link>
+ <description></description>
+ <language>en</language>
+<item>
+ <title>Drupal and Dries make the MIT Technology Review 35</title>
+ <link>http://jaspan.org/drupal-and-dries-make-mit-technology-review-35</link>
+ <description>&lt;p&gt;Both Drupal and Dries Buytaert have received many honors recently.  As an MIT alum (6-3 &#039;92), however, I&#039;m particularly pleased to see both of them in the TR35: Technology Review&#039;s annual list of leading young innovators.  Since I&#039;m already 38, this is probably the closest I&#039;ll ever come to making that particular list.  :-)&lt;/p&gt;
+&lt;p&gt;The TR35 appears in the current issue of &lt;a rel=&quot;external&quot; href=&quot;http://www.technologyreview.com/&quot;&gt;Technology Review&lt;/a&gt; magazine (my copy arrived today) as well as &lt;a rel=&quot;external&quot; href=&quot;http://www.technologyreview.com/TR35/&quot;&gt;online&lt;/a&gt;.  The easiest way to &lt;a rel=&quot;external&quot; href=&quot;http://acquia.com/blog/clay-shirky-interviews-dries-tr35&quot;&gt;see the video&lt;/a&gt; is at Acquia&#039;s web site.&lt;/p&gt;
+&lt;p&gt;Also staring in the video is the Most Awesome Cat in the Universe and yours truly (who is used to getting second billing to the cat).&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;http://jaspan.org/drupal-and-dries-make-mit-technology-review-35&quot; target=&quot;_blank&quot;&gt;read more&lt;/a&gt;&lt;/p&gt;</description>
+ <category domain="http://jaspan.org/topic/dries">dries</category>
+ <category domain="http://jaspan.org/topic/drupal">drupal</category>
+ <category domain="http://jaspan.org/topic/mit">mit</category>
+ <category domain="http://jaspan.org/topic/pikkels">pikkels</category>
+ <category domain="http://jaspan.org/topic/tr35">tr35</category>
+ <pubDate>Fri, 05 Sep 2008 15:00:46 +0000</pubDate>
+ <dc:creator>bjaspan</dc:creator>
+ <guid isPermaLink="false">54 at http://jaspan.org</guid>
+</item>
+</channel>
+</rss>

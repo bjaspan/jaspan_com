@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xml:base="http://jaspan.org"  xmlns:dc="http://purl.org/dc/elements/1.1/">
+<channel>
+ <title>Barry Jaspan - schema</title>
+ <link>http://jaspan.org/taxonomy/term/10/0</link>
+ <description></description>
+ <language>en</language>
+<item>
+ <title>Schema.module Considered Mandatory</title>
+ <link>http://jaspan.org/schema-module-considered-mandatory</link>
+ <description>&lt;p&gt;In the last couple days, two &lt;a rel=&quot;external&quot; href=&quot;http://drupal.org/node/191282&quot;&gt;unrelated&lt;/a&gt; &lt;a rel=&quot;external&quot; href=&quot;http://drupal.org/node/146466&quot;&gt;patches&lt;/a&gt; were committed to Drupal 6 with a common flaw: they caused inconsistencies between the database schema as defined by every module&#039;s hook_schema() function and the actual layout of the database.  They are not the first two; I&#039;ve personally found and fixed at least a dozen such mistakes, usually via a follow-up patch after the bug has already been committed to CVS.  What makes these bugs so irritating is that they are so absolutely trivial to detect and usually very easy to fix before the initial patch goes in.  Fixing them afterward takes a lot more overhead (and, more importantly from my narrow point of view, &lt;em&gt;my overhead&lt;/em&gt;).  So I want to put an end to it.&lt;/p&gt;
+&lt;p&gt;Therefore, with no authority whatsoever, I hereby declare the following law:&lt;/p&gt;
+&lt;blockquote&gt;&lt;p&gt;
+Every developer that submits or reviews any patch that modifies a Drupal 6 (or later) .install file must install schema.module and, using its Compare report, assert upon pain of public humiliation that the patch introduces no database schema inconsistencies into a fresh install or an upgrade from the previous core version.
+&lt;/p&gt;&lt;/blockquote&gt;
+&lt;p&gt;&lt;a href=&quot;http://jaspan.org/schema-module-considered-mandatory&quot; target=&quot;_blank&quot;&gt;read more&lt;/a&gt;&lt;/p&gt;</description>
+ <category domain="http://jaspan.org/topic/drupal">drupal</category>
+ <category domain="http://jaspan.org/topic/schema">schema</category>
+ <pubDate>Thu, 15 Nov 2007 03:22:51 +0000</pubDate>
+ <dc:creator>bjaspan</dc:creator>
+ <guid isPermaLink="false">37 at http://jaspan.org</guid>
+</item>
+<item>
+ <title>Drupal 6&#039;s self-documenting database schema</title>
+ <link>http://jaspan.org/drupal-6s-self-documenting-database-schema</link>
+ <description>&lt;p&gt;After many previous attempts and false starts, Drupal 6&#039;s entire core database schema is now documented and cross referenced.  You can view the documentation using the contributed Schema module; see the attached screenshot for a demonstration (click to enlarge).  Thanks to webchick, add1sun, pwolanin, JirkaRybka, Moshe, chx, yched, and others for contributing their knowledge of the dusty corners of the schema.&lt;/p&gt;
+&lt;p&gt;If you are a module author, when you port a module to Drupal 6 and create your hook_schema() function, you should also document the schema.  Doing so is easy: just add &#039;description&#039; fields to each table and field in the schema structure.  For example:&lt;/p&gt;
+&lt;div class=&quot;codeblock&quot;&gt;&lt;code&gt;&lt;span style=&quot;color: #000000&quot;&gt;&lt;span style=&quot;color: #0000BB&quot;&gt;&amp;lt;?php&lt;br /&gt;&lt;/span&gt;&lt;span style=&quot;color: #007700&quot;&gt;function &lt;/span&gt;&lt;span style=&quot;color: #0000BB&quot;&gt;mymodule_schema&lt;/span&gt;&lt;span style=&quot;color: #007700&quot;&gt;() {&lt;br /&gt;&amp;nbsp; &lt;/span&gt;&lt;span style=&quot;color: #0000BB&quot;&gt;$schema&lt;/span&gt;&lt;span style=&quot;color: #007700&quot;&gt;[&lt;/span&gt;&lt;span style=&quot;color: #DD0000&quot;&gt;&#039;mytable&#039;&lt;/span&gt;&lt;span style=&quot;color: #007700&quot;&gt;] = array(&lt;br /&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp; &lt;/span&gt;&lt;span style=&quot;color: #DD0000&quot;&gt;&#039;description&#039; &lt;/span&gt;&lt;span style=&quot;color: #007700&quot;&gt;=&amp;gt; &lt;/span&gt;&lt;span style=&quot;color: #0000BB&quot;&gt;t&lt;/span&gt;&lt;span style=&quot;color: #007700&quot;&gt;(&lt;/span&gt;&lt;span style=&quot;color: #DD0000&quot;&gt;&#039;Stores whiz-bang cool data for nodes provided by the MyModule module.&#039;&lt;/span&gt;&lt;span style=&quot;color: #007700&quot;&gt;),&lt;br /&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp; &lt;/span&gt;&lt;span style=&quot;color: #DD0000&quot;&gt;&#039;fields&#039; &lt;/span&gt;&lt;span style=&quot;color: #007700&quot;&gt;=&amp;gt; array(&lt;br /&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; &lt;/span&gt;&lt;span style=&quot;color: #DD0000&quot;&gt;&#039;nid&#039; &lt;/span&gt;&lt;span style=&quot;color: #007700&quot;&gt;=&amp;gt; array(&lt;br /&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; &lt;/span&gt;&lt;span style=&quot;color: #DD0000&quot;&gt;&#039;type&#039; &lt;/span&gt;&lt;span style=&quot;color: #007700&quot;&gt;=&amp;gt; &lt;/span&gt;&lt;span style=&quot;color: #DD0000&quot;&gt;&#039;int&#039;&lt;/span&gt;&lt;span style=&quot;color: #007700&quot;&gt;,&lt;br /&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; &lt;/span&gt;&lt;span style=&quot;color: #DD0000&quot;&gt;&#039;not null&#039; &lt;/span&gt;&lt;span style=&quot;color: #007700&quot;&gt;=&amp;gt; &lt;/span&gt;&lt;span style=&quot;color: #0000BB&quot;&gt;TRUE&lt;/span&gt;&lt;span style=&quot;color: #007700&quot;&gt;,&lt;br /&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; &lt;/span&gt;&lt;span style=&quot;color: #DD0000&quot;&gt;&#039;description&#039; &lt;/span&gt;&lt;span style=&quot;color: #007700&quot;&gt;=&amp;gt; &lt;/span&gt;&lt;span style=&quot;color: #0000BB&quot;&gt;t&lt;/span&gt;&lt;span style=&quot;color: #007700&quot;&gt;(&lt;/span&gt;&lt;span style=&quot;color: #DD0000&quot;&gt;&#039;The {node}.nid that this row is for.&#039;&lt;/span&gt;&lt;span style=&quot;color: #007700&quot;&gt;),&lt;br /&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; ),&lt;br /&gt;&amp;nbsp; &lt;/span&gt;&lt;span style=&quot;color: #FF8000&quot;&gt;// etc.&lt;br /&gt;&amp;nbsp; &lt;/span&gt;&lt;span style=&quot;color: #007700&quot;&gt;return &lt;/span&gt;&lt;span style=&quot;color: #0000BB&quot;&gt;$schema&lt;/span&gt;&lt;span style=&quot;color: #007700&quot;&gt;;&lt;br /&gt;}&lt;br /&gt;&lt;/span&gt;&lt;span style=&quot;color: #0000BB&quot;&gt;?&amp;gt;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/div&gt;
+&lt;p&gt;Placing a table reference within a description inside of curly-braces causes the reference to be displayed as a hyperlink to that table&#039;s documentation on the Schema Describe page.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;http://jaspan.org/drupal-6s-self-documenting-database-schema&quot; target=&quot;_blank&quot;&gt;read more&lt;/a&gt;&lt;/p&gt;</description>
+ <category domain="http://jaspan.org/topic/drupal">drupal</category>
+ <category domain="http://jaspan.org/topic/schema">schema</category>
+ <pubDate>Wed, 10 Oct 2007 14:53:14 +0000</pubDate>
+ <dc:creator>bjaspan</dc:creator>
+ <guid isPermaLink="false">35 at http://jaspan.org</guid>
+</item>
+<item>
+ <title>Alive, Kicking, and Speaking in Barcelona</title>
+ <link>http://jaspan.org/alive-kicking-and-speaking-barcelona</link>
+ <description>&lt;p&gt;Some of you may have noticed (who am I kidding?  there is no &quot;you&quot; reading this site regularly...) that I&#039;ve been gone awhile; my previous post here was in May.  Well, I just &lt;a href=&quot;http://heatherandbarry.org/wedding&quot; rel=&quot;external&quot;&gt;got married&lt;/a&gt; and so have been, ah, rather busy. :-)  I am finally back from the land of endless planning and greatly looking forward to DrupalCon 2007 in Barcelona.  Besides all the Drupal excitement, this will also be my first trip with &lt;em&gt;my wife&lt;/em&gt; (I keep emphasizing that word assuming it will eventually seem real) since our wedding; the official honeymoon isn&#039;t until later this year.&lt;/p&gt;
+&lt;p&gt;More relevantly, I&#039;ll be giving a variety of presentations at &lt;a href=&quot;http://barcelona2007.drupalcon.org&quot; rel=&quot;external&quot;&gt;DrupalCon 2007&lt;/a&gt;:&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;http://jaspan.org/alive-kicking-and-speaking-barcelona&quot; target=&quot;_blank&quot;&gt;read more&lt;/a&gt;&lt;/p&gt;</description>
+ <category domain="http://jaspan.org/topic/barcelona">barcelona</category>
+ <category domain="http://jaspan.org/topic/drupal">drupal</category>
+ <category domain="http://jaspan.org/topic/drupalcon">drupalcon</category>
+ <category domain="http://jaspan.org/topic/observer">observer</category>
+ <category domain="http://jaspan.org/topic/schema">schema</category>
+ <category domain="http://jaspan.org/topic/speaking">speaking</category>
+ <pubDate>Fri, 14 Sep 2007 03:12:33 +0000</pubDate>
+ <dc:creator>bjaspan</dc:creator>
+ <guid isPermaLink="false">33 at http://jaspan.org</guid>
+</item>
+<item>
+ <title>Schema API in Drupal 6</title>
+ <link>http://jaspan.org/schema-api-drupal-6</link>
+ <description>&lt;p&gt;The Schema Project has achieved a major milestone: The Schema API 1 has been committed for inclusion in Drupal 6 core.  The Schema API allows modules to declare their database tables in a structured array (similar to the Form API) and provides API functions for creating, dropping, and changing tables, columns, keys, and indexes.  Thanks to Frando for co-authoring the patch with me and the numerous people who helped review and test it.&lt;/p&gt;
+&lt;p&gt;Documentation for the Schema API is still being written; the work in progress is available at &lt;a href=&quot;http://drupal.org/node/146843&quot; title=&quot;http://drupal.org/node/146843&quot;&gt;http://drupal.org/node/146843&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Some of the benefits of the Schema API are:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;No more separate CREATE TABLE or ALTER TABLE statements for each database.  Module developers only need to create a schema structure and/or use the Schema API functions, and Drupal takes care of the rest.  This makes writing install and update functions much simpler.&lt;/li&gt;
+&lt;li&gt;Since the API makes it equally easy for module developers to support all databases, Drupal&#039;s support for PostgresQL will improve substantially.  Also, as new database engines such as Oracle, SQLite, or Microsoft SQL Server are supported, modules using the Schema API will automatically work with them.&lt;/li&gt;
+&lt;li&gt;Several advanced capabilities, such as incremental database updates, a simple and consistent CRUD API, form scaffolding, simpler CCK and Views, schema and data validation, become much easier to implement in future enhancements.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href=&quot;http://jaspan.org/schema-api-drupal-6&quot; target=&quot;_blank&quot;&gt;read more&lt;/a&gt;&lt;/p&gt;</description>
+ <category domain="http://jaspan.org/topic/drupal">drupal</category>
+ <category domain="http://jaspan.org/topic/schema">schema</category>
+ <pubDate>Tue, 29 May 2007 18:23:08 +0000</pubDate>
+ <dc:creator>bjaspan</dc:creator>
+ <guid isPermaLink="false">29 at http://jaspan.org</guid>
+</item>
+<item>
+ <title>Schema Project status report</title>
+ <link>http://jaspan.org/schema-project-status-report</link>
+ <description>&lt;p&gt;The Drupal Schema project has seen substantial progress since my
+previous post.  The Schema module is nearly ready for experimental use
+by module developers wanting to eliminate CREATE TABLE statements and
+for the integration of additional database back-ends.  We are hoping
+at least some of its capabilities can make it into Drupal 6 core but,
+even if not, it will soon provide significant benefits to the
+community.  The code is currently available in the contributions
+repository.&lt;/p&gt;
+
+&lt;p&gt;The primary accomplishments so far are:&lt;/p&gt;
+
+&lt;ul&gt;
+&lt;li&gt;Creation of the database table definition array structure.&lt;/li&gt;
+&lt;li&gt;Support for converting table definitions into CREATE TABLE
+statements.&lt;/li&gt;
+&lt;li&gt;The ability to inspect the live database in order to:
+
+&lt;ul&gt;
+&lt;li&gt;Automatically generate table definition array structures for
+existing tables, making conversion to Schema simple, and&lt;/li&gt;
+&lt;li&gt;Compare the live database against the union of all declared
+tables, identifying mismatches that probably indicate bugs.&lt;/li&gt;
+&lt;/ul&gt;&lt;/li&gt;
+&lt;li&gt;Support for all existing core and CCK tables.&lt;/li&gt;
+&lt;li&gt;Equal support for MySQL and PostgresSQL and a clear path to
+supporting additional databases.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href=&quot;http://jaspan.org/schema-project-status-report&quot; target=&quot;_blank&quot;&gt;read more&lt;/a&gt;&lt;/p&gt;</description>
+ <category domain="http://jaspan.org/topic/drupal">drupal</category>
+ <category domain="http://jaspan.org/topic/schema">schema</category>
+ <pubDate>Thu, 26 Apr 2007 17:44:43 +0000</pubDate>
+ <dc:creator>bjaspan</dc:creator>
+ <guid isPermaLink="false">27 at http://jaspan.org</guid>
+</item>
+<item>
+ <title>The Schema Project: Database abstraction, reflection, and migration</title>
+ <link>http://jaspan.org/schema-project-database-abstraction-reflection-and-migration</link>
+ <description>&lt;p&gt;Almost a year after first discussing the idea on the Drupal
+developer&amp;#8217;s mailing list I am finally ready to announce the Drupal
+Schema project.  The goal of the project is to provide a database
+schema abstraction layer for Drupal.  The benefits of the project will
+include more reliable compatibility with a greater range of database&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;http://jaspan.org/schema-project-database-abstraction-reflection-and-migration&quot; target=&quot;_blank&quot;&gt;read more&lt;/a&gt;&lt;/p&gt;</description>
+ <category domain="http://jaspan.org/topic/drupal">drupal</category>
+ <category domain="http://jaspan.org/topic/schema">schema</category>
+ <pubDate>Fri, 16 Mar 2007 17:16:28 +0000</pubDate>
+ <dc:creator>bjaspan</dc:creator>
+ <guid isPermaLink="false">26 at http://jaspan.org</guid>
+</item>
+</channel>
+</rss>

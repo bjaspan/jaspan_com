@@ -1,0 +1,138 @@
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+
+  <head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <title>Schema API in Drupal 6 | Barry Jaspan</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<meta name="description" content="Introduced in Drupal 6, the Schema API allows modules to declare their database tables in a structured array (similar to the Form API) and provides API functions for creating, dropping, and changing tables, columns, keys, and indexes." />
+<meta name="keywords" content="drupal, database, schema, structured data, abstraction, reflection" />
+    <link type="text/css" rel="stylesheet" media="all" href="sites/all/modules/codefilter/codefilter.css%3F7.css" />
+<link type="text/css" rel="stylesheet" media="all" href="css/css_5d5a4f83348cb904a2e6b914d8a01ea5.css" />
+<link type="text/css" rel="stylesheet" media="screen" href="css/css_acbfc1d4a6a3c9ed58217d8ebf8ea88c.css" />
+    <!--[if IE 7]>
+      <link rel="stylesheet" href="/themes/acquia/acquia_marina/ie7-fixes.css" type="text/css">
+    <![endif]-->
+    <!--[if lte IE 6]>
+      <link rel="stylesheet" href="/themes/acquia/acquia_marina/ie6-fixes.css" type="text/css">
+    <![endif]-->
+    <script type="text/javascript" src="js/js_3cf30eb1212e2978d1f7ea8a80e57c43.js"></script>
+<script type="text/javascript">
+<!--//--><![CDATA[//><!--
+jQuery.extend(Drupal.settings, { "basePath": "/", "googleanalytics": { "trackOutgoing": 1, "trackMailto": 1, "trackDownload": 1, "trackDownloadExtensions": "7z|aac|avi|csv|doc|exe|flv|gif|gz|jpe?g|js|mp(3|4|e?g)|mov|pdf|phps|png|ppt|rar|sit|tar|torrent|txt|wma|wmv|xls|xml|zip", "LegacyVersion": 0 } });
+//--><!]]>
+</script>
+  </head>
+
+  <body class="not-logged-in not-front full-node node-type-story layout-main">
+    <div id="page" class="clearfix">
+
+      <div id="header">
+        <div id="header-wrapper" class="clearfix">
+          
+                    <div id="search-box">
+            <form action="schema-api-drupal-6.html"  accept-charset="UTF-8" method="post" id="search-theme-form">
+<div><div id="search" class="container-inline">
+  <div class="form-item" id="edit-search-theme-form-1-wrapper">
+ <label for="edit-search-theme-form-1">Search this site: </label>
+ <input type="text" maxlength="128" name="search_theme_form" id="edit-search-theme-form-1" size="15" value="" title="Enter the terms you wish to search for." class="form-text" />
+</div>
+<input type="submit" name="op" id="edit-submit" value="Search"  class="form-submit" />
+<input type="hidden" name="form_build_id" id="form-q1YZHjTlfAj9NH41bbOInWGhunEDnq4QIY7YugqCuXQ" value="form-q1YZHjTlfAj9NH41bbOInWGhunEDnq4QIY7YugqCuXQ"  />
+<input type="hidden" name="form_id" id="edit-search-theme-form" value="search_theme_form"  />
+</div>
+
+</div></form>
+          </div><!-- /search-box -->
+                
+          <div id="header-first">
+                                    <h1><a href="index.html" title="Home">Barry Jaspan</a></h1>
+                                  </div><!-- /header-first -->
+  
+          <div id="header-middle">
+                      </div><!-- /header-middle -->
+      
+          <div id="header-last">
+                      </div><!-- /header-last -->
+      
+        </div><!-- /header-wrapper -->
+    
+        <div id="header-bottom" class="clearfix">
+                <div id="primary-menu">
+          <ul class="menu"><li class="leaf first"><a href="index.html">Home</a></li>
+<li class="leaf"><a href="topic/clients.html">Clients</a></li>
+<li class="leaf"><a href="about.html">About</a></li>
+<li class="leaf last"><a href="contact.html">Contact</a></li>
+</ul>        </div><!-- /primary_menu -->
+                </div><!-- /header-bottom -->
+      </div><!-- /header -->
+
+      <div id="preface">
+              </div><!-- /preface -->
+
+      <div id="main">
+        <div id="main-wrapper" class="clearfix">
+          
+                  
+          
+          <div id="content-wrapper">
+                        
+                        
+            <div id="content">
+                          
+              
+              <div id="content-inner">
+                                <h1 class="title">Schema API in Drupal 6</h1>
+                                
+<!-- start node.tpl.php -->
+<div id="node-29" class="node odd full-node node-type-story">
+  
+  
+  <div class="meta">
+        <span class="submitted">Posted Tue, 2007-05-29 18:23 by bjaspan</span>
+      </div>
+
+  <div class="content">
+    <p>The Schema Project has achieved a major milestone: The Schema API 1 has been committed for inclusion in Drupal 6 core.  The Schema API allows modules to declare their database tables in a structured array (similar to the Form API) and provides API functions for creating, dropping, and changing tables, columns, keys, and indexes.  Thanks to Frando for co-authoring the patch with me and the numerous people who helped review and test it.</p>
+<p>Documentation for the Schema API is still being written; the work in progress is available at <a href="http://drupal.org/node/146843" title="http://drupal.org/node/146843">http://drupal.org/node/146843</a>.</p>
+<p>Some of the benefits of the Schema API are:</p>
+<ul>
+<li>No more separate CREATE TABLE or ALTER TABLE statements for each database.  Module developers only need to create a schema structure and/or use the Schema API functions, and Drupal takes care of the rest.  This makes writing install and update functions much simpler.</li>
+<li>Since the API makes it equally easy for module developers to support all databases, Drupal's support for PostgresQL will improve substantially.  Also, as new database engines such as Oracle, SQLite, or Microsoft SQL Server are supported, modules using the Schema API will automatically work with them.</li>
+<li>Several advanced capabilities, such as incremental database updates, a simple and consistent CRUD API, form scaffolding, simpler CCK and Views, schema and data validation, become much easier to implement in future enhancements.</li>
+</ul>
+  </div>
+
+    <div class="terms">
+    <ul class="taxonomy"><li class="vocab Topic"><span class="vocab-name">Topic:</span> <ul class="vocab-list"><li class="vocab-term"><a href="topic/drupal.html" rel="tag" title="">drupal</a></li>, <li class="vocab-term"><a href="topic/schema.html" rel="tag" title="">schema</a></li></ul></li></ul>  </div>
+    
+  
+  </div>
+<!-- /#node-29 -->
+              </div><!-- /content-inner -->
+            </div><!-- /content -->
+
+                      </div><!-- /content-wrapper -->
+          
+          
+          
+                    <div id="footer" class="clearfix">
+                                                <p>&copy; Copyright 2007 Jaspan Consulting.  <a href="schema-api-drupal-6.html">Valid XHTML</a>.                      </div><!-- /footer -->
+                    
+        </div><!-- /main-wrapper -->
+      </div><!-- /main -->
+    </div><!-- /page -->
+    <script type="text/javascript" src="js/js_fb260e964767403785a0585dcf595153.js"></script>
+<script type="text/javascript">
+<!--//--><![CDATA[//><!--
+var gaJsHost = (("https:" == document.location.protocol) ? "https://ssl." : "http://www.");document.write(unescape("%3Cscript src='" + gaJsHost + "google-analytics.com/ga.js' type='text/javascript'%3E%3C/script%3E"));
+//--><!]]>
+</script>
+<script type="text/javascript">
+<!--//--><![CDATA[//><!--
+var pageTracker = _gat._getTracker("UA-1323571-1");pageTracker._initData();pageTracker._trackPageview();
+//--><!]]>
+</script>
+<div id="legal-notice">Theme provided by <a href="http://www.acquia.com">Acquia, Inc.</a> under GPL license from TopNotchThemes <a href="http://www.topnotchthemes.com">Drupal themes</a></div>  </body>
+</html>

@@ -1,0 +1,358 @@
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+
+  <head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <title>The Schema Project: Database abstraction, reflection, and migration | Barry Jaspan</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<meta name="description" content="The Drupal Schema project adds database abstraction and reflection to Drupal ." />
+<meta name="keywords" content="drupal, database, schema, abstraction, reflection, entity relationship diagram, data modelling" />
+    <link type="text/css" rel="stylesheet" media="all" href="sites/all/modules/codefilter/codefilter.css%3F7.css" />
+<link type="text/css" rel="stylesheet" media="all" href="css/css_5d5a4f83348cb904a2e6b914d8a01ea5.css" />
+<link type="text/css" rel="stylesheet" media="screen" href="css/css_acbfc1d4a6a3c9ed58217d8ebf8ea88c.css" />
+    <!--[if IE 7]>
+      <link rel="stylesheet" href="/themes/acquia/acquia_marina/ie7-fixes.css" type="text/css">
+    <![endif]-->
+    <!--[if lte IE 6]>
+      <link rel="stylesheet" href="/themes/acquia/acquia_marina/ie6-fixes.css" type="text/css">
+    <![endif]-->
+    <script type="text/javascript" src="js/js_3cf30eb1212e2978d1f7ea8a80e57c43.js"></script>
+<script type="text/javascript">
+<!--//--><![CDATA[//><!--
+jQuery.extend(Drupal.settings, { "basePath": "/", "googleanalytics": { "trackOutgoing": 1, "trackMailto": 1, "trackDownload": 1, "trackDownloadExtensions": "7z|aac|avi|csv|doc|exe|flv|gif|gz|jpe?g|js|mp(3|4|e?g)|mov|pdf|phps|png|ppt|rar|sit|tar|torrent|txt|wma|wmv|xls|xml|zip", "LegacyVersion": 0 } });
+//--><!]]>
+</script>
+  </head>
+
+  <body class="not-logged-in not-front full-node node-type-story layout-main">
+    <div id="page" class="clearfix">
+
+      <div id="header">
+        <div id="header-wrapper" class="clearfix">
+          
+                    <div id="search-box">
+            <form action="schema-project-database-abstraction-reflection-and-migration.html"  accept-charset="UTF-8" method="post" id="search-theme-form">
+<div><div id="search" class="container-inline">
+  <div class="form-item" id="edit-search-theme-form-1-wrapper">
+ <label for="edit-search-theme-form-1">Search this site: </label>
+ <input type="text" maxlength="128" name="search_theme_form" id="edit-search-theme-form-1" size="15" value="" title="Enter the terms you wish to search for." class="form-text" />
+</div>
+<input type="submit" name="op" id="edit-submit" value="Search"  class="form-submit" />
+<input type="hidden" name="form_build_id" id="form-GW2t5SJU8PBu4AAJrcLuboF4FVqUj82lvgiqirivDPk" value="form-GW2t5SJU8PBu4AAJrcLuboF4FVqUj82lvgiqirivDPk"  />
+<input type="hidden" name="form_id" id="edit-search-theme-form" value="search_theme_form"  />
+</div>
+
+</div></form>
+          </div><!-- /search-box -->
+                
+          <div id="header-first">
+                                    <h1><a href="index.html" title="Home">Barry Jaspan</a></h1>
+                                  </div><!-- /header-first -->
+  
+          <div id="header-middle">
+                      </div><!-- /header-middle -->
+      
+          <div id="header-last">
+                      </div><!-- /header-last -->
+      
+        </div><!-- /header-wrapper -->
+    
+        <div id="header-bottom" class="clearfix">
+                <div id="primary-menu">
+          <ul class="menu"><li class="leaf first"><a href="index.html">Home</a></li>
+<li class="leaf"><a href="topic/clients.html">Clients</a></li>
+<li class="leaf"><a href="about.html">About</a></li>
+<li class="leaf last"><a href="contact.html">Contact</a></li>
+</ul>        </div><!-- /primary_menu -->
+                </div><!-- /header-bottom -->
+      </div><!-- /header -->
+
+      <div id="preface">
+              </div><!-- /preface -->
+
+      <div id="main">
+        <div id="main-wrapper" class="clearfix">
+          
+                  
+          
+          <div id="content-wrapper">
+                        
+                        
+            <div id="content">
+                          
+              
+              <div id="content-inner">
+                                <h1 class="title">The Schema Project: Database abstraction, reflection, and migration</h1>
+                                
+<!-- start node.tpl.php -->
+<div id="node-26" class="node odd full-node node-type-story">
+  
+  
+  <div class="meta">
+        <span class="submitted">Posted Fri, 2007-03-16 17:16 by bjaspan</span>
+      </div>
+
+  <div class="content">
+    <p>Almost a year after first discussing the idea on the Drupal
+developer&#8217;s mailing list I am finally ready to announce the Drupal
+Schema project.  The goal of the project is to provide a database
+schema abstraction layer for Drupal.  The benefits of the project will
+include more reliable compatibility with a greater range of database
+systems, reduced install-related code size, centralization of the
+growing schema information required by or for other modules (such as
+Views and CCK), and a wide variety of other advanced capabilities that
+will no doubt arise once the system is in place.</p>
+
+<p>The killer application of the Schema Project&#8217;s capabilities, I
+believe, will be &#8220;incremental data migration&#8221;: the ability to move
+almost any subset of a Drupal system (nodes, Views, Workflows, CCK
+types, configuration settings, etc.) from one live, running system to
+another.  Incremental data migration will make it possible to develop,
+test, stage, and promote site changes without having to manually
+re-create configuration and data at each step along the way.</p>
+
+<p>I&#8217;ll be at the 2007 OSCMS Summit and hope to gather some momentum for
+this project while there.</p>
+
+<h3>What is database schema abstraction?</h3>
+
+<p>A database schema is a description of the structure of a database.
+For a relational database, the schema specifies the tables, columns,
+and relationships among them.  In Drupal&#8217;s case, the schema specifies
+things like: &#8220;A node is identified by a nid and has a title, author,
+creation time, body, and &#8230;&#8221;.</p>
+
+<p>A database schema abstraction is some kind of language or
+representation of a database schema that allows specifying, studying,
+or manipulating a database schema.  Database schemas and their
+abstractions are a large topic in computer science and software
+development.  There are schema modelling languages, entity
+relationship diagrams, and all manner of approaches and tools for
+working with them.</p>
+
+<p>I am not a database systems expert and know very little about the
+science of database schema abstractions in general (though I imagine
+I&#8217;ll learn more than I wanted to know through this project).  I do not
+want to and cannot move Drupal to the cutting edge database modelling.
+Instead, my goal is to take an incremental step forward that I believe
+will provide substantial benefit for relatively minor effort.</p>
+
+<h3>What is database schema reflection?</h3>
+
+<p>It would be possible (and quite useful) to define Drupal&#8217;s database
+schema in documentation that can only be read by humans.  My goal,
+however, is to provide Drupal with &#8220;schema reflection&#8221;: the ability
+use and manipulate its own schema at run-time.</p>
+
+<p>The Forms API provides a perfect example.  Before Drupal 4.7, each
+form was separately constructed directly as HTML.  For one module to
+modify another module&#8217;s form, it could either add things at the top or
+bottom or use string replacement to change things in the middle.  This
+approach was error-prone and inflexible.  Starting with Drupal 4.7,
+forms are represented as structured data until the very last minute.
+Now, for one module to modify another module&#8217;s form, it uses the data
+structure to access each element and attribute by name or insert new
+elements at any location.  This change to data-driven forms provided
+an enormous increase in power and flexibility and, not incidentally,
+made form-generation code much easier to read and maintain.</p>
+
+<p>In current versions of Drupal, database tables are created by explicit
+CREATE TABLE statements embedded in each module&#8217;s .install file.
+Since every SQL database engine uses different syntax for these
+statements, a separate copy of each one is required for each database.
+Each module has a &#8220;schema version number&#8221; stored in a central table
+but if a module&#8217;s code and schema get out of date (and they can) there
+is no way for Drupal to notice or recover from the inconsistency.</p>
+
+<p>With schema reflection, Drupal&#8217;s current database schema as the
+modules expect it to be is represented in a single data structure.
+Each module only needs to define its tables once and the Schema module
+can create them in whatever DBMS engine is being used.  The Schema
+module can inspect the actual current structure of the database and
+compare it to the module-generated schema, noticing and warning (or
+possibly acting) on any changes.</p>
+
+<p>Finally, schema relfection will allow Drupal to act on semantic
+information about the schema itself.  For example, the schema data
+structure can specify that &#8220;the comment table joins to the node table
+using the nid field as a many-to-one relationship.&#8221;  The
+as-yet-undesigned Migration module could then use this information to
+determine that, in order to migrate a node from one system to another,
+it must also gather all the comments connected to that node and
+migrate them as well.</p>
+
+<h3>What will the code look like?</h3>
+
+<p>The code I have created so far is a very early prototype.  I am
+certain it contains design errors and ommissions.  Everything about it
+is subject to change.  I am presenting it here just to give an idea of
+what I have in mind.</p>
+
+<p>Every module&#8217;s tables are defined in a data structure (just like a
+form), indicating its columns and data types, keys, etc.  Not
+surprisingly, it looks very much like a Views hook&#95;views&#95;tables
+structure.  For example:</p>
+
+<div class="codeblock"><code>$schema[&#039;node&#039;] = array(<br />&nbsp;&nbsp;&nbsp; &#039;cols&#039; =&gt; array(<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &#039;nid&#039; =&gt; array(&#039;int(10) unsigned&#039;, NOT_NULL),<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &#039;vid&#039; =&gt; array(&#039;int(10) unsigned&#039;, NOT_NULL, &#039;default&#039; =&gt; &#039;0&#039;),<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &#039;type&#039; =&gt; array(&#039;varchar(32)&#039;, NOT_NULL),<br />    // and so forth<br />   ),<br />&nbsp;&nbsp;&nbsp; &#039;keys&#039; =&gt; array(<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &#039;PRIMARY&#039; =&gt; array(&#039;nid, vid&#039;, &#039;UNIQUE&#039;),<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &#039;vid&#039; =&gt; array(&#039;vid&#039;, &#039;UNIQUE&#039;),<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &#039;nid&#039; =&gt; array(&#039;nid&#039;),<br />     // and so forth<br />   ));</code></div>
+
+<ul>
+<li><p>The &#8216;cols&#8217; array has an element for each column.</p></li>
+<li><p>Each column specifier includes the mandatory information name, type,
+and whether or not it can be NULL as well as optional information
+such as default values.</p>
+
+<ul>
+<li><p>I have the mandatory information as positional elements simply to
+reduce typing (to eliminate &#8216;name&#8217; => $name, &#8216;type&#8217; => $type,
+etc.).  This may or may not be a good idea.</p></li>
+<li><p>Optional information can include proprietary DBMS parameters,
+semantic information such as &#8216;join n-to-1&#8217; => &#8216;tablename.column&#8217;,
+module-specific information such as what Views needs to know for
+fields, filters, arguments, and sorts, and so forth.</p></li>
+</ul></li>
+<li><p>The &#8216;keys&#8217; array has an element for each table index.</p></li>
+<li><p>Each key specifier includes the name of the key/index, the columns
+included in the index, and whether or not it is a unique index.</p></li>
+</ul>
+
+<p>Each module that wants to define tables in the schema implements
+hook&#95;schema:</p>
+
+<div class="codeblock"><code>function mymodule_schema() {<br />&nbsp; $schema[&#039;#version&#039;] = 1;<br />&nbsp; $schema[&#039;mymodule_table_1&#039;] = array(/* table definition */);<br />&nbsp; $schema[&#039;mymodule_table_2&#039;] = array(/* table definition */);<br />&nbsp; // etc<br />&nbsp; return $schema;<br />}</code></div>
+
+<p>The Schema module invokes hook&#95;schema, collects the results, decide
+what tables need to be created, and hands those tables off to a DBMS
+engine driver that translates into appropriate CREATE TABLE
+statements.</p>
+
+<p>An open question is how schema updates will occur.  The simple
+solution is to continue using the present install approach:</p>
+
+<div class="codeblock"><code>function mymodule_schema_update_2() {<br />&nbsp; // Explicitly update the schema from version 1 to version 2.<br />&nbsp; db_add_column(&#039;mymodule_table_1&#039;, &#039;new_column&#039;);<br />&nbsp; db_remove_column(&#039;mymodule_table_1&#039;, &#039;old_column&#039;);<br />}</code></div>
+
+<p>Another possibility is to include schema version information in the
+table definitions:</p>
+
+<div class="codeblock"><code>$schema[&#039;#version&#039;] = 2;<br />$schema[&#039;mymodule_table_1&#039;] = array(<br />&nbsp;&nbsp;&nbsp; &#039;cols&#039; =&gt; array(<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &#039;new_column&#039; =&gt; array(...,<br />           &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &#039;version_added&#039; =&gt; 2),<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &#039;old_column&#039; =&gt; array(...,<br />            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &#039;version_removed&#039; =&gt; 2),<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; // etc<br />    ));</code></div>
+
+<p>When the Schema module sees that the version for mymodule had changed
+from 1 to 2, it can scan through the tables looking for things changed
+in version 2 and automatically add or remove them (or invoke an update
+callback specified in the array).  One advantage of this approach is
+that it stores current and historical information about schema
+structure in one place.  However, there will probably always be some
+kinds of schema updates that require custom code.</p>
+
+<h3>Core or contrib?</h3>
+
+<p>I do not see any reason that the Schema system needs to be part of
+Drupal core.  Any module that wants to participate in Schema defines
+hook&#95;schema; any module that does not just continues to call
+db&#95;query(&#8216;CREATE TABLE&#8217;) in hook&#95;install.  If Schema is successful,
+over time more and more modules will support it, just a over time more
+and more modules have added support for Views.</p>
+
+<p>Schema would not be very useful if Drupal&#8217;s core tables were not
+included, of course.  The Schema module will provide the schema
+information for core tables via its own hook&#95;schema.</p>
+
+<h3>What does this buy us?</h3>
+
+<p>The Schema proeject will provide many benefits:</p>
+
+<ul>
+<li><p>Several modules (e.g. Views) already need schema reflection; this
+just centralizes the information and makes it much easier to create
+new modules that need reflection.  A module that wants to support
+Views or other similar modules can store any necessary data in its
+$schema array.  In fact, many modules will probably not have to do
+anything more to support such reflection-requiring modules.</p></li>
+<li><p>Code size reduction and elimination of duplicate code.  The
+automatically-generated schema for core is only slightly larger than
+all the explicit CREATE TABLE statements for a single database engine,
+but the single schema array will support multiple engines instead of
+requiring a duplicate set of CREATE TABLE statements for each engine.</p></li>
+<li><p>The Schema module can use database inspection to validate the
+database layout against the defined schema, reporting errors and/or
+disabling any modules whose tables are not what they expect.</p></li>
+<li><p>It can provide hook&#95;schema&#95;alter, allowing modules to alter other
+modules&#8217; tables in a clean way.  For example, a node-enhancing
+module could add additional columns to the node table, eliminating
+the need to join against its own custom table.</p></li>
+<li><p>As already described, it is a huge step towards enabling incremental
+data migration across Drupal systems.</p></li>
+<li><p>The Forms API made all kinds of things possible that were not
+before, many of them not foreseen until after FAPI existed.  Schema
+will, too.</p></li>
+</ul>
+
+<p>Arguable, this approach is somewhat more complicated than writing a
+single MySQL CREATE TABLE statement.  Supporting Views is extra
+effort, too, but has a big payoff for module developers; so will this.
+I assert that it is easier to create a structure like this once than
+it is to write <em>and maintain</em> separate SQL statements for
+MySQL, Postgres, Oracle, Sybase, MS SQL Server, and god knows what
+else.</p>
+
+<h3>Current status and call for contributors</h3>
+
+<p>The Schema module currently knows how to:</p>
+
+<ul>
+<li><p>Inspect a MySQL database to generate a schema array for existing
+tables and indexes (and, quite helpfully, output the PHP code to
+build the $schema array for those tables).</p></li>
+<li><p>Call hook&#95;schema for all modules that provide it.</p></li>
+<li><p>Identify which tables returned by hook&#95;schema do not exist in the
+database.</p></li>
+<li><p>Generate and execute MySQL CREATE TABLE statements for missing
+tables.</p></li>
+</ul>
+
+<p>There is a lot to be done:</p>
+
+<ul>
+<li><p>The structure of the $schema array needs to be worked out.</p></li>
+<li><p>General data type names and other column and index fields need to be
+defined (right now the code assumes MySQL-compatible strings).</p></li>
+<li><p>A Schema engine driver for (at least) Postgres needs to be
+implemented.</p></li>
+<li><p>Much more, I&#8217;m sure.</p></li>
+</ul>
+
+<p>Please let me know if you&#8217;d like to help out!</p>
+  </div>
+
+    <div class="terms">
+    <ul class="taxonomy"><li class="vocab Topic"><span class="vocab-name">Topic:</span> <ul class="vocab-list"><li class="vocab-term"><a href="topic/drupal.html" rel="tag" title="">drupal</a></li>, <li class="vocab-term"><a href="topic/schema.html" rel="tag" title="">schema</a></li></ul></li></ul>  </div>
+    
+  
+  </div>
+<!-- /#node-26 -->
+              </div><!-- /content-inner -->
+            </div><!-- /content -->
+
+                      </div><!-- /content-wrapper -->
+          
+          
+          
+                    <div id="footer" class="clearfix">
+                                                <p>&copy; Copyright 2007 Jaspan Consulting.  <a href="schema-project-database-abstraction-reflection-and-migration.html">Valid XHTML</a>.                      </div><!-- /footer -->
+                    
+        </div><!-- /main-wrapper -->
+      </div><!-- /main -->
+    </div><!-- /page -->
+    <script type="text/javascript" src="js/js_fb260e964767403785a0585dcf595153.js"></script>
+<script type="text/javascript">
+<!--//--><![CDATA[//><!--
+var gaJsHost = (("https:" == document.location.protocol) ? "https://ssl." : "http://www.");document.write(unescape("%3Cscript src='" + gaJsHost + "google-analytics.com/ga.js' type='text/javascript'%3E%3C/script%3E"));
+//--><!]]>
+</script>
+<script type="text/javascript">
+<!--//--><![CDATA[//><!--
+var pageTracker = _gat._getTracker("UA-1323571-1");pageTracker._initData();pageTracker._trackPageview();
+//--><!]]>
+</script>
+<div id="legal-notice">Theme provided by <a href="http://www.acquia.com">Acquia, Inc.</a> under GPL license from TopNotchThemes <a href="http://www.topnotchthemes.com">Drupal themes</a></div>  </body>
+</html>

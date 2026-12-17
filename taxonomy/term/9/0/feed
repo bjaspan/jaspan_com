@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xml:base="http://jaspan.org"  xmlns:dc="http://purl.org/dc/elements/1.1/">
+<channel>
+ <title>Barry Jaspan - clients</title>
+ <link>http://jaspan.org/taxonomy/term/9/0</link>
+ <description></description>
+ <language>en</language>
+<item>
+ <title>The  New York Observer</title>
+ <link>http://jaspan.org/new-york-observer</link>
+ <description>&lt;p&gt;&lt;a href=&quot;http://www.observer.com&quot; rel=&quot;external&quot;&gt;The New York Observer&lt;/a&gt;, a prominent New York City newspaper, switched away from a proprietary CMS and relaunched its web site using Drupal. The site features a gorgeous theme which pays careful attention to typography and whitespace.  &lt;a href=&quot;http://drupal.org/moshe&quot; rel=&quot;external&quot;&gt;Moshe Weitzman&lt;/a&gt; and I co-developed the site.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;http://jaspan.org/new-york-observer&quot; target=&quot;_blank&quot;&gt;read more&lt;/a&gt;&lt;/p&gt;</description>
+ <category domain="http://jaspan.org/topic/clients">clients</category>
+ <pubDate>Mon, 04 Jun 2007 23:30:36 +0000</pubDate>
+ <dc:creator>bjaspan</dc:creator>
+ <guid isPermaLink="false">30 at http://jaspan.org</guid>
+</item>
+<item>
+ <title>WheresSpot</title>
+ <link>http://jaspan.org/wheresspot</link>
+ <description>&lt;p&gt;WheresSpot.com is the Internet social network community for Prisoners of Advertising and Broadcast Production. Using email and the Web, it connects an enormous gang of talented people to each other.&lt;/p&gt;
+
+&lt;p&gt;WheresSpot upgraded to Drupal from a much more static site.  Some of my implementation tasks included:&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;http://jaspan.org/wheresspot&quot; target=&quot;_blank&quot;&gt;read more&lt;/a&gt;&lt;/p&gt;</description>
+ <category domain="http://jaspan.org/topic/clients">clients</category>
+ <pubDate>Wed, 07 Feb 2007 15:56:08 +0000</pubDate>
+ <dc:creator>bjaspan</dc:creator>
+ <guid isPermaLink="false">25 at http://jaspan.org</guid>
+</item>
+<item>
+ <title>Event Solutions Magazine</title>
+ <link>http://jaspan.org/event-solutions-magazine</link>
+ <description>&lt;p&gt;Event Solutions is a trade magazine for professionals involved with all aspects of the event, meeting and incentive markets.&lt;/p&gt;
+
+&lt;p&gt;I worked closely with their in-house IT staff to build and deploy the site on a very tight schedule.  Some of my tasks included:&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;http://jaspan.org/event-solutions-magazine&quot; target=&quot;_blank&quot;&gt;read more&lt;/a&gt;&lt;/p&gt;</description>
+ <category domain="http://jaspan.org/topic/clients">clients</category>
+ <pubDate>Wed, 07 Feb 2007 15:22:43 +0000</pubDate>
+ <dc:creator>bjaspan</dc:creator>
+ <guid isPermaLink="false">24 at http://jaspan.org</guid>
+</item>
+<item>
+ <title>Accelerated Cure Project for Multiple Sclerosis</title>
+ <link>http://jaspan.org/accelerated-cure-project-multiple-sclerosis</link>
+ <description>&lt;p&gt;The Accelerated Cure Project for Multiple Sclerosis is a national nonprofit dedicated to curing MS by determining its causes.   MSNews is a free on-line resource provided by ACPMS for news and research updates and discussion relating to Multiple Sclerosis.  It is like a daily newspaper of &amp;#8220;what&amp;#8217;s up in Multiple Sclerosis&amp;#8221; with interactive letters to the editor attached to each story.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;http://jaspan.org/accelerated-cure-project-multiple-sclerosis&quot; target=&quot;_blank&quot;&gt;read more&lt;/a&gt;&lt;/p&gt;</description>
+ <category domain="http://jaspan.org/topic/clients">clients</category>
+ <pubDate>Wed, 07 Feb 2007 15:10:12 +0000</pubDate>
+ <dc:creator>bjaspan</dc:creator>
+ <guid isPermaLink="false">23 at http://jaspan.org</guid>
+</item>
+<item>
+ <title>Dachshund Rescue Web Page</title>
+ <link>http://jaspan.org/dachshund-rescue-web-page</link>
+ <description>&lt;p&gt;The Dachshund Rescue Web Page, Inc. is a non-profit organization dedicated to finding homes for Dachshund dogs that, for whatever reason, do not have one or can no longer stay where they are.  Visitors with a dog needing rescue can post Adoptable Dachshunds with details such as name, age, geographic location, medical history, and pictures.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;http://jaspan.org/dachshund-rescue-web-page&quot; target=&quot;_blank&quot;&gt;read more&lt;/a&gt;&lt;/p&gt;</description>
+ <category domain="http://jaspan.org/topic/clients">clients</category>
+ <pubDate>Tue, 06 Feb 2007 19:05:18 +0000</pubDate>
+ <dc:creator>bjaspan</dc:creator>
+ <guid isPermaLink="false">22 at http://jaspan.org</guid>
+</item>
+</channel>
+</rss>

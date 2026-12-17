@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xml:base="http://jaspan.org"  xmlns:dc="http://purl.org/dc/elements/1.1/">
+<channel>
+ <title>Barry Jaspan - fields</title>
+ <link>http://jaspan.org/topic/fields/feed</link>
+ <description></description>
+ <language>en</language>
+<item>
+ <title>Fields in Core code sprint, Dec 15-19</title>
+ <link>http://jaspan.org/fields-core-code-sprint-dec-1519</link>
+ <description>
+&lt;span style=&quot;float: right; margin-left: 1em; margin-bottom: 0.5em;&quot;&gt;&lt;object height=&quot;250&quot; width=&quot;250&quot;&gt;&lt;br/&gt;&lt;param value=&quot;http://widget.chipin.com/widget/id/95d5a4ba2b9ac0f4&quot; name=&quot;movie&quot; /&gt;&lt;param value=&quot;always&quot; name=&quot;allowScriptAccess&quot; /&gt;&lt;param value=&quot;transparent&quot; name=&quot;wmode&quot; /&gt;&lt;param value=&quot;Fields%20in%20Core%20Sprint&quot; name=&quot;event_title&quot; /&gt;&lt;param value=&quot;blue&quot; name=&quot;color_scheme&quot; /&gt;&lt;embed width=&quot;250&quot; height=&quot;250&quot; wmode=&quot;transparent&quot; allowscriptaccess=&quot;always&quot; type=&quot;application/x-shockwave-flash&quot; flashvars=&quot;event_title=Fields%20in%20Core%20Sprint&amp;amp;color_scheme=blue&quot; src=&quot;http://widget.chipin.com/widget/id/95d5a4ba2b9ac0f4&quot;/&gt;&lt;/embed&gt;&lt;/br/&gt;&lt;/object&gt;&lt;/span&gt;
+
+&lt;p&gt;Following on the Data Architecture Design Sprint during a cold and snowy Chicago week in February, two Drupalcon presentations, a lot of writing, and even more debating, I am really looking forward to next week&#039;s &lt;a rel=&quot;external&quot; href=&quot;http://groups.drupal.org/fields-core&quot;&gt;Fields in Core&lt;/a&gt; code sprint.  Our goal is to re-organize Drupal&#039;s content APIs and data storage around Fields instead of Nodes; think of it as &quot;CCK in core, except for the admin UI.&quot;  When the dust settles, everything will continue work just as it does now, but we will have a framework in place to allow Drupal and the community to get maximum leverage from what it is best at: Adding Value to Content.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;http://jaspan.org/fields-core-code-sprint-dec-1519&quot; target=&quot;_blank&quot;&gt;read more&lt;/a&gt;&lt;/p&gt;</description>
+ <category domain="http://jaspan.org/topic/code-sprint">code sprint</category>
+ <category domain="http://jaspan.org/topic/drupal">drupal</category>
+ <category domain="http://jaspan.org/topic/fields">fields</category>
+ <category domain="http://jaspan.org/topic/fields-core">fields in core</category>
+ <pubDate>Tue, 09 Dec 2008 16:35:49 +0000</pubDate>
+ <dc:creator>bjaspan</dc:creator>
+ <guid isPermaLink="false">56 at http://jaspan.org</guid>
+</item>
+</channel>
+</rss>

@@ -1,0 +1,146 @@
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+
+  <head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <title>CCK, imagefield, imagecache, and contemplate snafu | Barry Jaspan</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<meta name="description" content="This article shows how to work around a bug involving the Drupal CCK, imagefield, imagecache, and contemplate modules." />
+<meta name="keywords" content="drupal, cck, imagefield, imagecache, contemplate" />
+    <link type="text/css" rel="stylesheet" media="all" href="sites/all/modules/codefilter/codefilter.css%3F7.css" />
+<link type="text/css" rel="stylesheet" media="all" href="css/css_5d5a4f83348cb904a2e6b914d8a01ea5.css" />
+<link type="text/css" rel="stylesheet" media="screen" href="css/css_acbfc1d4a6a3c9ed58217d8ebf8ea88c.css" />
+    <!--[if IE 7]>
+      <link rel="stylesheet" href="/themes/acquia/acquia_marina/ie7-fixes.css" type="text/css">
+    <![endif]-->
+    <!--[if lte IE 6]>
+      <link rel="stylesheet" href="/themes/acquia/acquia_marina/ie6-fixes.css" type="text/css">
+    <![endif]-->
+    <script type="text/javascript" src="js/js_3cf30eb1212e2978d1f7ea8a80e57c43.js"></script>
+<script type="text/javascript">
+<!--//--><![CDATA[//><!--
+jQuery.extend(Drupal.settings, { "basePath": "/", "googleanalytics": { "trackOutgoing": 1, "trackMailto": 1, "trackDownload": 1, "trackDownloadExtensions": "7z|aac|avi|csv|doc|exe|flv|gif|gz|jpe?g|js|mp(3|4|e?g)|mov|pdf|phps|png|ppt|rar|sit|tar|torrent|txt|wma|wmv|xls|xml|zip", "LegacyVersion": 0 } });
+//--><!]]>
+</script>
+  </head>
+
+  <body class="not-logged-in not-front full-node node-type-story layout-main">
+    <div id="page" class="clearfix">
+
+      <div id="header">
+        <div id="header-wrapper" class="clearfix">
+          
+                    <div id="search-box">
+            <form action="cck-imagefield-imagecache-contemplate-snafu.html"  accept-charset="UTF-8" method="post" id="search-theme-form">
+<div><div id="search" class="container-inline">
+  <div class="form-item" id="edit-search-theme-form-1-wrapper">
+ <label for="edit-search-theme-form-1">Search this site: </label>
+ <input type="text" maxlength="128" name="search_theme_form" id="edit-search-theme-form-1" size="15" value="" title="Enter the terms you wish to search for." class="form-text" />
+</div>
+<input type="submit" name="op" id="edit-submit" value="Search"  class="form-submit" />
+<input type="hidden" name="form_build_id" id="form-ZgDMo254LdStGY1VXo9SSUKEKDvNGUQs07revK4pKQc" value="form-ZgDMo254LdStGY1VXo9SSUKEKDvNGUQs07revK4pKQc"  />
+<input type="hidden" name="form_id" id="edit-search-theme-form" value="search_theme_form"  />
+</div>
+
+</div></form>
+          </div><!-- /search-box -->
+                
+          <div id="header-first">
+                                    <h1><a href="index.html" title="Home">Barry Jaspan</a></h1>
+                                  </div><!-- /header-first -->
+  
+          <div id="header-middle">
+                      </div><!-- /header-middle -->
+      
+          <div id="header-last">
+                      </div><!-- /header-last -->
+      
+        </div><!-- /header-wrapper -->
+    
+        <div id="header-bottom" class="clearfix">
+                <div id="primary-menu">
+          <ul class="menu"><li class="leaf first"><a href="index.html">Home</a></li>
+<li class="leaf"><a href="topic/clients.html">Clients</a></li>
+<li class="leaf"><a href="about.html">About</a></li>
+<li class="leaf last"><a href="contact.html">Contact</a></li>
+</ul>        </div><!-- /primary_menu -->
+                </div><!-- /header-bottom -->
+      </div><!-- /header -->
+
+      <div id="preface">
+              </div><!-- /preface -->
+
+      <div id="main">
+        <div id="main-wrapper" class="clearfix">
+          
+                  
+          
+          <div id="content-wrapper">
+                        
+                        
+            <div id="content">
+                          
+              
+              <div id="content-inner">
+                                <h1 class="title">CCK, imagefield, imagecache, and contemplate snafu</h1>
+                                
+<!-- start node.tpl.php -->
+<div id="node-19" class="node odd full-node node-type-story">
+  
+  
+  <div class="meta">
+        <span class="submitted">Posted Thu, 2007-02-01 20:39 by bjaspan</span>
+      </div>
+
+  <div class="content">
+    <p>I'm not a huge fan of the Drupal "contemplate" module (see below), but Jeff Robbins recently recommended it to me so I decided to give it a try.  I'm using it with a CCK type that has an imagefield field and I'm using imagecache to control the appearance of the image.  I have a separate imagecache preset for the body and teaser view and use the imagefield settings that allow me to select which preset I want to use in each view.  I think this setup is fairly typical but it turns out not to work.</p>
+<p>The problem seems to be that the contemplate module assumes that, while a node type will have a different template for the body and teaser view that contains different fields, each field within the node will look the same no matter which view it is displayed in.  This assumption fails for imagefields fields because the imagecache preset used to format the &lt;img&gt; tag can be different.  The precise details of the code are not that important but the upshot is that contemplate will always display imagefield images formatted with the teaser imagecache preset, never the body imagecache preset.</p>
+<p>Suppose you have a CCK type with an imagefield field called screenshots.  The default contemplate template will contain:</p>
+<div class="codeblock"><code>&nbsp; &lt;div class=&quot;field-items&quot;&gt;<br />&nbsp;&nbsp;&nbsp; <span style="color: #000000"><span style="color: #0000BB">&lt;?php </span><span style="color: #007700">foreach ((array)</span><span style="color: #0000BB">$field_screenshots </span><span style="color: #007700">as </span><span style="color: #0000BB">$item</span><span style="color: #007700">) { </span><span style="color: #0000BB">?&gt;</span></span><br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;div class=&quot;field-item&quot;&gt;<span style="color: #000000"><span style="color: #0000BB">&lt;?php </span><span style="color: #007700">print </span><span style="color: #0000BB">$item</span><span style="color: #007700">[</span><span style="color: #DD0000">'view'</span><span style="color: #007700">] </span><span style="color: #0000BB">?&gt;</span></span>&lt;/div&gt;<br />&nbsp;&nbsp;&nbsp; <span style="color: #000000"><span style="color: #0000BB">&lt;?php </span><span style="color: #007700">} </span><span style="color: #0000BB">?&gt;</span></span><br />&nbsp; &lt;/div&gt;</code></div>
+<p>This needs to be replaced.  First, add the following function to your template.php file:</p>
+<div class="codeblock"><code>function theme_imagecache_field($namespace, $field, $attrs = NULL) {<br />&nbsp; return theme_imagecache($namespace, $field[&#039;filepath&#039;], $field[&#039;alt&#039;], <br />			&nbsp; $field[&#039;title&#039;], $attrs);<br />};<br /> </code></div>
+<p>Then, change the teaser template to look like this (note that only the innermost PHP print statement has changed):</p>
+<div class="codeblock"><code>&nbsp; &lt;div class=&quot;field-items&quot;&gt;<br />&nbsp;&nbsp;&nbsp; <span style="color: #000000"><span style="color: #0000BB">&lt;?php </span><span style="color: #007700">foreach ((array)</span><span style="color: #0000BB">$field_screenshots </span><span style="color: #007700">as </span><span style="color: #0000BB">$item</span><span style="color: #007700">) { </span><span style="color: #0000BB">?&gt;</span></span><br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;div class=&quot;field-item&quot;&gt;<span style="color: #000000"><span style="color: #0000BB">&lt;?php </span><span style="color: #007700">print </span><span style="color: #0000BB">theme</span><span style="color: #007700">(</span><span style="color: #DD0000">'imagecache_field'</span><span style="color: #007700">, </span><span style="color: #DD0000">'screenshot_teaser'</span><span style="color: #007700">, </span><span style="color: #0000BB">$item</span><span style="color: #007700">); </span><span style="color: #0000BB">?&gt;</span></span>&lt;/div&gt;<br />&nbsp;&nbsp;&nbsp; <span style="color: #000000"><span style="color: #0000BB">&lt;?php </span><span style="color: #007700">} </span><span style="color: #0000BB">?&gt;</span></span><br />&nbsp; &lt;/div&gt;</code></div>
+<p>This assumes that your imagecache preset name is screenshot_teaser.  You must also make the same change to the body template but, of course, provide the appropriate imagecache preset name.  If contemplate had access to the CCK imagefield field object we could get the selected preset names from it instead of having to hardcode them, but the field object is not available.</p>
+<p>As promised, here are the reasons that I do not like the contemplate module:</p>
+<ul>
+<li>It's very purpose is to put node templates in the database instead of source files.  Source files can be put under revision control, however, and the database can't.  Thus, contemplate makes maintaining node templates more difficult.</li>
+<li>If you make a syntax error in PHP code in a contemplate template, it is impossible to fix without modifying the database directly because trying to view the template edit page triggers the syntax error and kills Drupal.</li>
+<li>An HTML textarea is much less functional than practically any other code editor available.</li>
+</ul>
+<p>I realize that contemplate can be useful for simple templates or users who are not familiar/comfortable with using text editors and synchronizing files to their web server.  No one is forcing me to use contemplate, of course, and I still have tremendous respect for Jeff Robbins's work.  :-)</p>
+  </div>
+
+    <div class="terms">
+    <ul class="taxonomy"><li class="vocab Topic"><span class="vocab-name">Topic:</span> <ul class="vocab-list"><li class="vocab-term"><a href="topic/drupal.html" rel="tag" title="">drupal</a></li></ul></li></ul>  </div>
+    
+  
+  </div>
+<!-- /#node-19 -->
+              </div><!-- /content-inner -->
+            </div><!-- /content -->
+
+                      </div><!-- /content-wrapper -->
+          
+          
+          
+                    <div id="footer" class="clearfix">
+                                                <p>&copy; Copyright 2007 Jaspan Consulting.  <a href="cck-imagefield-imagecache-contemplate-snafu.html">Valid XHTML</a>.                      </div><!-- /footer -->
+                    
+        </div><!-- /main-wrapper -->
+      </div><!-- /main -->
+    </div><!-- /page -->
+    <script type="text/javascript" src="js/js_fb260e964767403785a0585dcf595153.js"></script>
+<script type="text/javascript">
+<!--//--><![CDATA[//><!--
+var gaJsHost = (("https:" == document.location.protocol) ? "https://ssl." : "http://www.");document.write(unescape("%3Cscript src='" + gaJsHost + "google-analytics.com/ga.js' type='text/javascript'%3E%3C/script%3E"));
+//--><!]]>
+</script>
+<script type="text/javascript">
+<!--//--><![CDATA[//><!--
+var pageTracker = _gat._getTracker("UA-1323571-1");pageTracker._initData();pageTracker._trackPageview();
+//--><!]]>
+</script>
+<div id="legal-notice">Theme provided by <a href="http://www.acquia.com">Acquia, Inc.</a> under GPL license from TopNotchThemes <a href="http://www.topnotchthemes.com">Drupal themes</a></div>  </body>
+</html>

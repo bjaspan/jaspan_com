@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xml:base="http://jaspan.org"  xmlns:dc="http://purl.org/dc/elements/1.1/">
+<channel>
+ <title>Barry Jaspan - mamp</title>
+ <link>http://jaspan.org/taxonomy/term/36/0</link>
+ <description></description>
+ <language>en</language>
+<item>
+ <title>OpenSSL support in PHP under MAMP</title>
+ <link>http://jaspan.org/openssl-support-php-under-mamp</link>
+ <description>&lt;p&gt;I recently started using a Mac for web development (I don&#039;t love it but that&#039;s another story).  At the recommendation of several friends I&#039;m using MAMP instead of the native Apache, PHP, and MySQL; they said it was much easier to set up.  Yesterday, I discovered that MAMP&#039;s PHP install does not come with the OpenSSL extension so, for example, you cannot visit HTTPS sites from within PHP.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;http://jaspan.org/openssl-support-php-under-mamp&quot; target=&quot;_blank&quot;&gt;read more&lt;/a&gt;&lt;/p&gt;</description>
+ <category domain="http://jaspan.org/topic/drupal">drupal</category>
+ <category domain="http://jaspan.org/topic/mamp">mamp</category>
+ <category domain="http://jaspan.org/topic/openssl">openssl</category>
+ <category domain="http://jaspan.org/topic/php">php</category>
+ <category domain="http://jaspan.org/topic/ssl">ssl</category>
+ <pubDate>Wed, 11 Jun 2008 15:53:12 +0000</pubDate>
+ <dc:creator>bjaspan</dc:creator>
+ <guid isPermaLink="false">49 at http://jaspan.org</guid>
+</item>
+</channel>
+</rss>

@@ -1,0 +1,339 @@
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+
+  <head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <title>The Seven C&#039;s Border Technique | Barry Jaspan</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<meta name="description" content="Create fluid HTML/CSS boxes with custom transparent large-radius curved corners and borders, including the ability to have the box content display within the bounding rectangle of the curved corners." />
+<meta name="keywords" content="transparent, large, radius, curved, corners, borders" />
+    <link type="text/css" rel="stylesheet" media="all" href="sites/all/modules/codefilter/codefilter.css%3F7.css" />
+<link type="text/css" rel="stylesheet" media="all" href="css/css_312b9c4c679e680d0f7264c96ac263e2.css" />
+<link type="text/css" rel="stylesheet" media="screen" href="css/css_acbfc1d4a6a3c9ed58217d8ebf8ea88c.css" />
+    <!--[if IE 7]>
+      <link rel="stylesheet" href="/themes/acquia/acquia_marina/ie7-fixes.css" type="text/css">
+    <![endif]-->
+    <!--[if lte IE 6]>
+      <link rel="stylesheet" href="/themes/acquia/acquia_marina/ie6-fixes.css" type="text/css">
+    <![endif]-->
+    <script type="text/javascript" src="js/js_c8c93514d0fec20d5c0eaa6b69635a29.js"></script>
+<script type="text/javascript">
+<!--//--><![CDATA[//><!--
+jQuery.extend(Drupal.settings, { "basePath": "/", "googleanalytics": { "trackOutgoing": 1, "trackMailto": 1, "trackDownload": 1, "trackDownloadExtensions": "7z|aac|avi|csv|doc|exe|flv|gif|gz|jpe?g|js|mp(3|4|e?g)|mov|pdf|phps|png|ppt|rar|sit|tar|torrent|txt|wma|wmv|xls|xml|zip", "LegacyVersion": 0 } });
+//--><!]]>
+</script>
+  </head>
+
+  <body class="not-logged-in not-front full-node node-type-story layout-main">
+    <div id="page" class="clearfix">
+
+      <div id="header">
+        <div id="header-wrapper" class="clearfix">
+          
+                    <div id="search-box">
+            <form action="seven_cs_border_technique.html"  accept-charset="UTF-8" method="post" id="search-theme-form">
+<div><div id="search" class="container-inline">
+  <div class="form-item" id="edit-search-theme-form-1-wrapper">
+ <label for="edit-search-theme-form-1">Search this site: </label>
+ <input type="text" maxlength="128" name="search_theme_form" id="edit-search-theme-form-1" size="15" value="" title="Enter the terms you wish to search for." class="form-text" />
+</div>
+<input type="submit" name="op" id="edit-submit" value="Search"  class="form-submit" />
+<input type="hidden" name="form_build_id" id="form-W7C2loo8_6tNMOCC1jLHuCteIJkJghtZyic_olmLo2A" value="form-W7C2loo8_6tNMOCC1jLHuCteIJkJghtZyic_olmLo2A"  />
+<input type="hidden" name="form_id" id="edit-search-theme-form" value="search_theme_form"  />
+</div>
+
+</div></form>
+          </div><!-- /search-box -->
+                
+          <div id="header-first">
+                                    <h1><a href="index.html" title="Home">Barry Jaspan</a></h1>
+                                  </div><!-- /header-first -->
+  
+          <div id="header-middle">
+                      </div><!-- /header-middle -->
+      
+          <div id="header-last">
+                      </div><!-- /header-last -->
+      
+        </div><!-- /header-wrapper -->
+    
+        <div id="header-bottom" class="clearfix">
+                <div id="primary-menu">
+          <ul class="menu"><li class="leaf first"><a href="index.html">Home</a></li>
+<li class="leaf"><a href="topic/clients.html">Clients</a></li>
+<li class="leaf"><a href="about.html">About</a></li>
+<li class="leaf last"><a href="contact.html">Contact</a></li>
+</ul>        </div><!-- /primary_menu -->
+                </div><!-- /header-bottom -->
+      </div><!-- /header -->
+
+      <div id="preface">
+              </div><!-- /preface -->
+
+      <div id="main">
+        <div id="main-wrapper" class="clearfix">
+          
+                  
+          
+          <div id="content-wrapper">
+                        
+                        
+            <div id="content">
+                          
+              
+              <div id="content-inner">
+                                <h1 class="title">The Seven C&#039;s Border Technique</h1>
+                                
+<!-- start node.tpl.php -->
+<div id="node-4" class="node odd full-node node-type-story">
+  
+  
+  <div class="meta">
+        <span class="submitted">Posted Sat, 2006-11-04 15:45 by bjaspan</span>
+      </div>
+
+  <div class="content">
+    <h3>Continuously Changing Curved Clear Corners Containing Content</h3>
+
+<p><img style="float: right; margin: 0 0 5px 5px; border: 1px solid gray;" src="sites/default/files/pod-example/client-design.gif" alt="Screenshot of client design" />A client presented me with an existing visual design for their new web site.  They had the layered image in Photoshop from their graphic artists and wanted me to convert it to working HTML/CSS.  Among other elements, the design featured boxed regions with transparent large-radius curved corners on a gradient background.</p> 
+
+<!--[if lt IE 7]>
+<style type="text/css">
+/* Johansson: Set a height to fix up some rendering issues. */
+.i1, .i3 { height:1px; }
+
+/* 
+  Fix some rendering issues in IE Quirks mode.  
+  This is not needed in Strict mode but appears harmless.
+*/
+.pod { height: 1px; }
+
+/*
+  Make floated children of a relatively positioned parent visible.
+  http://www.satzansatz.de/cssd/rpfloat.html
+
+  This is needed in IE Quicks AND Strict mode.  In Strict mode, the
+  border of the floated div seems to be lost.
+ */ 
+.pod-content { zoom: 1; }
+</style>
+<![endif]-->
+
+<h3>Requirements</h3>
+
+<p>The relevant design requirements are as follows:</p>
+
+<dl>
+  <dt>Continuously Changing</dt>
+  <dd>The boxes are fluid both horizontally and vertically.</dd>
+
+  <dt>Curved Corners</dt>
+  <dd>The boxes have curved corners.</dd>
+
+  <dt>Clear</dt>
+  <dd>The area outside the curved corners but within the enclosing rectangular box is transparent (because the page's underlying background image is not a solid color and needs to shine through).</dd>
+
+  <dt>Containing Content</dt>
+  <dd>Because the radius of curvature of the corners is so large, the box's content appears within the bounding box of corner image.</dd>
+</dl>
+
+<h3>Continuously Changing Curved Clear Corners...</h3>
+
+<p>The "Continuously Changing Curved Corners" requirements are easy; one simple approach uses four nested boxes, each with a background image for one of the corners, with the actual content inside the content (innermost) box.</p>
+
+<p>The "Clear" requirement is trickier; using the simple approach,  the solid background color of the content box fills its entire rectangle including the space outside the curved corners.  A little research led me up Roger Johansson's excellent article <a href="http://www.456bereastreet.com/archive/200505/transparent_custom_corners_and_borders/">Transparent custom corners and borders</a> which shows one way to make curved corners transparent.  His example looks like this:</p>
+
+<div class="box-container">
+<div class="cb">
+  <div class="bt"><div></div></div>
+  <div class="i1"><div class="i2"><div class="i3">
+<p>Est etiam processus dynamicus qui sequitur mutationem! Qui sequitur mutationem consuetudium ...</p>
+  </div></div></div>
+  <div class="bb"><div></div></div>
+</div>
+</div>
+
+<p>He also shows how to use JavaScript to avoid putting non-semantic divs into the HTML source.  See below.</p>
+
+<h3>... but not Containing Content</h3>
+
+<p>Unfortunately, Johansson's solution doesn't meet my "Containing Content" requirement because it assumes the corners have a relatively small radius.  Here's how it looks with 100px-radius corners:</p>
+
+<div class="box-container">
+<div class="cb cb-pod">
+  <div class="bt"><div></div></div>
+  <div class="i1"><div class="i2"><div class="i3">
+<p>Est etiam processus dynamicus qui sequitur mutationem! Qui sequitur mutationem consuetudium lectorum Mirum est notare quam! Mirum est notare quam littera gothica quam nunc putamus parum claram anteposuerit, tempor cum soluta nobis eleifend option congue nihil imperdiet doming, decima Eodem modo typi qui nunc nobis videntur parum clari fiant sollemnes. Nihil imperdiet doming id quod mazim placerat facer possim assum Typi non habent.</p>
+  </div></div></div><!--i3, i2, i1-->
+  <div class="bb"><div></div></div>
+</div><!--cb cb-pod-->
+</div><!--box-container-->
+
+<p>I tried various ways of using relative positioning and negative margins to move the content box into the corner areas but all of them ended up causing one part or another of the box border to show up somewhere it shouldn't.</p>
+
+<h3>Corners  Containing Content</h3>
+
+<p>The crux of the issue is that the content of the box must overlap the corner images.  My solution is to use absolute and relative positioning (a.p. and r.p.) to put everything into place.  I start with a top-level container called a "pod" which is r.p. so as to make it a containing block for all a.p. child elements.  I then create six (!) non-semantic a.p. child boxes (upper left, upper right, left, right, lower left, and lower right) to display the various parts of the box border plus a seventh child box to hold the actual content.</p>
+
+<p>The HTML source looks like this:</p>
+
+<code>&lt;div class="pod"&gt;
+  &lt;div class="pod-ul"&gt;&lt;/div&gt;
+  &lt;div class="pod-ur"&gt;&lt;/div&gt;
+  &lt;div class="pod-left"&gt;&lt;/div&gt;
+  &lt;div class="pod-right"&gt;&lt;/div&gt;
+  &lt;div class="pod-ll"&gt;&lt;/div&gt;
+  &lt;div class="pod-lr"&gt;&lt;/div&gt;
+  &lt;div class="pod-content"&gt; 
+     Est etiam processus ...
+  &lt;/div&gt;
+&lt;/div&gt;
+</code>
+
+<p>As with Johansson's approach, the Seven C's technique uses two images: pod-box.gif, containing all four corners of the border (which do not need to be symmetric), and pod-borders.gif, containing just the left and right vertical borders of the box.  Both images need to be as wide as the widest box you will ever render with them; mine are currently 1600px wide.</p>
+
+<p>The CSS is straight forward, with all six of the markup divs being basically the same.  For example:</p>
+
+<code>.pod {
+  /* be a containing block */
+  position: relative;
+}
+.pod-ul {
+  position: absolute;
+  width: 51%;
+  height: 100px;
+  top: 0px;
+  left: 0px;
+  background: url(pod-box.gif) top left no-repeat;
+}
+</code>
+
+<p>.pod is r.p. so it is a containing block for its a.p. children.  .pod-ul is then a.p. in the upper-left corner (top: 0px, left: 0px) of .pod.  Its background image is the top left corner of pod-box.gif, anchored in the top left corner of the div.  The height is set explicitly to the height of the curve in pod-box.gif (100px) and the width is set to 51% so it will always meet its right-side counterpart.  The corner images are not repeated, but .pod-left and .pod-right repeat pod-borders.gif along the Y axis so the boxes can be as tall as necessary.  See the sample code linked at the end of the article for full details.</p>
+
+<p>The end result looks like this:</p>
+
+<div class="box-container">
+<div class="pod">
+  <div class="pod-ul"></div>
+  <div class="pod-ur"></div>
+  <div class="pod-left"></div>
+  <div class="pod-right"></div>
+  <div class="pod-ll"></div>
+  <div class="pod-lr"></div>
+  <div class="pod-content">
+    <div class="floater">
+      <p>This is floated to the right.</p>
+    </div>
+<p>Est etiam processus dynamicus qui sequitur mutationem! Qui sequitur mutationem consuetudium lectorum Mirum est notare quam! Mirum est notare quam littera gothica quam nunc putamus parum claram anteposuerit, tempor cum soluta nobis eleifend option congue nihil imperdiet doming, decima Eodem modo typi qui nunc nobis videntur parum clari fiant sollemnes. Nihil imperdiet doming id quod mazim placerat facer possim assum Typi non habent.</p>
+  </div><!--pod-content-->
+</div><!--pod-->
+</div><!--box-container-->
+
+<p>Notice how the content is nestled up within the bounding rectangle of the curved corners.  Success!</p>
+
+<h3>IE Fixes</h3>
+
+<p>Surprise!  The standards-compliant CSS does not work in IE/Win 6.  I'm not an IE-bugs expert
+but here is what I've figured out:</p>
+
+<ol>
+<li>When an a.p. element has both a top and bottom property value, IE does not correctly set its height relative to its containing block.  The only solution I've found is to set the height explicitly on load and resize with JavaScript.  I use a small bit of <a href="http://www.jquery.com">jQuery</a>:
+<code>function pod_fix() {
+  $(".pod-left,.pod-right").each(function() {
+	$(this).height($(this).parent().height() -
+		              $(this).siblings(".pod-ul").height() -
+		              $(this).siblings(".pod-ur").height());
+    };);
+};
+$(document).ready(pod_fix);
+$(window).resize(pod_fix);
+</code>
+This sets the height of the .pod-left and .pod-right divs to the height of the entire pod less the height of the curved corners.   Note that in the example source code (see below), the jQuery code is written to scan the DOM only once instead of on every resize so it is more efficient but slightly more complex.</li>
+
+<li>In <a href="http://www.quirksmode.org/css/quirksmode.html">Quirks mode</a>, IE requires hasLayout on the top-level r.p. box.  I use the height:1px trick.</li>
+<li>In Quirks or Strict mode, <a href="http://www.satzansatz.de/cssd/rpfloat.html">floated children of r.p. parents disappear</a>.  I add zoom:1 to the innermost content box.</li>
+</ol>
+
+<h3>Cleaning the Markup</h3>
+
+<p>If you do not like putting non-semantic markup into your HTML, you can have JavaScript do it for you.  This has nothing specific to do with pods; it is just DOM manipulation.  Again, I use a bit of jQuery:
+
+<code>function pod_markup() {
+    $(".pod-plain")
+	.wrap("&lt;div class='pod'&gt;&lt;/div&gt;")
+	.removeClass("pod-plain").addClass("pod-content")
+	.before('&lt;div class="pod-ul"&gt;&lt;/div&gt;&lt;div class="pod-ur"&gt;&lt;/div&gt;' +
+		'&lt;div class="pod-left"&gt;&lt;/div&gt;&lt;div class="pod-right"&gt;&lt;/div&gt;' +
+		'&lt;div class="pod-ll"&gt;&lt;/div&gt;&lt;div class="pod-lr"&gt;&lt;/div&gt;');
+}
+</code>
+
+The code works like this:</p>
+<ol>
+<li>Find all elements of class pod-plain.</li>
+<li>Wrap the pod-plain element in a div of class pod.</li>
+<li>Change the class pod-plain into pod-content.</li>
+<li>Insert the six non-semantic divs before pod-content.</li>
+</ol>
+
+<p>Actually, the code I use for this in the example is slightly more complex because it preserves additional class settings on the pod-plain div.  The upshot is that when you write
+
+<code>&lt;div class="pod-plain some-class"&gt;... content goes here...&lt;/div&gt;</code>
+
+you get a fully-styled pod whose top-level div also has the class some-class.  Finally, you can style the pod-plain class in case JavaScript is not enabled.</p>
+
+<h3>Where it works</h3>
+
+<p>I have tested the Seven C's Border Technique in Firefox 1.0 and 1.5, IE/Win 6, and Safari.</p>
+
+<p>As shown in the example code, pods can be in the normal flow, floated, or aboslutely positioned (and presumably relatively positioned).  In Firefox, at least, they can also be fixed positioned.  If you try to assign position: fixed to any pod in IE, however, <em>all</em> pods on the page stop working.  I have not looked for a workaround.</p>
+
+<p>I'm interested in hearing about other circumstances under which pods work or don't work.</p>
+
+<h3>Drawbacks</h3>
+
+<p>The obvious drawback of this approach is that it requires six non-semantic divs for each pod, either in the markup or added by JavaScript.  Whatever.</p>
+
+<p>Another drawback is that, since the upper and lower pod corners are not in the same flow, if your pod gets shorter than the sum of their heights they will overlap and produce ugly results.  If you make this page more than about 1200px wide, you'll see it.  Presumably if you are using pods with large-radius corners it is because you know they will contain a fair bit of content; if not, beware.</p>
+
+<p>Finally, there is a slight gotcha with using alpha-transparent PNGs (besides the fact that IE does not support them).  In order to make the left and right sides of pod borders resize correctly on a variety of browsers, they each have "width: 51%".  Using "width: 50%" leaves a gap under some circumstances, but "width: 51%" causes the left and right sides to overlap slightly in the middle.  If your border uses partial alpha transparency, the parts that overlap will be twice as opaque (actually, the opacity will be squared) and thus somewhat darker than the non-overlapping parts.  In practice I have found this not to be really noticeable unless you look for it, but it is there.</p>
+
+<h3>Sample code</h3>
+
+<p>Here is sample code for the <a href="sites/default/files/pod-example/example.html">Seven C's Borders Technique</a>.</p>
+
+<p>If you have any suggestions or improvements, let me know.</p>  </div>
+
+    <div class="terms">
+    <ul class="taxonomy"><li class="vocab Topic"><span class="vocab-name">Topic:</span> <ul class="vocab-list"><li class="vocab-term"><a href="topic/web.html" rel="tag" title="">web</a></li>, <li class="vocab-term"><a href="topic/css.html" rel="tag" title="">css</a></li>, <li class="vocab-term"><a href="topic/jquery.html" rel="tag" title="">jquery</a></li></ul></li></ul>  </div>
+    
+  
+  </div>
+<!-- /#node-4 -->
+              </div><!-- /content-inner -->
+            </div><!-- /content -->
+
+                      </div><!-- /content-wrapper -->
+          
+          
+          
+                    <div id="footer" class="clearfix">
+                                                <p>&copy; Copyright 2007 Jaspan Consulting.  <a href="seven_cs_border_technique.html">Valid XHTML</a>.                      </div><!-- /footer -->
+                    
+        </div><!-- /main-wrapper -->
+      </div><!-- /main -->
+    </div><!-- /page -->
+    <script type="text/javascript" src="js/js_fb260e964767403785a0585dcf595153.js"></script>
+<script type="text/javascript">
+<!--//--><![CDATA[//><!--
+var gaJsHost = (("https:" == document.location.protocol) ? "https://ssl." : "http://www.");document.write(unescape("%3Cscript src='" + gaJsHost + "google-analytics.com/ga.js' type='text/javascript'%3E%3C/script%3E"));
+//--><!]]>
+</script>
+<script type="text/javascript">
+<!--//--><![CDATA[//><!--
+var pageTracker = _gat._getTracker("UA-1323571-1");pageTracker._initData();pageTracker._trackPageview();
+//--><!]]>
+</script>
+<div id="legal-notice">Theme provided by <a href="http://www.acquia.com">Acquia, Inc.</a> under GPL license from TopNotchThemes <a href="http://www.topnotchthemes.com">Drupal themes</a></div>  </body>
+</html>

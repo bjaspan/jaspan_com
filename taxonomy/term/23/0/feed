@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xml:base="http://jaspan.org"  xmlns:dc="http://purl.org/dc/elements/1.1/">
+<channel>
+ <title>Barry Jaspan - san francisco</title>
+ <link>http://jaspan.org/taxonomy/term/23/0</link>
+ <description></description>
+ <language>en</language>
+<item>
+ <title>Speaking at Web 2.0 Expo San Francisco: Launch Pad</title>
+ <link>http://jaspan.org/speaking-web-2-0-expo-san-francisco-launch-pad</link>
+ <description>&lt;p&gt;On Thursday, April 24 I&#039;ll have the privilege of demonstrating Drupal at the &lt;a href=&quot;http://en.oreilly.com/webexsf2008/public/content/launchpad&quot; rel=&quot;external&quot;&gt;Web 2.0 Expo Launch Pad event&lt;/a&gt; in San Francisco.  Acquia and five other companies will have five minutes each to demo their product or service in front of a large audience and a panel of VC&#039;s.  It&#039;s a huge honor for Acquia to be chosen among the 150 companies that submitted applications and a wonderful opportunity to show off Drupal in front of thousands of its potentially likely users.&lt;/p&gt;
+&lt;p&gt;In February, I gave a two-hour talk about Drupal at the Boston PHP User&#039;s Group.  In the past I&#039;ve spent as long as five full days teaching Drupal developer seminars.  In San Francisco, I&#039;ll have &lt;em&gt;three minutes&lt;/em&gt;&amp;mdash;Acquia&#039;s VP of Marketing Jeff Whatcott seems to insist on spending at least some of our time talking about our company :-).  How would &lt;em&gt;you&lt;/em&gt; demonstrate Drupal&#039;s depth and flexibility in three minutes?  What would you show?&lt;/p&gt;
+&lt;p&gt;I hope you are able to join us in San Francisco to find out our answer to this challenge.  Launch Pad starts at 1:30pm PDT and we are first up, so do not be late!  Note that you can attend the session &lt;em&gt;for free&lt;/em&gt; using an Expo Only pass&amp;mdash;use the discount code websf08opw when you register.&lt;/p&gt;
+&lt;p&gt;For those who can&#039;t make it, we&#039;ll post video online as soon as we can afterwards.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;http://jaspan.org/speaking-web-2-0-expo-san-francisco-launch-pad&quot; target=&quot;_blank&quot;&gt;read more&lt;/a&gt;&lt;/p&gt;</description>
+ <category domain="http://jaspan.org/topic/drupal">drupal</category>
+ <category domain="http://jaspan.org/topic/san-francisco">san francisco</category>
+ <category domain="http://jaspan.org/topic/speaking">speaking</category>
+ <pubDate>Mon, 21 Apr 2008 19:16:16 +0000</pubDate>
+ <dc:creator>bjaspan</dc:creator>
+ <guid isPermaLink="false">44 at http://jaspan.org</guid>
+</item>
+</channel>
+</rss>

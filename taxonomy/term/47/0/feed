@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xml:base="http://jaspan.org"  xmlns:dc="http://purl.org/dc/elements/1.1/">
+<channel>
+ <title>Barry Jaspan - dx files</title>
+ <link>http://jaspan.org/topic/dx-files/feed</link>
+ <description></description>
+ <language>en</language>
+<item>
+ <title>The DX Files: A voice from the field</title>
+ <link>http://jaspan.org/dx-files-voice-field</link>
+ <description>&lt;p&gt;This is part five of my series, &lt;a href=&quot;http://jaspan.com/dx-files-improving-drupal-developer-experience&quot;&gt;The DX Files: Improving Drupal Developer Experience&lt;/a&gt;.  Today I am simply posting, verbatim, a message that a potential new Drupal developer sent me.  The point here is just to understand how Drupal&#039;s DX influences the way it is perceived and the kind of people that want to work with it.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;http://jaspan.org/dx-files-voice-field&quot; target=&quot;_blank&quot;&gt;read more&lt;/a&gt;&lt;/p&gt;</description>
+ <category domain="http://jaspan.org/topic/acquia">acquia</category>
+ <category domain="http://jaspan.org/topic/drupal">drupal</category>
+ <category domain="http://jaspan.org/topic/dx">dx</category>
+ <category domain="http://jaspan.org/topic/dx-files">dx files</category>
+ <pubDate>Sat, 25 Apr 2009 19:12:08 +0000</pubDate>
+ <dc:creator>bjaspan</dc:creator>
+ <guid isPermaLink="false">58 at http://jaspan.org</guid>
+</item>
+</channel>
+</rss>

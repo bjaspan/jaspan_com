@@ -1,0 +1,174 @@
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+
+  <head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <title>Improved Persistent Login Cookie Best Practice | Barry Jaspan</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<meta name="description" content="A secure method of implementing &quot;Remember Me&quot; for web site login that also detects when the persistent login cookie has been stolen by an attacker." />
+<meta name="keywords" content="persistent login, remember me, secure, cookie" />
+    <link type="text/css" rel="stylesheet" media="all" href="sites/all/modules/codefilter/codefilter.css%3F7.css" />
+<link type="text/css" rel="stylesheet" media="all" href="css/css_5d5a4f83348cb904a2e6b914d8a01ea5.css" />
+<link type="text/css" rel="stylesheet" media="screen" href="css/css_acbfc1d4a6a3c9ed58217d8ebf8ea88c.css" />
+    <!--[if IE 7]>
+      <link rel="stylesheet" href="/themes/acquia/acquia_marina/ie7-fixes.css" type="text/css">
+    <![endif]-->
+    <!--[if lte IE 6]>
+      <link rel="stylesheet" href="/themes/acquia/acquia_marina/ie6-fixes.css" type="text/css">
+    <![endif]-->
+    <script type="text/javascript" src="js/js_3cf30eb1212e2978d1f7ea8a80e57c43.js"></script>
+<script type="text/javascript">
+<!--//--><![CDATA[//><!--
+jQuery.extend(Drupal.settings, { "basePath": "/", "googleanalytics": { "trackOutgoing": 1, "trackMailto": 1, "trackDownload": 1, "trackDownloadExtensions": "7z|aac|avi|csv|doc|exe|flv|gif|gz|jpe?g|js|mp(3|4|e?g)|mov|pdf|phps|png|ppt|rar|sit|tar|torrent|txt|wma|wmv|xls|xml|zip", "LegacyVersion": 0 } });
+//--><!]]>
+</script>
+  </head>
+
+  <body class="not-logged-in not-front full-node node-type-story layout-main">
+    <div id="page" class="clearfix">
+
+      <div id="header">
+        <div id="header-wrapper" class="clearfix">
+          
+                    <div id="search-box">
+            <form action="improved_persistent_login_cookie_best_practice.html"  accept-charset="UTF-8" method="post" id="search-theme-form">
+<div><div id="search" class="container-inline">
+  <div class="form-item" id="edit-search-theme-form-1-wrapper">
+ <label for="edit-search-theme-form-1">Search this site: </label>
+ <input type="text" maxlength="128" name="search_theme_form" id="edit-search-theme-form-1" size="15" value="" title="Enter the terms you wish to search for." class="form-text" />
+</div>
+<input type="submit" name="op" id="edit-submit" value="Search"  class="form-submit" />
+<input type="hidden" name="form_build_id" id="form-18zuV-_Lh55flcRBMpcxg5eYJFmn4SBjKQjVDQov98s" value="form-18zuV-_Lh55flcRBMpcxg5eYJFmn4SBjKQjVDQov98s"  />
+<input type="hidden" name="form_id" id="edit-search-theme-form" value="search_theme_form"  />
+</div>
+
+</div></form>
+          </div><!-- /search-box -->
+                
+          <div id="header-first">
+                                    <h1><a href="index.html" title="Home">Barry Jaspan</a></h1>
+                                  </div><!-- /header-first -->
+  
+          <div id="header-middle">
+                      </div><!-- /header-middle -->
+      
+          <div id="header-last">
+                      </div><!-- /header-last -->
+      
+        </div><!-- /header-wrapper -->
+    
+        <div id="header-bottom" class="clearfix">
+                <div id="primary-menu">
+          <ul class="menu"><li class="leaf first"><a href="index.html">Home</a></li>
+<li class="leaf"><a href="topic/clients.html">Clients</a></li>
+<li class="leaf"><a href="about.html">About</a></li>
+<li class="leaf last"><a href="contact.html">Contact</a></li>
+</ul>        </div><!-- /primary_menu -->
+                </div><!-- /header-bottom -->
+      </div><!-- /header -->
+
+      <div id="preface">
+              </div><!-- /preface -->
+
+      <div id="main">
+        <div id="main-wrapper" class="clearfix">
+          
+                  
+          
+          <div id="content-wrapper">
+                        
+                        
+            <div id="content">
+                          
+              
+              <div id="content-inner">
+                                <h1 class="title">Improved Persistent Login Cookie Best Practice</h1>
+                                
+<!-- start node.tpl.php -->
+<div id="node-2" class="node odd full-node node-type-story">
+  
+  
+  <div class="meta">
+        <span class="submitted">Posted Wed, 2006-11-01 03:57 by bjaspan</span>
+      </div>
+
+  <div class="content">
+    <p>Charles Miller's article, "Persistent Login Cookie Best Practice,"[1] describes a relatively secure approach to implementing the familiar "Remember Me" option for web sites.  In this article, I propose an improvement that retains all the benefits of that approach but also makes it possible to detect when a persistent login cookie has been stolen and used by an attacker.</p>
+<p>Review</p>
+<p>To summarize Miller's design:</p>
+<ol>
+<li> When the user successfully logs in with Remember Me checked, a login cookie is issued in addition to the standard session management cookie.[2]</li>
+<li> The login cookie contains the user's username and a random number (the "token" from here on) from a suitably large space.  The username and token are stored as a pair in a database table.</li>
+<li> When a non-logged-in user visits the site and presents a login cookie, the username and token are looked up in the database.
+<ol>
+<li>If the pair is present, the user is considered authenticated.  The used token is removed from the database.  A new token is generated, stored in database with the username, and issued to the user via a new login cookie.</li>
+<li>If the pair is not present, the login cookie is ignored.</li>
+</ol>
+</li>
+<li>Users that are only authenticated via this mechanism are not permitted to access certain protected information or functions such as changing a password, viewing personally identifying information, or spending money.  To perform those operations, the user must first successfully submit a normal username/password login form.</li>
+<li>Since this approach allows the user to have multiple remembered logins from different browsers or computers, a mechanism is provided for the user to erase all remembered logins in a single operation.</li>
+</ol>
+<p>The Problem</p>
+<p>Miller correctly describes the many advantages of this approach.  One disadvantage, however, is that if an attacker successfully steals a victim's login cookie and uses it before the victim next accesses the site, the cookie will work and the site will issue a new valid login cookie to the attacker (this disadvantage is far from unique to Miller's design).  The attacker will be able to continue accessing the site as the victim until the remembered login session expires.  When the victim next accesses the site his remembered login will not work (because each token can only be used one time) but he's much more likely to think that "something broke" and just log in again than to realize that his credentials were stolen.  Displaying a "last login time" may help the user notice the problem but, frequently, it will go undetected.</p>
+<p>One possible solution to this problem is to treat the presentation of an invalid login cookie as evidence of a previously successful attack.  The site could then present an impossible to miss security warning and automatically invalidate all of the user's remembered login sessions.  This approach would create a denial of service attack: since usernames are easy to come by or guess, an attacker could submit invalid login cookies for every user and thus disable the entire system.</p>
+<p>The Solution</p>
+<p>My solution to this problem is based on the observation that since each token can only be used once, a remembered login session actually consists of a series of such tokens.  When an attacker successfully steals and uses T_0 he is issued T_1, but the victim is still holding T_0.  The database no longer has a copy of T_0 and thus cannot differentiate it from an arbitrary invalid token.</p>
+<p>However, if the series of tokens is itself given an identity that must be presented along with the current token, the system can notice that the victim is presenting a valid series identifier along with an invalid token.  Assuming that the series identifiers are as hard to guess as tokens, the only way a user could present a valid series identifier with an invalid token is if some other user previously presented the same valid series identifier with a valid token.  This requires that two different users held the same series and token pair at the same time and therefore indicates that a theft has occurred.</p>
+<p>The implementation is no more difficult and requires no more resources than Miller's design.  From the summary above, only items 2 and 3 change:</p>
+<ol>
+<li> When the user successfully logs in with Remember Me checked, a login cookie is issued in addition to the standard session management cookie.[2]</li>
+<li>The login cookie contains the user's username, a series identifier, and a token.  The series and token are unguessable random numbers from a suitably large space.  All three are stored together in a database table.</li>
+<li>When a non-logged-in user visits the site and presents a login cookie, the username, series, and token are looked up in the database.
+<ol>
+<li>If the triplet is present, the user is considered authenticated.  The used token is removed from the database.  A new token is generated, stored in database with the username and the same series identifier, and a new login cookie containing all three is issued to the user.</li>
+<li>If the username and series are present but the token does not match, a theft is assumed.  The user receives a strongly worded warning and all of the user's remembered sessions are deleted.</li>
+<li>If the username and series are not present, the login cookie is ignored.</li>
+</ol>
+</li>
+</ol>
+<p>It is critical that the series identifier be reused for each token in a series.  If the series identifier were instead simply another one time use random number, the system could not differentiate between a series/token pair that had been stolen and one that, for example, had simply expired and been erased from the database.</p>
+<p>Conclusion</p>
+<p>This system has all the advantages of Miller's original approach.  Additionally:</p>
+<ul>
+<li>An attacker is only able to use a stolen cookie until the victim next accesses the web site instead of for the full lifetime of the remembered session.</li>
+<li>When the victim next accesses the web site, he will be informed that the theft occurred.</li>
+</ul>
+<p>This system is used by the Persistent Login module for the Drupal content management system.</p>
+<p>Notes</p>
+<p>[1] Miller, Charles.  Persistent Login Cookie Best Practice, <a href="http://fishbowl.pastiche.org/2004/01/19/persistent_login_cookie_best_practice">http://fishbowl.pastiche.org/2004/01/19/persistent_login_cookie_best_practice</a>. January 2004.<br />
+[2]  For the most secure result, the standard session management cookie should be a "session" cookie that expires as soon as the Web browser is closed.  Furthermore, the server should enforce a fairly short maximum lifetime on sessions even if the browser remains open.</p>
+  </div>
+
+    <div class="terms">
+    <ul class="taxonomy"><li class="vocab Topic"><span class="vocab-name">Topic:</span> <ul class="vocab-list"><li class="vocab-term"><a href="topic/web.html" rel="tag" title="">web</a></li>, <li class="vocab-term"><a href="topic/security.html" rel="tag" title="">security</a></li></ul></li></ul>  </div>
+    
+  
+  </div>
+<!-- /#node-2 -->
+              </div><!-- /content-inner -->
+            </div><!-- /content -->
+
+                      </div><!-- /content-wrapper -->
+          
+          
+          
+                    <div id="footer" class="clearfix">
+                                                <p>&copy; Copyright 2007 Jaspan Consulting.  <a href="improved_persistent_login_cookie_best_practice.html">Valid XHTML</a>.                      </div><!-- /footer -->
+                    
+        </div><!-- /main-wrapper -->
+      </div><!-- /main -->
+    </div><!-- /page -->
+    <script type="text/javascript" src="js/js_fb260e964767403785a0585dcf595153.js"></script>
+<script type="text/javascript">
+<!--//--><![CDATA[//><!--
+var gaJsHost = (("https:" == document.location.protocol) ? "https://ssl." : "http://www.");document.write(unescape("%3Cscript src='" + gaJsHost + "google-analytics.com/ga.js' type='text/javascript'%3E%3C/script%3E"));
+//--><!]]>
+</script>
+<script type="text/javascript">
+<!--//--><![CDATA[//><!--
+var pageTracker = _gat._getTracker("UA-1323571-1");pageTracker._initData();pageTracker._trackPageview();
+//--><!]]>
+</script>
+<div id="legal-notice">Theme provided by <a href="http://www.acquia.com">Acquia, Inc.</a> under GPL license from TopNotchThemes <a href="http://www.topnotchthemes.com">Drupal themes</a></div>  </body>
+</html>

@@ -1,0 +1,313 @@
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+
+  <head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <title>Schema Project status report | Barry Jaspan</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<meta name="description" content="Progress report: The Drupal Schema project adds database abstraction and reflection to Drupal ." />
+<meta name="keywords" content="drupal, database, schema, abstraction, inspection, reflection, entity relationship diagram, data modelling" />
+    <link type="text/css" rel="stylesheet" media="all" href="sites/all/modules/codefilter/codefilter.css%3F7.css" />
+<link type="text/css" rel="stylesheet" media="all" href="css/css_5d5a4f83348cb904a2e6b914d8a01ea5.css" />
+<link type="text/css" rel="stylesheet" media="screen" href="css/css_acbfc1d4a6a3c9ed58217d8ebf8ea88c.css" />
+    <!--[if IE 7]>
+      <link rel="stylesheet" href="/themes/acquia/acquia_marina/ie7-fixes.css" type="text/css">
+    <![endif]-->
+    <!--[if lte IE 6]>
+      <link rel="stylesheet" href="/themes/acquia/acquia_marina/ie6-fixes.css" type="text/css">
+    <![endif]-->
+    <script type="text/javascript" src="js/js_3cf30eb1212e2978d1f7ea8a80e57c43.js"></script>
+<script type="text/javascript">
+<!--//--><![CDATA[//><!--
+jQuery.extend(Drupal.settings, { "basePath": "/", "googleanalytics": { "trackOutgoing": 1, "trackMailto": 1, "trackDownload": 1, "trackDownloadExtensions": "7z|aac|avi|csv|doc|exe|flv|gif|gz|jpe?g|js|mp(3|4|e?g)|mov|pdf|phps|png|ppt|rar|sit|tar|torrent|txt|wma|wmv|xls|xml|zip", "LegacyVersion": 0 } });
+//--><!]]>
+</script>
+  </head>
+
+  <body class="not-logged-in not-front full-node node-type-story layout-main">
+    <div id="page" class="clearfix">
+
+      <div id="header">
+        <div id="header-wrapper" class="clearfix">
+          
+                    <div id="search-box">
+            <form action="schema-project-status-report.html"  accept-charset="UTF-8" method="post" id="search-theme-form">
+<div><div id="search" class="container-inline">
+  <div class="form-item" id="edit-search-theme-form-1-wrapper">
+ <label for="edit-search-theme-form-1">Search this site: </label>
+ <input type="text" maxlength="128" name="search_theme_form" id="edit-search-theme-form-1" size="15" value="" title="Enter the terms you wish to search for." class="form-text" />
+</div>
+<input type="submit" name="op" id="edit-submit" value="Search"  class="form-submit" />
+<input type="hidden" name="form_build_id" id="form-G0fmC-D_UNZhG5dwws2eU74AezpJ5VEuW4JLhKh64vY" value="form-G0fmC-D_UNZhG5dwws2eU74AezpJ5VEuW4JLhKh64vY"  />
+<input type="hidden" name="form_id" id="edit-search-theme-form" value="search_theme_form"  />
+</div>
+
+</div></form>
+          </div><!-- /search-box -->
+                
+          <div id="header-first">
+                                    <h1><a href="index.html" title="Home">Barry Jaspan</a></h1>
+                                  </div><!-- /header-first -->
+  
+          <div id="header-middle">
+                      </div><!-- /header-middle -->
+      
+          <div id="header-last">
+                      </div><!-- /header-last -->
+      
+        </div><!-- /header-wrapper -->
+    
+        <div id="header-bottom" class="clearfix">
+                <div id="primary-menu">
+          <ul class="menu"><li class="leaf first"><a href="index.html">Home</a></li>
+<li class="leaf"><a href="topic/clients.html">Clients</a></li>
+<li class="leaf"><a href="about.html">About</a></li>
+<li class="leaf last"><a href="contact.html">Contact</a></li>
+</ul>        </div><!-- /primary_menu -->
+                </div><!-- /header-bottom -->
+      </div><!-- /header -->
+
+      <div id="preface">
+              </div><!-- /preface -->
+
+      <div id="main">
+        <div id="main-wrapper" class="clearfix">
+          
+                  
+          
+          <div id="content-wrapper">
+                        
+                        
+            <div id="content">
+                          
+              
+              <div id="content-inner">
+                                <h1 class="title">Schema Project status report</h1>
+                                
+<!-- start node.tpl.php -->
+<div id="node-27" class="node odd full-node node-type-story">
+  
+  
+  <div class="meta">
+        <span class="submitted">Posted Thu, 2007-04-26 17:44 by bjaspan</span>
+      </div>
+
+  <div class="content">
+    <p>The Drupal Schema project has seen substantial progress since my
+previous post.  The Schema module is nearly ready for experimental use
+by module developers wanting to eliminate CREATE TABLE statements and
+for the integration of additional database back-ends.  We are hoping
+at least some of its capabilities can make it into Drupal 6 core but,
+even if not, it will soon provide significant benefits to the
+community.  The code is currently available in the contributions
+repository.</p>
+
+<p>The primary accomplishments so far are:</p>
+
+<ul>
+<li>Creation of the database table definition array structure.</li>
+<li>Support for converting table definitions into CREATE TABLE
+statements.</li>
+<li>The ability to inspect the live database in order to:
+
+<ul>
+<li>Automatically generate table definition array structures for
+existing tables, making conversion to Schema simple, and</li>
+<li>Compare the live database against the union of all declared
+tables, identifying mismatches that probably indicate bugs.</li>
+</ul></li>
+<li>Support for all existing core and CCK tables.</li>
+<li>Equal support for MySQL and PostgresSQL and a clear path to
+supporting additional databases.</li>
+</ul>
+
+<p>This work so far represents the combined efforts of myself and <a href="http://groups.drupal.org/user/356">Frando@drupal.org</a>.  Thanks, Frando!</p>
+
+<h2>Table definition array structure</h2>
+
+<p>Here is an example of the table definition array structure; it is an
+excerpt from the (automatically generated) structure for Drupal 5&#8217;s
+system tables:</p>
+
+<div class="codeblock"><code>function system_schema() {<br />&nbsp; $schema[&#039;access&#039;] = array(<br />&nbsp;&nbsp;&nbsp; &#039;cols&#039; =&gt; array(<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &#039;aid&#039; =&gt; array(&#039;type&#039; =&gt; &#039;serial&#039;, &#039;not null&#039; =&gt; 1),<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &#039;mask&#039; =&gt; array(&#039;type&#039; =&gt; &#039;varchar&#039;, &#039;length&#039; =&gt; &#039;255&#039;, &#039;not null&#039; =&gt; 1, &#039;default&#039; =&gt; &#039;&#039;),<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &#039;type&#039; =&gt; array(&#039;type&#039; =&gt; &#039;varchar&#039;, &#039;length&#039; =&gt; &#039;255&#039;, &#039;not null&#039; =&gt; 1, &#039;default&#039; =&gt; &#039;&#039;),<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &#039;status&#039; =&gt; array(&#039;type&#039; =&gt; &#039;int&#039;, &#039;size&#039; =&gt; &#039;small&#039;, &#039;not null&#039; =&gt; 1, &#039;default&#039; =&gt; 0)),<br />&nbsp;&nbsp;&nbsp; &#039;primary&#039; =&gt; array(&#039;aid&#039;),<br />&nbsp;&nbsp;&nbsp; );<br /><br />&nbsp; // more tables go here<br /><br />&nbsp; return $schema;<br />}</code></div>
+
+<p>This declares the table &#8220;access&#8221; to have four columns and a primary
+key.  The table array can have the following top-level keys:</p>
+
+<ul>
+<li>cols: Associative array mapping column name to column specification.</li>
+<li>primary: Array of columns forming the table&#8217;s primary key.</li>
+<li>unique: Associative array mapping unique key name to the columns
+forming the key.</li>
+<li>index: Associative array mapping index name to the columns
+forming the index.</li>
+</ul>
+
+<p>Note that <em>you do not have to create this structure for any
+database table that already exists</em>; read about Inspection, below.</p>
+
+<h3>Columns</h3>
+
+<p>Each column can have the following standard attributes (others can and
+will be added):</p>
+
+<ul>
+<li>type: The basic data type of the column.  Can be serial, int, float,
+varchar, text, blob, or datetime.  serial indicates an
+auto-incrementing value.</li>
+<li>size: The size hint for the column.  Can be small, medium, big, or
+normal, with normal as the default.  Not all types can accept all
+sizes (but probably they should).  This is a hint in the same way
+that C integer types (char, short, int, long) are hints: you only
+know that a smaller one will not have a larger range than a larger
+one.</li>
+<li>length: The maximum length of the column; only used for varchar.</li>
+<li>not null: Whether the column can contain NULLs.  Can be 0 or 1.</li>
+<li>default: The default value for the column.  Can be a string or
+integer which are treated distinctly; 0 and &#8216;0&#8217; are different.</li>
+<li>unsigned: Whether the column is an unsigned value; only used for
+type int.</li>
+<li>disp-width: The display width of non-varchar columns for the mysql
+command-line client.  Only used by MySQL.</li>
+</ul>
+
+<h3>Primary key</h3>
+
+<p>The primary key attribute specifies an array of columns forming the
+table&#8217;s primary key.  &#8216;nuff said.</p>
+
+<h3>Unique and Index</h3>
+
+<p>These define unique and non-unique indexes.  Each one is an
+associative array mapping the index name to an array of columns
+forming the index.</p>
+
+<p>For MySQL, the &#8216;unique&#8217; array generates UNIQUE KEY statements and the
+&#8216;index&#8217; array generates (non-unique) KEY statements, both part of
+CREATE TABLE.  For PostgreSQL, the &#8216;unique&#8217; array generates UNIQUE
+statements as part of CREATE TABLE and the &#8216;index&#8217; array generates
+separate CREATE INDEX statements.</p>
+
+<h2>Management of table creation and destruction</h2>
+
+<p>The Schema module provides API entry points schema&#95;create&#95;table() and
+schema&#95;drop&#95;table() to executing the appropriate CREATE TABLE or DROP
+TABLE query for a single table structure.  It also provides
+schema&#95;create&#95;schema() and schema&#95;drop&#95;schema() for operating on an
+array of table structures as is returned from a module&#8217;s hook&#95;schema()
+function.</p>
+
+<p>We have not yet finalized how this will be integrated into a typical
+module&#8217;s installation process.  The basic idea is that a module&#8217;s
+.install file will look something like this:</p>
+
+<div class="codeblock"><code>function mymodule_schema() {<br />&nbsp; $schema[&#039;mytable&#039;] = array(...);<br />&nbsp; return $schema;<br />}<br /><br />function mymodule_install() {<br />&nbsp; schema_create_schema(mymodule_schema());<br />}</code></div>
+
+<p>Notice the lack of CREATE TABLE.</p>
+
+<p>For updates, Schema will eventually provide functions for adding,
+altering, and removing columns, keys, and indexes, but these are not
+available yet (the code already exists in various places in Drupal and
+just needs to be collected into the database engines).</p>
+
+<p>We are not currently planning to implement schema changes in a
+data-driven way.  When your module&#8217;s schema changes, you&#8217;ll update
+your mymodule&#95;schema() function and add mymodule&#95;update&#95;n() function
+just like you do now.</p>
+
+<p>In short, update functionality is not currently affected.  Also, you
+do not <em>have</em> to use Schema; you can keep executing CREATE
+TABLE statements directly if you want (it&#8217;s not like we could prevent
+it anyway).</p>
+
+<h2>Database inspection</h2>
+
+<p>Schema uses database inspection (the same thing that phpMyAdmin uses)
+to discover the existing structure of your database.</p>
+
+<p>When you visit Administer >> Site building >> Schema >> Inspect,
+Schema displays the table definition structure for every table
+currently in the database.  If your module is enabled, just scroll
+down to find your tables and copy the definition into your
+hook&#95;schema() function.</p>
+
+<p>When you visit Administer >> Site building >> Schema >> Compare,
+Schema compares your current database to the union of all table
+definition structures returned by all modules.  All matching,
+mismatching, missing, and extra tables are reported; for mismatching
+tables, the exact differences are explained.  This is very useful for
+debugging and is an excellent early-warning tool to detect unexpected
+database changes.  It will eventually be integrated into the &#8220;Status
+Report&#8221; section of the Administer pages.</p>
+
+<p>For additional laughs, you can visit Administer >> Site building >>
+Schema >> SQL which shows you the CREATE TABLE statements Schema will
+generate for each table definition; it can show you the SQL for MySQL
+or PostgresQL no matter which database you are using.  Finally,
+Administer >> Site building >> Schema >> Show displays the internal
+schema structure and is only useful for Schema developers.</p>
+
+<h2>Core and CCK support</h2>
+
+<p>Schema currently exports table definition structures for all core and
+CCK-generated tables.</p>
+
+<p>The core table structures are generated by inspection, of course, and
+hopefully mean that CREATE TABLE statements will be gone from Drupal
+6.</p>
+
+<p>The CCK table structures are generated dynamically from CCK&#8217;s data
+structures and thus always reflect your current types and fields.
+This will not really do anyone much good until support for
+entity-loading is finished, but at least you can use Schema&#8217; Compare
+page to verify that CCK sets up its tables correctly.</p>
+
+<h2>Back-end database support</h2>
+
+<p>Schema currently supports MySQL and PostgresSQL.  Supporting an
+additional database only requires writing a function to convert a
+table structure into a CREATE TABLE statement.  The inspection
+capabilities are helpful but not required.  Look in Schema&#8217;s engines/
+subdirectory for examples.</p>
+
+<h2>How to help</h2>
+
+<p>To provide feedback, suggestions, or assistance, reply here or even
+better join and participate in the Drupal <a
+href="http://groups.drupal.org/database-schema-api">Database Schema
+API</a> group.</p>
+  </div>
+
+    <div class="terms">
+    <ul class="taxonomy"><li class="vocab Topic"><span class="vocab-name">Topic:</span> <ul class="vocab-list"><li class="vocab-term"><a href="topic/drupal.html" rel="tag" title="">drupal</a></li>, <li class="vocab-term"><a href="topic/schema.html" rel="tag" title="">schema</a></li></ul></li></ul>  </div>
+    
+  
+  </div>
+<!-- /#node-27 -->
+              </div><!-- /content-inner -->
+            </div><!-- /content -->
+
+                      </div><!-- /content-wrapper -->
+          
+          
+          
+                    <div id="footer" class="clearfix">
+                                                <p>&copy; Copyright 2007 Jaspan Consulting.  <a href="schema-project-status-report.html">Valid XHTML</a>.                      </div><!-- /footer -->
+                    
+        </div><!-- /main-wrapper -->
+      </div><!-- /main -->
+    </div><!-- /page -->
+    <script type="text/javascript" src="js/js_fb260e964767403785a0585dcf595153.js"></script>
+<script type="text/javascript">
+<!--//--><![CDATA[//><!--
+var gaJsHost = (("https:" == document.location.protocol) ? "https://ssl." : "http://www.");document.write(unescape("%3Cscript src='" + gaJsHost + "google-analytics.com/ga.js' type='text/javascript'%3E%3C/script%3E"));
+//--><!]]>
+</script>
+<script type="text/javascript">
+<!--//--><![CDATA[//><!--
+var pageTracker = _gat._getTracker("UA-1323571-1");pageTracker._initData();pageTracker._trackPageview();
+//--><!]]>
+</script>
+<div id="legal-notice">Theme provided by <a href="http://www.acquia.com">Acquia, Inc.</a> under GPL license from TopNotchThemes <a href="http://www.topnotchthemes.com">Drupal themes</a></div>  </body>
+</html>

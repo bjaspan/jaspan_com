@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xml:base="http://jaspan.org"  xmlns:dc="http://purl.org/dc/elements/1.1/">
+<channel>
+ <title>Barry Jaspan - site</title>
+ <link>http://jaspan.org/taxonomy/term/6/0</link>
+ <description></description>
+ <language>en</language>
+<item>
+ <title>Getting started.</title>
+ <link>http://jaspan.org/getting_started</link>
+ <description>&lt;p&gt;You know the old saying about how the cobbler&#039;s children are barefoot?  Well...&lt;/p&gt;
+&lt;p&gt;I&#039;ve been so busy building web sites for clients that I have not had time to put up my own.  There are a number of things I want to write about so I decided to just get going with a basic site and embellish it later on as time permits.  So, here it is.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;http://jaspan.org/getting_started&quot; target=&quot;_blank&quot;&gt;read more&lt;/a&gt;&lt;/p&gt;</description>
+ <category domain="http://jaspan.org/topic/site">site</category>
+ <pubDate>Wed, 01 Nov 2006 03:54:37 +0000</pubDate>
+ <dc:creator>bjaspan</dc:creator>
+ <guid isPermaLink="false">3 at http://jaspan.org</guid>
+</item>
+</channel>
+</rss>

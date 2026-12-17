@@ -1,0 +1,289 @@
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+
+  <head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <title>schema | Barry Jaspan</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<meta name="keywords" content="schema" />
+<link rel="alternate" type="application/rss+xml" title="RSS - schema" href="../taxonomy/term/10/0/feed" />
+    <link type="text/css" rel="stylesheet" media="all" href="../sites/all/modules/codefilter/codefilter.css%3F7.css" />
+<link type="text/css" rel="stylesheet" media="all" href="../css/css_430a2c0d7cc69c8cdfc69f503200f487.css" />
+<link type="text/css" rel="stylesheet" media="screen" href="../css/css_acbfc1d4a6a3c9ed58217d8ebf8ea88c.css" />
+    <!--[if IE 7]>
+      <link rel="stylesheet" href="/themes/acquia/acquia_marina/ie7-fixes.css" type="text/css">
+    <![endif]-->
+    <!--[if lte IE 6]>
+      <link rel="stylesheet" href="/themes/acquia/acquia_marina/ie6-fixes.css" type="text/css">
+    <![endif]-->
+    <script type="text/javascript" src="../js/js_3cf30eb1212e2978d1f7ea8a80e57c43.js"></script>
+<script type="text/javascript">
+<!--//--><![CDATA[//><!--
+jQuery.extend(Drupal.settings, { "basePath": "/", "googleanalytics": { "trackOutgoing": 1, "trackMailto": 1, "trackDownload": 1, "trackDownloadExtensions": "7z|aac|avi|csv|doc|exe|flv|gif|gz|jpe?g|js|mp(3|4|e?g)|mov|pdf|phps|png|ppt|rar|sit|tar|torrent|txt|wma|wmv|xls|xml|zip", "LegacyVersion": 0 } });
+//--><!]]>
+</script>
+  </head>
+
+  <body class="not-logged-in not-front layout-main">
+    <div id="page" class="clearfix">
+
+      <div id="header">
+        <div id="header-wrapper" class="clearfix">
+          
+                    <div id="search-box">
+            <form action="schema.html"  accept-charset="UTF-8" method="post" id="search-theme-form">
+<div><div id="search" class="container-inline">
+  <div class="form-item" id="edit-search-theme-form-1-wrapper">
+ <label for="edit-search-theme-form-1">Search this site: </label>
+ <input type="text" maxlength="128" name="search_theme_form" id="edit-search-theme-form-1" size="15" value="" title="Enter the terms you wish to search for." class="form-text" />
+</div>
+<input type="submit" name="op" id="edit-submit" value="Search"  class="form-submit" />
+<input type="hidden" name="form_build_id" id="form-1N6GkIvYwS_55lvjfpd4qVrXIQtGlBa9vn6LvZL3hKM" value="form-1N6GkIvYwS_55lvjfpd4qVrXIQtGlBa9vn6LvZL3hKM"  />
+<input type="hidden" name="form_id" id="edit-search-theme-form" value="search_theme_form"  />
+</div>
+
+</div></form>
+          </div><!-- /search-box -->
+                
+          <div id="header-first">
+                                    <h1><a href="../index.html" title="Home">Barry Jaspan</a></h1>
+                                  </div><!-- /header-first -->
+  
+          <div id="header-middle">
+                      </div><!-- /header-middle -->
+      
+          <div id="header-last">
+                      </div><!-- /header-last -->
+      
+        </div><!-- /header-wrapper -->
+    
+        <div id="header-bottom" class="clearfix">
+                <div id="primary-menu">
+          <ul class="menu"><li class="leaf first"><a href="../index.html">Home</a></li>
+<li class="leaf"><a href="clients.html">Clients</a></li>
+<li class="leaf"><a href="../about.html">About</a></li>
+<li class="leaf last"><a href="../contact.html">Contact</a></li>
+</ul>        </div><!-- /primary_menu -->
+                </div><!-- /header-bottom -->
+      </div><!-- /header -->
+
+      <div id="preface">
+              </div><!-- /preface -->
+
+      <div id="main">
+        <div id="main-wrapper" class="clearfix">
+          
+                  
+          
+          <div id="content-wrapper">
+                        
+                        
+            <div id="content">
+                          
+              
+              <div id="content-inner">
+                                <h1 class="title">schema</h1>
+                                
+<!-- start node.tpl.php -->
+<div id="node-37" class="node odd teaser node-type-story">
+  
+    <h2 class="title"><a href="../schema-module-considered-mandatory.html" title="Schema.module Considered Mandatory">Schema.module Considered Mandatory</a></h2>
+  
+  <div class="meta">
+        <span class="submitted">Posted Thu, 2007-11-15 03:22 by bjaspan</span>
+      </div>
+
+  <div class="content">
+    <p>In the last couple days, two <a rel="external" href="http://drupal.org/node/191282">unrelated</a> <a rel="external" href="http://drupal.org/node/146466">patches</a> were committed to Drupal 6 with a common flaw: they caused inconsistencies between the database schema as defined by every module's hook_schema() function and the actual layout of the database.  They are not the first two; I've personally found and fixed at least a dozen such mistakes, usually via a follow-up patch after the bug has already been committed to CVS.  What makes these bugs so irritating is that they are so absolutely trivial to detect and usually very easy to fix before the initial patch goes in.  Fixing them afterward takes a lot more overhead (and, more importantly from my narrow point of view, <em>my overhead</em>).  So I want to put an end to it.</p>
+<p>Therefore, with no authority whatsoever, I hereby declare the following law:</p>
+<blockquote><p>
+Every developer that submits or reviews any patch that modifies a Drupal 6 (or later) .install file must install schema.module and, using its Compare report, assert upon pain of public humiliation that the patch introduces no database schema inconsistencies into a fresh install or an upgrade from the previous core version.
+</p></blockquote>
+  </div>
+
+    <div class="terms">
+    <ul class="taxonomy"><li class="vocab Topic"><span class="vocab-name">Topic:</span> <ul class="vocab-list"><li class="vocab-term"><a href="drupal.html" rel="tag" title="">drupal</a></li>, <li class="vocab-term"><a href="schema.html" rel="tag" title="" class="active">schema</a></li></ul></li></ul>  </div>
+    
+    <div class="links">
+    <ul class="links inline"><li class="node_read_more first last"><span class="readmore-item"><a href="../schema-module-considered-mandatory.html" title="Read the rest of this posting.">Read more</a></span></li>
+</ul>  </div>
+  
+  </div>
+<!-- /#node-37 -->
+
+<!-- start node.tpl.php -->
+<div id="node-35" class="node even teaser node-type-story">
+  
+    <h2 class="title"><a href="../drupal-6s-self-documenting-database-schema.html" title="Drupal 6&#039;s self-documenting database schema">Drupal 6&#039;s self-documenting database schema</a></h2>
+  
+  <div class="meta">
+        <span class="submitted">Posted Wed, 2007-10-10 14:53 by bjaspan</span>
+      </div>
+
+  <div class="content">
+    <p>After many previous attempts and false starts, Drupal 6's entire core database schema is now documented and cross referenced.  You can view the documentation using the contributed Schema module; see the attached screenshot for a demonstration (click to enlarge).  Thanks to webchick, add1sun, pwolanin, JirkaRybka, Moshe, chx, yched, and others for contributing their knowledge of the dusty corners of the schema.</p>
+<p>If you are a module author, when you port a module to Drupal 6 and create your hook_schema() function, you should also document the schema.  Doing so is easy: just add 'description' fields to each table and field in the schema structure.  For example:</p>
+<div class="codeblock"><code><span style="color: #000000"><span style="color: #0000BB">&lt;?php<br /></span><span style="color: #007700">function </span><span style="color: #0000BB">mymodule_schema</span><span style="color: #007700">() {<br />&nbsp; </span><span style="color: #0000BB">$schema</span><span style="color: #007700">[</span><span style="color: #DD0000">'mytable'</span><span style="color: #007700">] = array(<br />&nbsp;&nbsp;&nbsp; </span><span style="color: #DD0000">'description' </span><span style="color: #007700">=&gt; </span><span style="color: #0000BB">t</span><span style="color: #007700">(</span><span style="color: #DD0000">'Stores whiz-bang cool data for nodes provided by the MyModule module.'</span><span style="color: #007700">),<br />&nbsp;&nbsp;&nbsp; </span><span style="color: #DD0000">'fields' </span><span style="color: #007700">=&gt; array(<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span style="color: #DD0000">'nid' </span><span style="color: #007700">=&gt; array(<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span style="color: #DD0000">'type' </span><span style="color: #007700">=&gt; </span><span style="color: #DD0000">'int'</span><span style="color: #007700">,<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span style="color: #DD0000">'not null' </span><span style="color: #007700">=&gt; </span><span style="color: #0000BB">TRUE</span><span style="color: #007700">,<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><span style="color: #DD0000">'description' </span><span style="color: #007700">=&gt; </span><span style="color: #0000BB">t</span><span style="color: #007700">(</span><span style="color: #DD0000">'The {node}.nid that this row is for.'</span><span style="color: #007700">),<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ),<br />&nbsp; </span><span style="color: #FF8000">// etc.<br />&nbsp; </span><span style="color: #007700">return </span><span style="color: #0000BB">$schema</span><span style="color: #007700">;<br />}<br /></span><span style="color: #0000BB">?&gt;</span></span></code></div>
+<p>Placing a table reference within a description inside of curly-braces causes the reference to be displayed as a hyperlink to that table's documentation on the Schema Describe page.</p>
+  </div>
+
+    <div class="terms">
+    <ul class="taxonomy"><li class="vocab Topic"><span class="vocab-name">Topic:</span> <ul class="vocab-list"><li class="vocab-term"><a href="drupal.html" rel="tag" title="">drupal</a></li>, <li class="vocab-term"><a href="schema.html" rel="tag" title="" class="active">schema</a></li></ul></li></ul>  </div>
+    
+  
+  </div>
+<!-- /#node-35 -->
+
+<!-- start node.tpl.php -->
+<div id="node-33" class="node odd teaser node-type-story">
+  
+    <h2 class="title"><a href="../alive-kicking-and-speaking-barcelona.html" title="Alive, Kicking, and Speaking in Barcelona">Alive, Kicking, and Speaking in Barcelona</a></h2>
+  
+  <div class="meta">
+        <span class="submitted">Posted Fri, 2007-09-14 03:12 by bjaspan</span>
+      </div>
+
+  <div class="content">
+    <p>Some of you may have noticed (who am I kidding?  there is no "you" reading this site regularly...) that I've been gone awhile; my previous post here was in May.  Well, I just <a href="http://heatherandbarry.org/wedding" rel="external">got married</a> and so have been, ah, rather busy. :-)  I am finally back from the land of endless planning and greatly looking forward to DrupalCon 2007 in Barcelona.  Besides all the Drupal excitement, this will also be my first trip with <em>my wife</em> (I keep emphasizing that word assuming it will eventually seem real) since our wedding; the official honeymoon isn't until later this year.</p>
+<p>More relevantly, I'll be giving a variety of presentations at <a href="http://barcelona2007.drupalcon.org" rel="external">DrupalCon 2007</a>:</p>
+  </div>
+
+    <div class="terms">
+    <ul class="taxonomy"><li class="vocab Topic"><span class="vocab-name">Topic:</span> <ul class="vocab-list"><li class="vocab-term"><a href="drupal.html" rel="tag" title="">drupal</a></li>, <li class="vocab-term"><a href="schema.html" rel="tag" title="" class="active">schema</a></li>, <li class="vocab-term"><a href="speaking.html" rel="tag" title="">speaking</a></li>, <li class="vocab-term"><a href="drupalcon.html" rel="tag" title="">drupalcon</a></li>, <li class="vocab-term"><a href="barcelona.html" rel="tag" title="">barcelona</a></li>, <li class="vocab-term"><a href="observer.html" rel="tag" title="">observer</a></li></ul></li></ul>  </div>
+    
+    <div class="links">
+    <ul class="links inline"><li class="node_read_more first last"><span class="readmore-item"><a href="../alive-kicking-and-speaking-barcelona.html" title="Read the rest of this posting.">Read more</a></span></li>
+</ul>  </div>
+  
+  </div>
+<!-- /#node-33 -->
+
+<!-- start node.tpl.php -->
+<div id="node-29" class="node even teaser node-type-story">
+  
+    <h2 class="title"><a href="../schema-api-drupal-6.html" title="Schema API in Drupal 6">Schema API in Drupal 6</a></h2>
+  
+  <div class="meta">
+        <span class="submitted">Posted Tue, 2007-05-29 18:23 by bjaspan</span>
+      </div>
+
+  <div class="content">
+    <p>The Schema Project has achieved a major milestone: The Schema API 1 has been committed for inclusion in Drupal 6 core.  The Schema API allows modules to declare their database tables in a structured array (similar to the Form API) and provides API functions for creating, dropping, and changing tables, columns, keys, and indexes.  Thanks to Frando for co-authoring the patch with me and the numerous people who helped review and test it.</p>
+<p>Documentation for the Schema API is still being written; the work in progress is available at <a href="http://drupal.org/node/146843" title="http://drupal.org/node/146843">http://drupal.org/node/146843</a>.</p>
+<p>Some of the benefits of the Schema API are:</p>
+<ul>
+<li>No more separate CREATE TABLE or ALTER TABLE statements for each database.  Module developers only need to create a schema structure and/or use the Schema API functions, and Drupal takes care of the rest.  This makes writing install and update functions much simpler.</li>
+<li>Since the API makes it equally easy for module developers to support all databases, Drupal's support for PostgresQL will improve substantially.  Also, as new database engines such as Oracle, SQLite, or Microsoft SQL Server are supported, modules using the Schema API will automatically work with them.</li>
+<li>Several advanced capabilities, such as incremental database updates, a simple and consistent CRUD API, form scaffolding, simpler CCK and Views, schema and data validation, become much easier to implement in future enhancements.</li>
+</ul>
+  </div>
+
+    <div class="terms">
+    <ul class="taxonomy"><li class="vocab Topic"><span class="vocab-name">Topic:</span> <ul class="vocab-list"><li class="vocab-term"><a href="drupal.html" rel="tag" title="">drupal</a></li>, <li class="vocab-term"><a href="schema.html" rel="tag" title="" class="active">schema</a></li></ul></li></ul>  </div>
+    
+  
+  </div>
+<!-- /#node-29 -->
+
+<!-- start node.tpl.php -->
+<div id="node-27" class="node odd teaser node-type-story">
+  
+    <h2 class="title"><a href="../schema-project-status-report.html" title="Schema Project status report">Schema Project status report</a></h2>
+  
+  <div class="meta">
+        <span class="submitted">Posted Thu, 2007-04-26 17:44 by bjaspan</span>
+      </div>
+
+  <div class="content">
+    <p>The Drupal Schema project has seen substantial progress since my
+previous post.  The Schema module is nearly ready for experimental use
+by module developers wanting to eliminate CREATE TABLE statements and
+for the integration of additional database back-ends.  We are hoping
+at least some of its capabilities can make it into Drupal 6 core but,
+even if not, it will soon provide significant benefits to the
+community.  The code is currently available in the contributions
+repository.</p>
+
+<p>The primary accomplishments so far are:</p>
+
+<ul>
+<li>Creation of the database table definition array structure.</li>
+<li>Support for converting table definitions into CREATE TABLE
+statements.</li>
+<li>The ability to inspect the live database in order to:
+
+<ul>
+<li>Automatically generate table definition array structures for
+existing tables, making conversion to Schema simple, and</li>
+<li>Compare the live database against the union of all declared
+tables, identifying mismatches that probably indicate bugs.</li>
+</ul></li>
+<li>Support for all existing core and CCK tables.</li>
+<li>Equal support for MySQL and PostgresSQL and a clear path to
+supporting additional databases.</li>
+</ul>
+  </div>
+
+    <div class="terms">
+    <ul class="taxonomy"><li class="vocab Topic"><span class="vocab-name">Topic:</span> <ul class="vocab-list"><li class="vocab-term"><a href="drupal.html" rel="tag" title="">drupal</a></li>, <li class="vocab-term"><a href="schema.html" rel="tag" title="" class="active">schema</a></li></ul></li></ul>  </div>
+    
+    <div class="links">
+    <ul class="links inline"><li class="node_read_more first last"><span class="readmore-item"><a href="../schema-project-status-report.html" title="Read the rest of this posting.">Read more</a></span></li>
+</ul>  </div>
+  
+  </div>
+<!-- /#node-27 -->
+
+<!-- start node.tpl.php -->
+<div id="node-26" class="node even teaser node-type-story">
+  
+    <h2 class="title"><a href="../schema-project-database-abstraction-reflection-and-migration.html" title="The Schema Project: Database abstraction, reflection, and migration">The Schema Project: Database abstraction, reflection, and migration</a></h2>
+  
+  <div class="meta">
+        <span class="submitted">Posted Fri, 2007-03-16 17:16 by bjaspan</span>
+      </div>
+
+  <div class="content">
+    <p>Almost a year after first discussing the idea on the Drupal
+developer&#8217;s mailing list I am finally ready to announce the Drupal
+Schema project.  The goal of the project is to provide a database
+schema abstraction layer for Drupal.  The benefits of the project will
+include more reliable compatibility with a greater range of database</p>
+  </div>
+
+    <div class="terms">
+    <ul class="taxonomy"><li class="vocab Topic"><span class="vocab-name">Topic:</span> <ul class="vocab-list"><li class="vocab-term"><a href="drupal.html" rel="tag" title="">drupal</a></li>, <li class="vocab-term"><a href="schema.html" rel="tag" title="" class="active">schema</a></li></ul></li></ul>  </div>
+    
+    <div class="links">
+    <ul class="links inline"><li class="node_read_more first last"><span class="readmore-item"><a href="../schema-project-database-abstraction-reflection-and-migration.html" title="Read the rest of this posting.">Read more</a></span></li>
+</ul>  </div>
+  
+  </div>
+<!-- /#node-26 -->
+              </div><!-- /content-inner -->
+            </div><!-- /content -->
+
+                      </div><!-- /content-wrapper -->
+          
+          
+          
+                    <div id="footer" class="clearfix">
+                                                <p>&copy; Copyright 2007 Jaspan Consulting.  <a href="schema.html">Valid XHTML</a>.                      </div><!-- /footer -->
+                    
+        </div><!-- /main-wrapper -->
+      </div><!-- /main -->
+    </div><!-- /page -->
+    <script type="text/javascript" src="../js/js_fb260e964767403785a0585dcf595153.js"></script>
+<script type="text/javascript">
+<!--//--><![CDATA[//><!--
+var gaJsHost = (("https:" == document.location.protocol) ? "https://ssl." : "http://www.");document.write(unescape("%3Cscript src='" + gaJsHost + "google-analytics.com/ga.js' type='text/javascript'%3E%3C/script%3E"));
+//--><!]]>
+</script>
+<script type="text/javascript">
+<!--//--><![CDATA[//><!--
+var pageTracker = _gat._getTracker("UA-1323571-1");pageTracker._initData();pageTracker._trackPageview();
+//--><!]]>
+</script>
+<div id="legal-notice">Theme provided by <a href="http://www.acquia.com">Acquia, Inc.</a> under GPL license from TopNotchThemes <a href="http://www.topnotchthemes.com">Drupal themes</a></div>  </body>
+</html>

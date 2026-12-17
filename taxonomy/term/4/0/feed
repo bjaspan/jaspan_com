@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xml:base="http://jaspan.org"  xmlns:dc="http://purl.org/dc/elements/1.1/">
+<channel>
+ <title>Barry Jaspan - security</title>
+ <link>http://jaspan.org/taxonomy/term/4/0</link>
+ <description></description>
+ <language>en</language>
+<item>
+ <title>Tainted Bugs (or, Automatically detecting XSS security holes)</title>
+ <link>http://jaspan.org/tainted-love</link>
+ <description>
+&lt;div class=&quot;messages&quot; style=&quot;float: right; margin-left: 1em&quot;&gt;
+&lt;p&gt;With apologies to &lt;a rel=&quot;external&quot; href=&quot;http://www.youtube.com/watch?v=NSehtaY6k1U&amp;feature=related&quot;&gt;Gloria Jones&lt;/a&gt; and a &lt;a rel=&quot;external&quot; href=&quot;http://en.wikipedia.org/wiki/Tainted_Love&quot;&gt;variety of others&lt;/a&gt;...&lt;/p&gt;
+
+&lt;blockquote&gt;
+Sometimes I feel there has to be a way&lt;br /&gt;
+To improve securi-tay&lt;br /&gt;
+To automatically prevent attacks&lt;br /&gt;
+The bugs we fix seem not to help one bit&lt;br /&gt;
+To make the exploit-tays&lt;br /&gt;
+Not come back.  They should stay away!&lt;br /&gt;
+Oh!  Tainted bugs!
+&lt;/blockquote&gt;
+&lt;/div&gt;
+
+&lt;p&gt;As part of Acquia&#039;s security testing for Acquia Drupal, I&#039;ve been experimenting with automated methods for detecting security vulnerabilities in Drupal and contributed modules.  The time has come to report on my progress.  If you want to learn more about this and are going to DrupalCon Hungary 2008, &lt;a rel=&quot;external&quot; href=&quot;http://szeged2008.drupalcon.org/program/sessions/automatic-security-testing-with-static-and-dynamic-analysis&quot;&gt;vote for my session proposal&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Data tainting is a kind of dynamic program analysis (it operates while the program is running) that can automatically detect one of the most frequent sources of security vulnerabilities: insufficiently validated user input.  The idea behind data tainting is that when data is received from an untrusted source (such as GET request parameters or some parts of the database), it is marked as &quot;tainted.&quot; Any data derived from tainted data (such as by string concatenation, passing function arguments, etc.) is also marked tainted. When tainted data is passed to a security-sensitive destination (such as the HTML response to a page request), a taint error is raised. Finally, when tainted data is validated in specific ways, the taint mark is removed so the data can be used freely.&lt;/p&gt;
+&lt;p&gt;What I am calling &quot;Taint Drupal&quot; is based on &lt;a rel=&quot;external&quot; href=&quot;ftp://ftp.porcupine.org/pub/php/php-5.2.3-taint-20071103.README.html&quot;&gt;Taint PHP&lt;/a&gt; work by Wietse Venema along with some Drupal-specific customization particularly regarding the database.  For more details, keep reading.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;http://jaspan.org/tainted-love&quot; target=&quot;_blank&quot;&gt;read more&lt;/a&gt;&lt;/p&gt;</description>
+ <category domain="http://jaspan.org/topic/acquia">acquia</category>
+ <category domain="http://jaspan.org/topic/drupal">drupal</category>
+ <category domain="http://jaspan.org/topic/security">security</category>
+ <category domain="http://jaspan.org/topic/taint">taint</category>
+ <pubDate>Wed, 16 Jul 2008 12:45:46 +0000</pubDate>
+ <dc:creator>bjaspan</dc:creator>
+ <guid isPermaLink="false">52 at http://jaspan.org</guid>
+</item>
+<item>
+ <title>Should drupal.org provide a secure &quot;Remember Me&quot; login checkbox?</title>
+ <link>http://jaspan.org/should-drupal-org-provide-secure-remember-me-login-checkbox</link>
+ <description>&lt;div class=&quot;poll&quot;&gt;
+  
+&lt;div class=&quot;text&quot;&gt;Yes&lt;/div&gt;
+&lt;div class=&quot;bar&quot;&gt;
+  &lt;div style=&quot;width: 76%;&quot; class=&quot;foreground&quot;&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;percent&quot;&gt;
+  76% (34 votes)
+&lt;/div&gt;
+
+&lt;div class=&quot;text&quot;&gt;No&lt;/div&gt;
+&lt;div class=&quot;bar&quot;&gt;
+  &lt;div style=&quot;width: 16%;&quot; class=&quot;foreground&quot;&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;percent&quot;&gt;
+  16% (7 votes)
+&lt;/div&gt;
+
+&lt;div class=&quot;text&quot;&gt;Unsure&lt;/div&gt;
+&lt;div class=&quot;bar&quot;&gt;
+  &lt;div style=&quot;width: 9%;&quot; class=&quot;foreground&quot;&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;percent&quot;&gt;
+  9% (4 votes)
+&lt;/div&gt;
+  &lt;div class=&quot;total&quot;&gt;
+    Total votes: 45  &lt;/div&gt;
+  &lt;/div&gt;
+</description>
+ <category domain="http://jaspan.org/topic/drupal">drupal</category>
+ <category domain="http://jaspan.org/topic/security">security</category>
+ <pubDate>Tue, 30 Jan 2007 14:53:24 +0000</pubDate>
+ <dc:creator>bjaspan</dc:creator>
+ <guid isPermaLink="false">17 at http://jaspan.org</guid>
+</item>
+<item>
+ <title>Persistent Login module provides secure &quot;Remember Me&quot; functionality</title>
+ <link>http://jaspan.org/persistent-login-module-provides-secure-remember-me-functionality</link>
+ <description>&lt;p&gt;I released the &lt;a rel=&quot;external&quot; href=&quot;http://drupal.org/project/persistent_login&quot;&gt;Persistent Login module&lt;/a&gt; version 1.1 for Drupal 4.7 and 5 today.    The module provides the common &quot;Remember Me&quot; checkbox on the Drupal login block and page.  Using Persistent Login is a &lt;em&gt;substantially more secure&lt;/em&gt; method of allowing users to remain logged in across browser sessions than is having a long-life PHPSESSID cookie.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;http://jaspan.org/persistent-login-module-provides-secure-remember-me-functionality&quot; target=&quot;_blank&quot;&gt;read more&lt;/a&gt;&lt;/p&gt;</description>
+ <category domain="http://jaspan.org/topic/drupal">drupal</category>
+ <category domain="http://jaspan.org/topic/security">security</category>
+ <pubDate>Tue, 30 Jan 2007 14:52:40 +0000</pubDate>
+ <dc:creator>bjaspan</dc:creator>
+ <guid isPermaLink="false">18 at http://jaspan.org</guid>
+</item>
+<item>
+ <title>Improved Persistent Login Cookie Best Practice</title>
+ <link>http://jaspan.org/improved_persistent_login_cookie_best_practice</link>
+ <description>&lt;p&gt;Charles Miller&#039;s article, &quot;Persistent Login Cookie Best Practice,&quot;[1] describes a relatively secure approach to implementing the familiar &quot;Remember Me&quot; option for web sites.  In this article, I propose an improvement that retains all the benefits of that approach but also makes it possible to detect when a persistent login cookie has been stolen and used by an attacker.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;http://jaspan.org/improved_persistent_login_cookie_best_practice&quot; target=&quot;_blank&quot;&gt;read more&lt;/a&gt;&lt;/p&gt;</description>
+ <category domain="http://jaspan.org/topic/security">security</category>
+ <category domain="http://jaspan.org/topic/web">web</category>
+ <pubDate>Wed, 01 Nov 2006 03:57:53 +0000</pubDate>
+ <dc:creator>bjaspan</dc:creator>
+ <guid isPermaLink="false">2 at http://jaspan.org</guid>
+</item>
+</channel>
+</rss>

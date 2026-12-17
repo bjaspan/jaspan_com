@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xml:base="http://jaspan.org"  xmlns:dc="http://purl.org/dc/elements/1.1/">
+<channel>
+ <title>Barry Jaspan - acquia</title>
+ <link>http://jaspan.org/taxonomy/term/16/0</link>
+ <description></description>
+ <language>en</language>
+<item>
+ <title>Field API: Get mentored and help out!</title>
+ <link>http://jaspan.org/field-api-get-mentored-and-help-out</link>
+ <description>&lt;p&gt;The Field API is major new functionality in Drupal 7 to provide custom data types just like CCK did for previous versions of Drupal. Field API became part of Drupal 7 February, 2009, but there is still plenty of work to do.  We need your help, and we&amp;#8217;ll help you learn what you need to know to contribute.&lt;/p&gt;
+
+&lt;p&gt;The Field API is a great way to get yourself involved directly in Drupal core development. We realize, however, that Field API is a big, new, scary chunk of code that is not the easiest thing to jump into. The Field API team wants to help you get up to speed, so we&amp;#8217;ve created the Field API mentoring process. Here&amp;#8217;s our promise: If you assign a Field API issue to yourself and take responsibility for it, the Field API mentors will help you learn what you need by participating in the issue and answering questions on IRC.&lt;/p&gt;
+
+&lt;p&gt;We&amp;#8217;ve created a &lt;a href=&quot;http://drupal.org/community-initiatives/drupal-core/fields&quot; rel=&quot;external&quot;&gt;Field API contributor page&lt;/a&gt; at drupal.org that describes (most of) the open issues and their degree of difficulty.  If you want to grab one but have some questions about that part of Field API, ask about it over at &lt;a href=&quot;http://jaspan.com/field-api-what-would-you-know&quot;&gt;Field API: What do you want to know?&lt;/a&gt; and we can add it to the documentation.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;http://jaspan.org/field-api-get-mentored-and-help-out&quot; target=&quot;_blank&quot;&gt;read more&lt;/a&gt;&lt;/p&gt;</description>
+ <category domain="http://jaspan.org/topic/acquia">acquia</category>
+ <category domain="http://jaspan.org/topic/drupal">drupal</category>
+ <category domain="http://jaspan.org/topic/field-api">field api</category>
+ <category domain="http://jaspan.org/topic/fields-core">fields in core</category>
+ <pubDate>Tue, 28 Apr 2009 19:43:54 +0000</pubDate>
+ <dc:creator>bjaspan</dc:creator>
+ <guid isPermaLink="false">60 at http://jaspan.org</guid>
+</item>
+<item>
+ <title>Field API: What would you like to know?</title>
+ <link>http://jaspan.org/field-api-what-would-you-know</link>
+ <description>&lt;p&gt;The Field API is major new functionality in Drupal 7 to provide custom data types just like CCK did for previous versions of Drupal.  The Field API team has written &lt;a href=&quot;http://api.drupal.org/api/group/field/7&quot; rel=&quot;external&quot;&gt;fairly thorough API documentation&lt;/a&gt; but that is more useful as reference material than as a tutorial or HOWTO handbook.&lt;/p&gt;
+
+&lt;p&gt;So, here&amp;#8217;s your chance to tell the Field API team what you want to know how to do.  Comment on this post telling us what we should explain.&lt;/p&gt;
+
+&lt;p&gt;One option is to give us the title of HOWTO pages you&amp;#8217;d like to read, such as:&lt;/p&gt;
+
+&lt;ul&gt;
+&lt;li&gt;What is the difference between a Field, Bundle, and Field Instance?&lt;/li&gt;
+&lt;li&gt;How do I add a Text field to a node type?&lt;/li&gt;
+&lt;li&gt;How do I add an Image field to users?&lt;/li&gt;
+&lt;li&gt;How do I get a list of all defined Fields and Field Instances?&lt;/li&gt;
+&lt;li&gt;etc.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;Special thanks to &lt;a href=&quot;http://drupal.org/user/9446&quot; rel=&quot;external&quot;&gt;chx&lt;/a&gt; for having the idea and offering to write some of the articles!  (No good deed goes unpunished&amp;#8230;)&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;http://jaspan.org/field-api-what-would-you-know&quot; target=&quot;_blank&quot;&gt;read more&lt;/a&gt;&lt;/p&gt;</description>
+ <category domain="http://jaspan.org/topic/acquia">acquia</category>
+ <category domain="http://jaspan.org/topic/drupal">drupal</category>
+ <category domain="http://jaspan.org/topic/field-api">field api</category>
+ <category domain="http://jaspan.org/topic/fields-core">fields in core</category>
+ <pubDate>Mon, 27 Apr 2009 19:00:23 +0000</pubDate>
+ <dc:creator>bjaspan</dc:creator>
+ <guid isPermaLink="false">59 at http://jaspan.org</guid>
+</item>
+<item>
+ <title>The DX Files: A voice from the field</title>
+ <link>http://jaspan.org/dx-files-voice-field</link>
+ <description>&lt;p&gt;This is part five of my series, &lt;a href=&quot;http://jaspan.com/dx-files-improving-drupal-developer-experience&quot;&gt;The DX Files: Improving Drupal Developer Experience&lt;/a&gt;.  Today I am simply posting, verbatim, a message that a potential new Drupal developer sent me.  The point here is just to understand how Drupal&#039;s DX influences the way it is perceived and the kind of people that want to work with it.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;http://jaspan.org/dx-files-voice-field&quot; target=&quot;_blank&quot;&gt;read more&lt;/a&gt;&lt;/p&gt;</description>
+ <category domain="http://jaspan.org/topic/acquia">acquia</category>
+ <category domain="http://jaspan.org/topic/drupal">drupal</category>
+ <category domain="http://jaspan.org/topic/dx">dx</category>
+ <category domain="http://jaspan.org/topic/dx-files">dx files</category>
+ <pubDate>Sat, 25 Apr 2009 19:12:08 +0000</pubDate>
+ <dc:creator>bjaspan</dc:creator>
+ <guid isPermaLink="false">58 at http://jaspan.org</guid>
+</item>
+<item>
+ <title>The DX Files: Static caching in Drupal</title>
+ <link>http://jaspan.org/dx-files-static-caching-drupal</link>
+ <description>&lt;p&gt;This is part four of my series, &lt;a href=&quot;http://jaspan.com/dx-files-improving-drupal-developer-experience&quot;&gt;The DX Files: Improving Drupal Developer Experience&lt;/a&gt;.  I started this series with fairly simplistic suggestions.  They proved not very popular and some of them I agree were of questionable benefit due to PHP&amp;#8217;s nature.  I was pleased to discover, however, that they nevertheless had quite an impact on raising the visibility of &amp;#8220;Developer Experience&amp;#8221; within the Drupal community.  I am therefore ready to move on to some of the more complex DX issues in Drupal.&lt;/p&gt;
+
+&lt;p&gt;The most important DX change Drupal needs to make is switching from a form-driven model to an API-driven model.  There are many parts to such a change.  Today&amp;#8217;s topic: static caching.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;http://jaspan.org/dx-files-static-caching-drupal&quot; target=&quot;_blank&quot;&gt;read more&lt;/a&gt;&lt;/p&gt;</description>
+ <category domain="http://jaspan.org/topic/acquia">acquia</category>
+ <category domain="http://jaspan.org/topic/developer-experience">developer experience</category>
+ <category domain="http://jaspan.org/topic/drupal">drupal</category>
+ <category domain="http://jaspan.org/topic/dx">dx</category>
+ <category domain="http://jaspan.org/topic/static-caching">static caching</category>
+ <pubDate>Wed, 05 Nov 2008 18:56:09 +0000</pubDate>
+ <dc:creator>bjaspan</dc:creator>
+ <guid isPermaLink="false">55 at http://jaspan.org</guid>
+</item>
+<item>
+ <title>The DX Files: Abandon Anonymous Arrays of Attributes</title>
+ <link>http://jaspan.org/dx-files-abandon-anonymous-arrays-attributes</link>
+ <description>&lt;p&gt;This is part three of my series, &lt;a href=&quot;dx-files-improving-drupal-developer-experience&quot;&gt;The DX Files: Improving Drupal Developer Experience&lt;/a&gt;.  This time, I&amp;#8217;m suggesting changing some of Drupal&amp;#8217;s most basic data structures and APIs by replacing anonymous arrays with well-defined data structures.  I fully expect lots of disagreement.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;http://jaspan.org/dx-files-abandon-anonymous-arrays-attributes&quot; target=&quot;_blank&quot;&gt;read more&lt;/a&gt;&lt;/p&gt;</description>
+ <category domain="http://jaspan.org/topic/acquia">acquia</category>
+ <category domain="http://jaspan.org/topic/developer-experience">developer experience</category>
+ <category domain="http://jaspan.org/topic/drupal">drupal</category>
+ <category domain="http://jaspan.org/topic/dx">dx</category>
+ <pubDate>Tue, 12 Aug 2008 16:07:46 +0000</pubDate>
+ <dc:creator>bjaspan</dc:creator>
+ <guid isPermaLink="false">53 at http://jaspan.org</guid>
+</item>
+<item>
+ <title>Tainted Bugs (or, Automatically detecting XSS security holes)</title>
+ <link>http://jaspan.org/tainted-love</link>
+ <description>
+&lt;div class=&quot;messages&quot; style=&quot;float: right; margin-left: 1em&quot;&gt;
+&lt;p&gt;With apologies to &lt;a rel=&quot;external&quot; href=&quot;http://www.youtube.com/watch?v=NSehtaY6k1U&amp;feature=related&quot;&gt;Gloria Jones&lt;/a&gt; and a &lt;a rel=&quot;external&quot; href=&quot;http://en.wikipedia.org/wiki/Tainted_Love&quot;&gt;variety of others&lt;/a&gt;...&lt;/p&gt;
+
+&lt;blockquote&gt;
+Sometimes I feel there has to be a way&lt;br /&gt;
+To improve securi-tay&lt;br /&gt;
+To automatically prevent attacks&lt;br /&gt;
+The bugs we fix seem not to help one bit&lt;br /&gt;
+To make the exploit-tays&lt;br /&gt;
+Not come back.  They should stay away!&lt;br /&gt;
+Oh!  Tainted bugs!
+&lt;/blockquote&gt;
+&lt;/div&gt;
+
+&lt;p&gt;As part of Acquia&#039;s security testing for Acquia Drupal, I&#039;ve been experimenting with automated methods for detecting security vulnerabilities in Drupal and contributed modules.  The time has come to report on my progress.  If you want to learn more about this and are going to DrupalCon Hungary 2008, &lt;a rel=&quot;external&quot; href=&quot;http://szeged2008.drupalcon.org/program/sessions/automatic-security-testing-with-static-and-dynamic-analysis&quot;&gt;vote for my session proposal&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Data tainting is a kind of dynamic program analysis (it operates while the program is running) that can automatically detect one of the most frequent sources of security vulnerabilities: insufficiently validated user input.  The idea behind data tainting is that when data is received from an untrusted source (such as GET request parameters or some parts of the database), it is marked as &quot;tainted.&quot; Any data derived from tainted data (such as by string concatenation, passing function arguments, etc.) is also marked tainted. When tainted data is passed to a security-sensitive destination (such as the HTML response to a page request), a taint error is raised. Finally, when tainted data is validated in specific ways, the taint mark is removed so the data can be used freely.&lt;/p&gt;
+&lt;p&gt;What I am calling &quot;Taint Drupal&quot; is based on &lt;a rel=&quot;external&quot; href=&quot;ftp://ftp.porcupine.org/pub/php/php-5.2.3-taint-20071103.README.html&quot;&gt;Taint PHP&lt;/a&gt; work by Wietse Venema along with some Drupal-specific customization particularly regarding the database.  For more details, keep reading.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;http://jaspan.org/tainted-love&quot; target=&quot;_blank&quot;&gt;read more&lt;/a&gt;&lt;/p&gt;</description>
+ <category domain="http://jaspan.org/topic/acquia">acquia</category>
+ <category domain="http://jaspan.org/topic/drupal">drupal</category>
+ <category domain="http://jaspan.org/topic/security">security</category>
+ <category domain="http://jaspan.org/topic/taint">taint</category>
+ <pubDate>Wed, 16 Jul 2008 12:45:46 +0000</pubDate>
+ <dc:creator>bjaspan</dc:creator>
+ <guid isPermaLink="false">52 at http://jaspan.org</guid>
+</item>
+<item>
+ <title>The DX Files: Defined constants as API arguments</title>
+ <link>http://jaspan.org/dx-files-defined-constants-vs-booleans-function-parameters</link>
+ <description>&lt;p&gt;This is part two of my series, &lt;a href=&quot;dx-files-improving-drupal-developer-experience&quot;&gt;The DX Files: Improving Drupal Developer Experience&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Many Drupal APIs accept a boolean argument (TRUE or FALSE) to determine some behavior.   I believe that practice should be banned in all but exceptional cases, instead using a defined constant with a descriptive name.&lt;/p&gt;
+&lt;p&gt;Here is a perfect example from Drupal core:&lt;/p&gt;
+&lt;div class=&quot;codeblock&quot;&gt;&lt;code&gt;&lt;span style=&quot;color: #000000&quot;&gt;&lt;span style=&quot;color: #0000BB&quot;&gt;&amp;lt;?php&lt;br /&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp; $output &lt;/span&gt;&lt;span style=&quot;color: #007700&quot;&gt;= &lt;/span&gt;&lt;span style=&quot;color: #0000BB&quot;&gt;node_view&lt;/span&gt;&lt;span style=&quot;color: #007700&quot;&gt;(&lt;/span&gt;&lt;span style=&quot;color: #0000BB&quot;&gt;$node&lt;/span&gt;&lt;span style=&quot;color: #007700&quot;&gt;, &lt;/span&gt;&lt;span style=&quot;color: #0000BB&quot;&gt;FALSE&lt;/span&gt;&lt;span style=&quot;color: #007700&quot;&gt;, &lt;/span&gt;&lt;span style=&quot;color: #0000BB&quot;&gt;TRUE&lt;/span&gt;&lt;span style=&quot;color: #007700&quot;&gt;);&lt;br /&gt;&lt;/span&gt;&lt;span style=&quot;color: #0000BB&quot;&gt;?&amp;gt;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/div&gt;
+&lt;p&gt;Now, quick!  Who can tell me what passing FALSE as the second argument and TRUE as the third argument means?&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;http://jaspan.org/dx-files-defined-constants-vs-booleans-function-parameters&quot; target=&quot;_blank&quot;&gt;read more&lt;/a&gt;&lt;/p&gt;</description>
+ <category domain="http://jaspan.org/topic/acquia">acquia</category>
+ <category domain="http://jaspan.org/topic/developer-experience">developer experience</category>
+ <category domain="http://jaspan.org/topic/drupal">drupal</category>
+ <category domain="http://jaspan.org/topic/dx">dx</category>
+ <pubDate>Wed, 02 Jul 2008 17:50:01 +0000</pubDate>
+ <dc:creator>bjaspan</dc:creator>
+ <guid isPermaLink="false">50 at http://jaspan.org</guid>
+</item>
+<item>
+ <title>The DX Files: Improving Drupal Developer Experience</title>
+ <link>http://jaspan.org/dx-files-improving-drupal-developer-experience</link>
+ <description>&lt;p&gt;I am declaring a personal crusade to improve Drupal&amp;#8217;s &amp;#8220;Developer Experience,&amp;#8221; which I hereby abbreviate as &amp;#8220;DX.&amp;#8221;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;http://jaspan.org/dx-files-improving-drupal-developer-experience&quot; target=&quot;_blank&quot;&gt;read more&lt;/a&gt;&lt;/p&gt;</description>
+ <category domain="http://jaspan.org/topic/acquia">acquia</category>
+ <category domain="http://jaspan.org/topic/developer-experience">developer experience</category>
+ <category domain="http://jaspan.org/topic/drupal">drupal</category>
+ <category domain="http://jaspan.org/topic/dx">dx</category>
+ <pubDate>Fri, 16 May 2008 16:36:46 +0000</pubDate>
+ <dc:creator>bjaspan</dc:creator>
+ <guid isPermaLink="false">48 at http://jaspan.org</guid>
+</item>
+<item>
+ <title>Acquia Web 2.0 Expo Launch Pad video</title>
+ <link>http://jaspan.org/acquia-web-2-0-expo-launch-pad-video</link>
+ <description>&lt;p&gt;On April 24, Jeff Whatcott and I gave a 5-minute Drupal demonstration and Acquia pitch at the &lt;a href=&quot;http://jaspan.com/web-20-expo-launch-pad&quot;&gt;Web 2.0 Expo Launch Pad&lt;/a&gt; event.  Here&#039;s the video (&lt;a rel=&quot;external&quot; href=&quot;http://blip.tv/file/856641/&quot;&gt;larger version here&lt;/a&gt;).&lt;/p&gt;
+
+&lt;object type=&quot;application/x-shockwave-flash&quot; data=&quot;http://blip.tv/scripts/flash/showplayer.swf?enablejs=true&amp;feedurl=http%3A%2F%2Fweb2expo%2Eblip%2Etv%2Frss&amp;file=http%3A%2F%2Fblip%2Etv%2Frss%2Fflash%2F863094%3Freferrer%3Dblip%2Etv%26source%3D1&amp;showplayerpath=http%3A%2F%2Fblip%2Etv%2Fscripts%2Fflash%2Fshowplayer%2Eswf&quot; width=&quot;400&quot; height=&quot;255&quot; allowfullscreen=&quot;true&quot; id=&quot;showplayer&quot;&gt;&lt;param name=&quot;movie&quot; value=&quot;http://blip.tv/scripts/flash/showplayer.swf?enablejs=true&amp;feedurl=http%3A%2F%2Fweb2expo%2Eblip%2Etv%2Frss&amp;file=http%3A%2F%2Fblip%2Etv%2Frss%2Fflash%2F863094%3Freferrer%3Dblip%2Etv%26source%3D1&amp;showplayerpath=http%3A%2F%2Fblip%2Etv%2Fscripts%2Fflash%2Fshowplayer%2Eswf&quot; /&gt;&lt;param name=&quot;quality&quot; value=&quot;best&quot; /&gt;&lt;embed src=&quot;http://blip.tv/scripts/flash/showplayer.swf?enablejs=true&amp;feedurl=http%3A%2F%2Fweb2expo%2Eblip%2Etv%2Frss&amp;file=http%3A%2F%2Fblip%2Etv%2Frss%2Fflash%2F863094%3Freferrer%3Dblip%2Etv%26source%3D1&amp;showplayerpath=http%3A%2F%2Fblip%2Etv%2Fscripts%2Fflash%2Fshowplayer%2Eswf&quot; quality=&quot;best&quot; width=&quot;400&quot; height=&quot;255&quot; name=&quot;showplayer&quot; type=&quot;application/x-shockwave-flash&quot;&gt;&lt;/embed&gt;&lt;/object&gt;
+&lt;p&gt;&lt;a href=&quot;http://jaspan.org/acquia-web-2-0-expo-launch-pad-video&quot; target=&quot;_blank&quot;&gt;read more&lt;/a&gt;&lt;/p&gt;</description>
+ <category domain="http://jaspan.org/topic/acquia">acquia</category>
+ <category domain="http://jaspan.org/topic/drupal">drupal</category>
+ <category domain="http://jaspan.org/topic/launch-pad">launch pad</category>
+ <category domain="http://jaspan.org/topic/speaking">speaking</category>
+ <category domain="http://jaspan.org/topic/web-2-0">web 2.0</category>
+ <pubDate>Thu, 01 May 2008 17:37:43 +0000</pubDate>
+ <dc:creator>bjaspan</dc:creator>
+ <guid isPermaLink="false">47 at http://jaspan.org</guid>
+</item>
+<item>
+ <title>A new phase of a recurring theme</title>
+ <link>http://jaspan.org/new-phase-recurring-theme</link>
+ <description>&lt;p&gt;After 11 years of being a self-employed one-man entrepreneur, and loving it, I am very pleased today to join an even more exciting team, &lt;a rel=&quot;external&quot; href=&quot;http://acquia.com&quot;&gt;Acquia&lt;/a&gt;, as Principal Engineer.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;http://jaspan.org/new-phase-recurring-theme&quot; target=&quot;_blank&quot;&gt;read more&lt;/a&gt;&lt;/p&gt;</description>
+ <category domain="http://jaspan.org/topic/acquia">acquia</category>
+ <category domain="http://jaspan.org/topic/drupal">drupal</category>
+ <pubDate>Thu, 03 Jan 2008 19:19:16 +0000</pubDate>
+ <dc:creator>bjaspan</dc:creator>
+ <guid isPermaLink="false">39 at http://jaspan.org</guid>
+</item>
+</channel>
+</rss>
